@@ -90,7 +90,7 @@ FOOT = f"""</main>
 def ad(name):
     if ADSENSE_CLIENT:
         return f'<div class="ad"><span>Publicidad</span><ins class="adsbygoogle" style="display:block" data-ad-client="{ADSENSE_CLIENT}" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({{}});</script></div>'
-    return f'<div class="ad ad-ph" aria-hidden="true"><span>Publicidad</span><div>Espacio de anuncio: {esc(name)}</div></div>'
+    return ''  # sin ID de AdSense no se muestra ningún hueco (evita recuadros vacíos en la revisión)
 
 ORG = {"@type": "Organization", "name": SITE, "url": DOMAIN + "/"}
 DISCLAIMER = '<div class="notice" role="note"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor" opacity=".15"/><path d="M12 6v8M12 17.5v.5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg><p><strong>Aviso:</strong> este contenido es divulgativo y no sustituye la valoración de un médico o dermatólogo. Si tienes una caída brusca, calvas, dolor o picor intenso, consulta con un profesional.</p></div>'
@@ -300,6 +300,8 @@ sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps
 write("sitemap.xml", sm)
 write("CNAME", DOMAIN.replace("https://", "") + "\n")
 write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {DOMAIN}/sitemap.xml\n")
-pub = ADSENSE_CLIENT.replace("ca-", "") if ADSENSE_CLIENT else "pub-0000000000000000"
-write("ads.txt", f"google.com, {pub}, DIRECT, f08c47fec0942fa0\n")
+if ADSENSE_CLIENT:
+    write("ads.txt", f"google.com, {ADSENSE_CLIENT.replace('ca-', '')}, DIRECT, f08c47fec0942fa0\n")
+elif os.path.exists(os.path.join(OUT, "ads.txt")):
+    os.remove(os.path.join(OUT, "ads.txt"))
 print("OK:", len(pages), "páginas,", sum(words(a["body"]) for a in ARTICLES), "palabras en artículos")

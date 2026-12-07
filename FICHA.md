@@ -17,7 +17,7 @@
 
 ## Pendiente
 1. Dominio capilartalk.es: en Arsys poner "Gestión libre" y DNS: 4 registros A `@` a 185.199.108.153, .109.153, .110.153 y .111.153; CNAME `www` a joseclaude1811-byte.github.io. En GitHub Pages, dominio personalizado capilartalk.es y, cuando la comprobación salga en verde, marcar *Enforce HTTPS*.
-2. Llegar a unos 20–30 artículos y solicitar Google AdSense.
-3. Con el ID de editor (ca-pub-…): ponerlo en `ADSENSE_CLIENT` de `build/build.py`, regenerar y publicar (actualiza anuncios y ads.txt).
+2. 24 artículos publicados el 7/12/2026: listo para solicitar AdSense en cuanto capilartalk.es funcione con HTTPS.
+3. Con el ID de editor (ca-pub-…): ponerlo en `ADSENSE_CLIENT` de `build/build.py`, regenerar y publicar. Eso añade el código de verificación de AdSense, los bloques de anuncio y `ads.txt` (sin ID no se genera ads.txt ni se muestran huecos de anuncio).
 4. Activar en AdSense el mensaje de consentimiento de Google ("Privacidad y mensajes") para la UE, Reino Unido y Suiza.
 5. Dar de alta la web en Google Search Console y enviar `sitemap.xml`.
