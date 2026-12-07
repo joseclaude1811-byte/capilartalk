@@ -12,7 +12,8 @@ from articles import ARTICLES
 
 SITE = "CapilarTalk"
 DOMAIN = "https://capilartalk.es"
-ADSENSE_CLIENT = ""                      # p. ej. "ca-pub-1234567890123456" cuando AdSense te lo dé
+ADSENSE_CLIENT = "ca-pub-6836663577380326"
+AD_SLOT = ""  # ID de un bloque de anuncio manual (AdSense > Anuncios > Por bloque). Vacío = solo anuncios automáticos
 CONTACT_EMAIL = "joseclaude1811@gmail.com"
 OWNER = "Jose Arenas Mesa"
 NIF = "76740033G"
@@ -88,8 +89,8 @@ FOOT = f"""</main>
 """
 
 def ad(name):
-    if ADSENSE_CLIENT:
-        return f'<div class="ad"><span>Publicidad</span><ins class="adsbygoogle" style="display:block" data-ad-client="{ADSENSE_CLIENT}" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({{}});</script></div>'
+    if ADSENSE_CLIENT and AD_SLOT:
+        return f'<div class="ad"><span>Publicidad</span><ins class="adsbygoogle" style="display:block" data-ad-client="{ADSENSE_CLIENT}" data-ad-slot="{AD_SLOT}" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({{}});</script></div>'
     return ''  # sin ID de AdSense no se muestra ningún hueco (evita recuadros vacíos en la revisión)
 
 ORG = {"@type": "Organization", "name": SITE, "url": DOMAIN + "/"}
