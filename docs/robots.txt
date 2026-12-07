@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://joseclaude1811-byte.github.io/capilartalk/sitemap.xml
