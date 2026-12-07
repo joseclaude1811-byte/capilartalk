@@ -11,7 +11,7 @@ sys.path.insert(0, HERE)
 from articles import ARTICLES
 
 SITE = "CapilarTalk"
-DOMAIN = "https://joseclaude1811-byte.github.io/capilartalk"  # cambiar a https://capilartalk.com cuando el dominio apunte aquí
+DOMAIN = "https://capilartalk.es"
 ADSENSE_CLIENT = ""                      # p. ej. "ca-pub-1234567890123456" cuando AdSense te lo dé
 CONTACT_EMAIL = "joseclaude1811@gmail.com"
 OWNER = "Jose Arenas Mesa"
@@ -298,6 +298,7 @@ today = date.today().isoformat()
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
     f'  <url><loc>{DOMAIN}/{"" if p == "index.html" else p}</loc><lastmod>{today}</lastmod></url>\n' for p in pages) + "</urlset>\n"
 write("sitemap.xml", sm)
+write("CNAME", DOMAIN.replace("https://", "") + "\n")
 write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {DOMAIN}/sitemap.xml\n")
 pub = ADSENSE_CLIENT.replace("ca-", "") if ADSENSE_CLIENT else "pub-0000000000000000"
 write("ads.txt", f"google.com, {pub}, DIRECT, f08c47fec0942fa0\n")

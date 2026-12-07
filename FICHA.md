@@ -8,7 +8,7 @@
 |---|---|
 | Código y contenido | GitHub: `joseclaude1811-byte/capilartalk` |
 | Alojamiento | GitHub Pages, rama `main`, carpeta `/docs` |
-| Dirección provisional | https://joseclaude1811-byte.github.io/capilartalk/ |
+| Dominio | capilartalk.es, comprado en **Arsys** (archivo `docs/CNAME`, lo genera build.py) |
 | Vista previa en Claude | Artifact "CapilarTalk" |
 | Instrucciones para Claude | `CLAUDE.md` en este repositorio |
 
@@ -16,7 +16,7 @@
 - Tarea programada **"CapilarTalk: nuevo artículo"**: lunes y jueves (hora de Madrid). Escribe un artículo siguiendo `CLAUDE.md`, lo publica y avisa con el enlace.
 
 ## Pendiente
-1. Dominio (p. ej. capilartalk.com): comprarlo, apuntar DNS a GitHub Pages, crear `docs/CNAME` y cambiar `DOMAIN` en `build/build.py`.
+1. Dominio capilartalk.es: en Arsys poner "Gestión libre" y DNS: 4 registros A `@` a 185.199.108.153, .109.153, .110.153 y .111.153; CNAME `www` a joseclaude1811-byte.github.io. En GitHub Pages, dominio personalizado capilartalk.es y, cuando la comprobación salga en verde, marcar *Enforce HTTPS*.
 2. Llegar a unos 20–30 artículos y solicitar Google AdSense.
 3. Con el ID de editor (ca-pub-…): ponerlo en `ADSENSE_CLIENT` de `build/build.py`, regenerar y publicar (actualiza anuncios y ads.txt).
 4. Activar en AdSense el mensaje de consentimiento de Google ("Privacidad y mensajes") para la UE, Reino Unido y Suiza.
