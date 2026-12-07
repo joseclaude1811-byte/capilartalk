@@ -32,7 +32,7 @@ def slugify(t):
     for a, b in zip("áéíóúüñ¿?¡!", "aeiouun    "): t = t.replace(a, b)
     return re.sub(r"[^a-z0-9]+", "-", t).strip("-")
 
-LOGO = '<svg width="28" height="28" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#f2c4b0"/><path d="M22 54V30c0-10 4-18 10-24M34 54V28c0-8 6-14 12-18" stroke="#2b1a12" stroke-width="6" fill="none" stroke-linecap="round"/></svg>'
+LOGO = '<svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#2f6f4f"/><path d="M8 40h48" stroke="#f4cdbd" stroke-width="3" stroke-linecap="round" opacity=".6"/><ellipse cx="30" cy="48" rx="7" ry="6" fill="#f4cdbd"/><path d="M30 46V24c0-6 3-11 9-14" stroke="#f4e7e0" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M39 22c5-6 12-5 13-4-1 6-7 9-13 4z" fill="#a8dcbc"/></svg>'
 
 def head(title, desc, path, ld=None, og_type="website", noindex=False):
     url = f"{DOMAIN}/{path}" if path != "index.html" else f"{DOMAIN}/"
@@ -56,9 +56,14 @@ def head(title, desc, path, ld=None, og_type="website", noindex=False):
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{url}">
-<meta name="twitter:card" content="summary">
-<meta name="theme-color" content="#f4cdbd">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f2c4b0'/%3E%3Cpath d='M22 54V30c0-10 4-18 10-24M34 54V28c0-8 6-14 12-18' stroke='%232b1a12' stroke-width='6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2f6f4f">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:image" content="{DOMAIN}/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
@@ -93,7 +98,7 @@ def ad(name):
         return f'<div class="ad"><span>Publicidad</span><ins class="adsbygoogle" style="display:block" data-ad-client="{ADSENSE_CLIENT}" data-ad-slot="{AD_SLOT}" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({{}});</script></div>'
     return ''  # sin ID de AdSense no se muestra ningún hueco (evita recuadros vacíos en la revisión)
 
-ORG = {"@type": "Organization", "name": SITE, "url": DOMAIN + "/"}
+ORG = {"@type": "Organization", "name": SITE, "url": DOMAIN + "/", "logo": DOMAIN + "/assets/icon-512.png"}
 DISCLAIMER = '<div class="notice" role="note"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor" opacity=".15"/><path d="M12 6v8M12 17.5v.5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg><p><strong>Aviso:</strong> este contenido es divulgativo y no sustituye la valoración de un médico o dermatólogo. Si tienes una caída brusca, calvas, dolor o picor intenso, consulta con un profesional.</p></div>'
 
 def words(h): return len(re.sub(r"<[^>]+>", " ", h).split())
