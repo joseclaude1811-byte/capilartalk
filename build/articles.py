@@ -3,6 +3,66 @@ Para añadir un artículo: copia un bloque, cambia slug, título, descripción, 
 
 ARTICLES = [
 dict(
+slug="biotina-para-el-pelo",
+title="Biotina para el pelo: qué dice la evidencia antes de tomarla",
+short="Biotina",
+desc="La biotina es el suplemento estrella contra la caída, pero ¿funciona? Qué dicen los estudios, quién puede necesitarla y por qué altera algunos análisis.",
+cat="Alimentación",
+date="2026-12-10",
+body="""
+<p>Si alguna vez has buscado algo para frenar la caída del pelo, seguro que te has topado con la biotina. Aparece en casi todos los suplementos «para pelo, piel y uñas» y se recomienda en foros y redes como si fuera la solución definitiva. La realidad es bastante más modesta: la biotina es imprescindible para el cuerpo, pero tomarla en pastillas solo ayuda al pelo en situaciones muy concretas. Y tiene un efecto secundario poco conocido que conviene saber antes de empezar.</p>
+
+<h2>Qué es la biotina y para qué la usa el cuerpo</h2>
+<p>La biotina, también llamada vitamina B7 (o vitamina H en textos antiguos), es una vitamina del grupo B que se disuelve en agua. Funciona como ayudante de varias enzimas que intervienen en el metabolismo de las grasas, los hidratos de carbono y las proteínas. Como el cuerpo no puede fabricarla en cantidad suficiente, hay que obtenerla con la dieta.</p>
+<p>La buena noticia es que se necesita muy poca. La Autoridad Europea de Seguridad Alimentaria (EFSA) fija una <strong>ingesta adecuada de 40 microgramos al día</strong> para adultos, también durante el embarazo, y de unos 45 microgramos durante la lactancia. Son cantidades que una dieta variada cubre sin esfuerzo.</p>
+
+<h2>Dónde se encuentra en la alimentación</h2>
+<p>La biotina está repartida en muchos alimentos, aunque en cantidades pequeñas. Según la ficha de la Oficina de Suplementos Dietéticos de los Institutos Nacionales de Salud de EE. UU. (NIH), algunas de las mejores fuentes son:</p>
+<ul>
+<li><strong>Hígado:</strong> es la fuente más concentrada; una ración de unos 85 gramos de hígado de ternera cocinado aporta alrededor de 30 microgramos.</li>
+<li><strong>Huevo cocinado:</strong> un huevo entero aporta unos 10 microgramos.</li>
+<li><strong>Pescado</strong> como el salmón.</li>
+<li><strong>Semillas y frutos secos</strong>, como las pipas de girasol o las almendras.</li>
+</ul>
+<p>Un detalle curioso: la clara de huevo <em>cruda</em> contiene avidina, una proteína que se une a la biotina e impide que se absorba. Al cocinar el huevo, la avidina se desactiva y deja de ser un problema.</p>
+<p>Si quieres repasar el resto de nutrientes que influyen en el cabello, tienes más información en nuestra guía de <a href="alimentacion-pelo-sano.html">vitaminas y alimentos para un pelo sano</a>.</p>
+
+<h2>Lo que dicen los estudios sobre biotina y caída del pelo</h2>
+<p>La falta de biotina puede hacer que el pelo se caiga, y de ahí viene la fama del suplemento. El problema es dar el salto contrario: que tomar más biotina haga crecer más pelo en alguien que ya tiene suficiente.</p>
+<p>En 2017, una revisión publicada en la revista <em>Skin Appendage Disorders</em> buscó todos los casos publicados en los que la biotina había mejorado el pelo o las uñas. Encontró solo <strong>18 casos</strong>, y todos tenían una causa de fondo: enfermedades hereditarias que impiden aprovechar la biotina, el llamado síndrome del pelo impeinable (un trastorno raro de la infancia), uñas frágiles o una carencia provocada por la dieta o por un medicamento. Los autores concluyeron que <strong>no hay ensayos clínicos que demuestren que la biotina sirva para el pelo en personas sanas</strong>.</p>
+<p>A menudo se cita otro estudio, de 2016, que midió la biotina en sangre de 541 mujeres que consultaban por caída del pelo y encontró niveles bajos en un 38 %. Tiene limitaciones importantes: no había un grupo de comparación sin caída, solo una minoría tenía un motivo claro para la carencia y muchas presentaban otros problemas del cuero cabelludo que también podían explicar la caída. No demuestra que la biotina fuera la causa ni que suplementarla resolviera el problema.</p>
+<p><strong>Nivel de evidencia: limitado.</strong> La biotina funciona cuando hay una carencia real, pero no hay pruebas de que ayude al pelo de quien ya la obtiene con la dieta.</p>
+
+<h2>Quién puede tener una carencia de verdad</h2>
+<p>La deficiencia de biotina es rara en personas sanas que comen de forma variada. Los organismos sanitarios señalan algunos grupos con más riesgo:</p>
+<ul>
+<li>Personas con <strong>deficiencia de biotinidasa</strong>, una enfermedad hereditaria poco frecuente que se suele detectar en la prueba del talón del recién nacido.</li>
+<li>Personas con <strong>consumo excesivo de alcohol</strong> mantenido, porque el alcohol dificulta su absorción.</li>
+<li><strong>Embarazo y lactancia</strong>: una parte de las embarazadas desarrolla una carencia leve aunque coma bien. Aun así, la caída del pelo tras el parto suele tener otra explicación, como contamos en el artículo sobre <a href="caida-del-pelo-posparto.html">la caída del pelo posparto</a>.</li>
+<li>Quienes toman durante mucho tiempo <strong>algunos antiepilépticos</strong>, que se han asociado a niveles más bajos.</li>
+</ul>
+<p>Además de la caída del pelo, la carencia suele dar otras señales: una erupción roja y descamativa alrededor de los ojos, la nariz y la boca, uñas frágiles, conjuntivitis, cansancio o síntomas neurológicos. Que solo notes más pelo en el cepillo, sin nada más, apunta más bien a otras causas.</p>
+
+<h2>Un riesgo poco conocido: puede falsear tus análisis</h2>
+<p>Aunque no se ha descrito toxicidad por tomar biotina, sí tiene un efecto que preocupa a los médicos: <strong>interfiere con muchos análisis de sangre</strong>. Numerosas pruebas de laboratorio utilizan la biotina como parte de su mecanismo, y si tienes mucha en sangre los resultados pueden salir falsamente altos o bajos.</p>
+<p>La agencia estadounidense del medicamento (FDA) ha advertido de este problema en varias ocasiones. Entre las pruebas afectadas están las de <strong>tiroides</strong>, donde la biotina puede simular un hipertiroidismo que no existe, y la de <strong>troponina</strong>, que se usa para diagnosticar un infarto: la FDA recibió notificaciones de resultados falsamente normales, incluido un fallecimiento. El Instituto Federal Alemán de Evaluación de Riesgos (BfR) también recomienda informar siempre al médico o al laboratorio si tomas biotina, ya sea ahora o en los días previos.</p>
+<p>Por eso, si tomas un suplemento con biotina, díselo a tu médico antes de cualquier análisis y pregúntale si conviene dejarlo unos días antes.</p>
+
+<h2>Entonces, ¿merece la pena tomarla?</h2>
+<p>Para la mayoría de las personas con caída, probablemente no. Las causas más frecuentes de caída son otras: la alopecia de origen hormonal y genético, el <a href="efluvio-telogeno-estres.html">efluvio telógeno</a> tras un estrés, una enfermedad o una dieta estricta, o la falta de hierro, que sí es frecuente y que explicamos en <a href="hierro-ferritina-caida-del-pelo.html">hierro, ferritina y caída del pelo</a>. Tomar biotina «por si acaso» puede retrasar que se busque la causa real.</p>
+<p>Si quieres cuidar tu pelo desde la alimentación, apuesta por una dieta variada con proteína suficiente, huevos, legumbres, pescado y frutos secos. Y si aun así te planteas un suplemento, consúltalo antes con un profesional sanitario. Puedes leer más sobre creencias populares en nuestro artículo de <a href="mitos-sobre-el-pelo.html">mitos sobre el pelo</a>.</p>
+
+<h2>Cuándo consultar al dermatólogo</h2>
+<ul>
+<li>Si la caída dura más de tres meses o notas que el pelo clarea de forma visible.</li>
+<li>Si aparecen zonas sin pelo, picor intenso, descamación o lesiones en el cuero cabelludo.</li>
+<li>Si la caída va acompañada de cansancio, cambios de peso, problemas en la piel o en las uñas.</li>
+<li>Si estás embarazada, en lactancia o tomas medicación habitual y piensas tomar un suplemento.</li>
+</ul>
+<p>El dermatólogo puede valorar el tipo de caída y, si lo ve necesario, pedir análisis para descartar carencias o problemas hormonales. En nuestra guía sobre <a href="caida-del-cabello-causas.html">las causas de la caída del cabello</a> tienes un repaso de los tipos más habituales.</p>
+""",
+),
+dict(
 slug="canas-por-que-salen",
 title="Canas: por qué salen y qué puedes hacer",
 short="Canas",
