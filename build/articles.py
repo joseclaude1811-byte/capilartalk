@@ -3,6 +3,68 @@ Para añadir un artículo: copia un bloque, cambia slug, título, descripción, 
 
 ARTICLES = [
 dict(
+slug="alergia-al-tinte-de-pelo",
+title="Alergia al tinte de pelo: síntomas, prueba previa y alternativas",
+short="Alergia al tinte",
+desc="Picor, rojez o párpados hinchados tras teñirte pueden ser alergia al tinte. Cómo reconocerla, hacer la prueba previa y qué opciones tienes.",
+cat="Cuidados",
+date="2026-12-14",
+body="""
+<p>Teñirse el pelo es de lo más habitual: para tapar las canas, para cambiar de look o simplemente porque apetece. La mayoría de las veces no pasa nada, pero a veces, unas horas o un par de días después, aparece picor en el cuero cabelludo, rojez detrás de las orejas o los párpados hinchados. Puede ser una alergia al tinte, y conviene tomársela en serio porque suele empeorar con cada nueva exposición.</p>
+
+<h2>Qué ingrediente suele causar la alergia</h2>
+<p>El principal responsable es la <strong>parafenilendiamina</strong>, más conocida como <strong>PPD</strong>. Es un ingrediente de los tintes permanentes, los llamados de oxidación: viene incoloro en un frasco y solo se convierte en color cuando se mezcla con el oxidante (el agua oxigenada del otro frasco). Según DermNet, una referencia de dermatología de Nueva Zelanda, los tonos más oscuros suelen llevar más PPD que los claros.</p>
+<p>Un pariente cercano, la <strong>toluen-2,5-diamina</strong> (abreviada PTD), se usa también en muchos tintes, incluidos algunos que se anuncian «sin PPD». Como las dos sustancias se parecen mucho, quien reacciona a una puede reaccionar a la otra.</p>
+<p>¿Es frecuente? Una revisión publicada en 2017 en <em>Journal of Asthma and Allergy</em> recopiló estudios de personas con dermatitis a las que se hicieron pruebas de alergia en consultas de dermatología: la mediana de positivos a la PPD fue del 4 % en Europa y algo más alta en Norteamérica. Ojo, esa cifra corresponde a pacientes que ya tenían problemas de piel, no a la población general, en la que es menor.</p>
+
+<h2>Cómo reconocer una reacción al tinte</h2>
+<p>La alergia a la PPD es de tipo retardado: no salta en el momento, sino que los síntomas suelen aparecer entre unas horas y unos días después de teñirte. El Servicio Nacional de Salud británico (NHS) indica que pueden tardar hasta 72 horas. Las señales más típicas son:</p>
+<ul>
+<li><strong>Picor, escozor o sensación de tirantez</strong> en el cuero cabelludo.</li>
+<li><strong>Rojez, granitos o pequeñas ampollas</strong>, sobre todo en la línea del nacimiento del pelo, la nuca y detrás de las orejas. En pieles oscuras, la zona puede verse más oscura, morada o grisácea en lugar de roja.</li>
+<li><strong>Párpados hinchados o con picor</strong>, a veces el primer signo, porque la piel de los párpados es muy fina.</li>
+<li>En casos más intensos, <strong>hinchazón de la cara, el cuello o el cuero cabelludo</strong> y ampollas que supuran.</li>
+</ul>
+<p>No la confundas con la <strong>irritación</strong>: un escozor leve durante la aplicación que se calma al aclarar no suele indicar alergia. La alergia aparece más tarde, se extiende y empeora. Si tienes descamación o picor sin haberte teñido, quizá se trate de otra cosa, como un <a href="cuero-cabelludo-seco.html">cuero cabelludo seco</a> o una <a href="psoriasis-cuero-cabelludo.html">psoriasis</a>.</p>
+
+<h2>La prueba previa: por qué hacerla siempre</h2>
+<p>Los fabricantes indican hacer una <strong>prueba de alergia 48 horas antes</strong> de cada coloración, siguiendo las instrucciones del envase. Normalmente consiste en aplicar un poco de la mezcla en una zona pequeña, como detrás de la oreja o en la cara interna del codo, dejarla sin tapar y vigilar si aparece picor, rojez, hinchazón o ampollas en los dos días siguientes. Si notas cualquiera de esas reacciones, no te tiñas con ese producto.</p>
+<p>Hazla aunque lleves años usando el mismo tinte. La alergia de contacto se desarrolla con exposiciones repetidas, así que haber tolerado un producto antes no garantiza que lo vayas a seguir tolerando.</p>
+<p>Eso sí, la prueba casera tiene límites. La revisión de 2017 citada antes recoge un estudio pequeño (34 personas alérgicas y 49 sin alergia) en el que todas las alérgicas reaccionaron a la prueba abierta, pero los autores advierten de que puede pasar por alto reacciones débiles o que aparecen pasadas las 48 horas. Un resultado negativo reduce el riesgo, pero no lo elimina.</p>
+
+<h2>El riesgo de los tatuajes de «henna negra»</h2>
+<p>La henna natural da un tono rojizo anaranjado. La llamada «henna negra» de los tatuajes temporales que se ofrecen en playas, ferias y viajes suele llevar PPD añadida para oscurecerla y que dure más. La Agencia Española de Medicamentos y Productos Sanitarios (AEMPS) recuerda que la PPD no está permitida para aplicarse directamente sobre la piel y advierte de que estos tatuajes pueden causar picor, rojez, cicatrices y una <strong>sensibilización permanente</strong>.</p>
+<p>Ese es el gran problema: quien se ha sensibilizado con un tatuaje de henna negra puede tener después una reacción fuerte la primera vez que se tiñe el pelo. Por eso la normativa europea obliga a que los tintes con PPD avisen en el envase de que estos tatuajes aumentan el riesgo de alergia. Si te has hecho uno y tuviste reacción, coméntaselo al dermatólogo antes de teñirte.</p>
+
+<h2>Qué dice la normativa europea</h2>
+<p>El Reglamento europeo de cosméticos limita la PPD en los tintes de oxidación al <strong>2 % una vez mezclada</strong> y aplicada en el pelo, y fija el mismo tope para la PTD. Además, el envase debe incluir advertencias como estas:</p>
+<ul>
+<li>Los tintes capilares pueden causar reacciones alérgicas graves.</li>
+<li>No es para menores de 16 años.</li>
+<li>No te tiñas si tienes una erupción en la cara, el cuero cabelludo sensible, irritado o dañado, si ya has reaccionado a un tinte o a un tatuaje de henna negra.</li>
+<li>No lo uses para teñir cejas ni pestañas.</li>
+</ul>
+
+<h2>Si ya has tenido una reacción: alternativas</h2>
+<p>La sensibilización a la PPD suele durar toda la vida, así que lo prudente es <strong>no volver a usar tintes permanentes con PPD</strong>. Algunas opciones, siempre con prueba previa:</p>
+<ul>
+<li><strong>Tintes sin PPD a base de PTD:</strong> según DermNet, alrededor de la mitad de las personas alérgicas a la PPD los toleran. La otra mitad reacciona, así que mejor que lo valore un dermatólogo.</li>
+<li><strong>Tintes semipermanentes:</strong> pueden servir a muchas personas, aunque DermNet calcula que en torno a 1 de cada 10 alérgicos a la PPD también reacciona a ellos.</li>
+<li><strong>Henna natural pura:</strong> solo da tonos rojizos y no aclara. Comprueba que no lleve PPD ni otros colorantes añadidos.</li>
+<li><strong>Dejar las canas a la vista</strong> o hacer reflejos que no tocan el cuero cabelludo.</li>
+</ul>
+<p>Si sigues tiñéndote, usa guantes, no dejes el tinte más tiempo del indicado, aclara a fondo. Y recuerda que teñir con frecuencia también castiga la fibra: tienes consejos en nuestra guía sobre <a href="puntas-abiertas-pelo-quebradizo.html">puntas abiertas y pelo quebradizo</a> y, si te tiñes por las canas, en <a href="canas-por-que-salen.html">por qué salen las canas</a>.</p>
+
+<h2>Cuándo consultar</h2>
+<ul>
+<li><strong>Llama al 112 o acude a urgencias</strong> si notas hinchazón de labios, lengua o garganta, dificultad para respirar o tragar, mareo intenso o desmayo. Son raras, pero urgentes.</li>
+<li><strong>Ve al médico</strong> si la cara o los párpados se hinchan mucho, aparecen ampollas extensas o los síntomas empeoran o no mejoran en unos días.</li>
+<li><strong>Pide cita con el dermatólogo</strong> si has tenido una reacción y quieres saber qué puedes usar. Puede hacerte unas pruebas epicutáneas (parches con pequeñas cantidades de alérgenos que se leen a los pocos días) para confirmar a qué eres alérgico.</li>
+</ul>
+<p>Ante los primeros síntomas, lava bien el pelo y el cuero cabelludo con un champú suave, no te apliques remedios caseros sobre la piel irritada y, si las molestias son leves, pregunta en la farmacia.</p>
+""",
+),
+dict(
 slug="biotina-para-el-pelo",
 title="Biotina para el pelo: qué dice la evidencia antes de tomarla",
 short="Biotina",
