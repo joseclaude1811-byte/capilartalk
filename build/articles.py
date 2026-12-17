@@ -3,6 +3,72 @@ Para añadir un artículo: copia un bloque, cambia slug, título, descripción, 
 
 ARTICLES = [
 dict(
+slug="alopecia-por-traccion-peinados-tirantes",
+title="Alopecia por tracción: cuando los peinados tirantes hacen caer el pelo",
+short="Alopecia por tracción",
+desc="Coletas, moños, trenzas o extensiones muy tirantes pueden hacer caer el pelo. Cómo reconocer la alopecia por tracción a tiempo y evitarla.",
+cat="Problemas",
+date="2026-12-17",
+body="""
+<p>Una coleta alta bien tirante, un moño impecable para el trabajo, unas trenzas pegadas que aguantan semanas o unas extensiones que dan volumen al instante. Son peinados cómodos y muy habituales, pero tienen algo en común: tiran del pelo desde la raíz. Si esa tensión se repite un día tras otro, durante meses o años, el folículo acaba resintiéndose y el pelo empieza a clarear justo donde más se tensa. A eso se le llama <strong>alopecia por tracción</strong>.</p>
+<p>Si se detecta pronto, suele tener arreglo. El problema es que muchas personas no la reconocen hasta que el daño es difícil de revertir.</p>
+
+<h2>Qué es la alopecia por tracción</h2>
+<p>Es una pérdida de pelo causada por un <strong>tirón constante y mantenido</strong> sobre los folículos, casi siempre por la forma de peinarse. No es lo mismo que la tricotilomanía, en la que la persona se arranca el pelo, ni que la <a href="alopecia-areata.html">alopecia areata</a>, que es un problema autoinmune. Aquí la causa es mecánica: el pelo está sometido a una tensión que el folículo no soporta indefinidamente.</p>
+<p>Tiene dos fases. Al principio la pérdida <strong>no deja cicatriz</strong> y el pelo puede volver a crecer si se elimina la tensión. Pero si el tirón continúa mucho tiempo, el folículo se inflama de forma crónica y puede acabar sustituido por tejido cicatricial. En ese punto la pérdida pasa a ser <strong>permanente</strong>. Por eso el momento en que la detectas marca la diferencia.</p>
+
+<h2>Qué peinados y hábitos la favorecen</h2>
+<p>La Academia Americana de Dermatología (AAD) y la Asociación Británica de Dermatólogos (BAD) señalan como principales culpables:</p>
+<ul>
+<li><strong>Coletas y moños muy tirantes</strong>, sobre todo si se llevan a diario. Las coletas suelen afectar a la frente y las sienes; los moños, a los laterales y la nuca.</li>
+<li><strong>Trenzas pegadas al cuero cabelludo</strong>, rastas y trenzas finas y apretadas, en las que el pelo cae entre una trenza y otra.</li>
+<li><strong>Extensiones y postizos</strong> cosidos, pegados o fijados al pelo, que añaden peso y tensión.</li>
+<li><strong>Rulos</strong> puestos para dormir la mayoría de las noches.</li>
+<li><strong>Pinzas, horquillas y pañuelos o gorros</strong> que rozan o aprietan siempre en el mismo sitio, sobre todo con el pelo recogido muy tenso debajo.</li>
+</ul>
+<p>El riesgo aumenta cuando se combinan los peinados tirantes con <strong>alisados químicos</strong>: estos productos rompen enlaces internos de la fibra y la dejan más frágil. Un lema que repiten los especialistas resume la idea: nada de trenzas ni extensiones sobre pelo alisado químicamente.</p>
+
+<h2>A quién le pasa con más frecuencia</h2>
+<p>Puede afectar a cualquiera, incluidos niños y hombres. Es especialmente frecuente en mujeres y niñas de ascendencia africana, que a menudo llevan trenzas, extensiones o alisados, y también aparece en bailarinas, en quienes deben llevar el pelo recogido por su trabajo y en quienes lo recogen bajo un turbante, como algunos hombres sijs.</p>
+<p>Un estudio publicado en 2007 en el <em>British Journal of Dermatology</em> examinó el cuero cabelludo de 1.042 escolares africanos. Encontró alopecia por tracción en el 9,4 % del total, y en las chicas pasaba del 8,6 % en el primer curso de secundaria al 21,7 % en el último, lo que sugiere que el daño se acumula con los años de peinados tirantes. Era más frecuente con el pelo alisado. Es un estudio transversal en una sola población, así que no permite calcular el riesgo en España, pero muestra que el problema puede empezar muy pronto.</p>
+
+<h2>Señales de alarma: cómo detectarla a tiempo</h2>
+<p>La AAD recomienda revisar el nacimiento del pelo una vez al mes, porque suele ser el primer sitio donde se nota. Fíjate en estas señales:</p>
+<ul>
+<li><strong>Dolor, escozor o picor</strong> al hacerte el peinado o en los días siguientes. Si un peinado duele, está demasiado apretado.</li>
+<li><strong>Granitos o pequeñas pústulas</strong> alrededor de los pelos en las zonas que más tiran, y rojez.</li>
+<li><strong>Piel que se levanta</strong> en forma de «tienda de campaña» en la base de las trenzas.</li>
+<li><strong>Pelos rotos o más cortos</strong> en la frente y las sienes, y un nacimiento del pelo que retrocede.</li>
+<li>Unas <strong>pequeñas vainas blanquecinas</strong> que rodean el pelo cerca de la raíz y se deslizan a lo largo de él, que indican que la tracción sigue activa.</li>
+</ul>
+<p>Un detalle curioso que usan los dermatólogos es el llamado <strong>«signo del flequillo»</strong>: en el borde de la zona despoblada suele quedar una fila de pelos finos y cortos que se salvan porque no llegan a entrar en el recogido. Si la zona ya se ve <strong>lisa y brillante</strong>, sin rastro de folículos, es posible que el daño sea definitivo.</p>
+
+<h2>Cómo prevenirla sin renunciar a tus peinados</h2>
+<p>No hace falta llevar siempre el pelo suelto: se trata de reducir la tensión y no repetirla en el mismo sitio. Estas pautas siguen las recomendaciones de la AAD y la BAD:</p>
+<ul>
+<li><strong>Afloja.</strong> Un recogido ocasional tirante no es un problema; uno diario, sí. Haz coletas y moños más bajos y sueltos, y cambia su posición.</li>
+<li><strong>Alterna peinados</strong> para dar descanso a las zonas que más sufren. Tras una temporada con trenzas, deja el pelo suelto o con trenzas holgadas unos meses.</li>
+<li><strong>Trenzas más gruesas y no muy largas</strong>, que pesan menos. La AAD aconseja no mantenerlas más de 6 a 8 semanas y aflojarlas sobre todo en el nacimiento del pelo.</li>
+<li><strong>Extensiones por poco tiempo</strong>, mejor cosidas que pegadas con adhesivo, y quítalas en cuanto duelan o irriten.</li>
+<li><strong>No duermas con rulos ni con recogidos tirantes</strong>, y si llevas pañuelo o gorro, recoge el pelo de forma holgada debajo. Los pañuelos de seda o satén rozan menos.</li>
+<li><strong>Evita combinar</strong> alisados químicos o mucho calor con peinados tensos. Si usas herramientas de calor, te puede ayudar nuestra guía para <a href="secar-el-pelo-sin-danarlo.html">secar el pelo sin dañarlo</a>.</li>
+</ul>
+
+<h2>¿Vuelve a crecer el pelo?</h2>
+<p>Depende de la fase. Según la BAD, si se detecta pronto y se abandonan los peinados tirantes, el pelo puede recuperarse por completo, y el nuevo crecimiento suele empezar a notarse a partir de unos <strong>tres meses</strong>, que es lo que tarda el ciclo del pelo en reactivarse.</p>
+<p>El paso más importante del tratamiento es siempre el mismo: <strong>quitar la tensión</strong>. Además, el dermatólogo puede valorar tratamientos para calmar la inflamación o estimular el crecimiento, y en los casos con cicatriz, opciones como el trasplante capilar. Mientras, puedes disimular las zonas claras con otro peinado o fibras capilares, y proteger del sol la piel que quede al descubierto.</p>
+
+<h2>Cuándo consultar</h2>
+<p>Pide cita con el dermatólogo en cuanto notes que el pelo clarea, aunque creas que la causa es tu peinado. La AAD insiste en que nunca es demasiado pronto: la tracción puede sumarse a otras causas, como la alopecia de origen genético o un <a href="efluvio-telogeno-estres.html">efluvio telógeno</a>, y solo una exploración, a veces con dermatoscopio, permite saber qué está pasando. Consulta sobre todo si:</p>
+<ul>
+<li>Tienes zonas despobladas que no mejoran tras unos meses sin peinados tirantes.</li>
+<li>Notas dolor, granitos con pus, costras o rojez persistente en el cuero cabelludo.</li>
+<li>La piel de la zona se ve lisa y brillante.</li>
+</ul>
+<p>Si quieres repasar otros motivos por los que se cae el pelo, consulta nuestra guía sobre <a href="caida-del-cabello-causas.html">las causas de la caída del cabello</a>.</p>
+""",
+),
+dict(
 slug="alergia-al-tinte-de-pelo",
 title="Alergia al tinte de pelo: síntomas, prueba previa y alternativas",
 short="Alergia al tinte",
