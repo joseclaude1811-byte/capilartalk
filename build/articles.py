@@ -3,6 +3,67 @@ Para añadir un artículo: copia un bloque, cambia slug, título, descripción, 
 
 ARTICLES = [
 dict(
+slug="agua-dura-cal-y-pelo",
+title="Agua dura y pelo: qué le hace la cal y cómo cuidarlo",
+short="Agua dura y pelo",
+desc="La cal del agua puede dejar el pelo áspero y sin brillo, pero ¿lo hace caer? Qué dicen los estudios y qué medidas ayudan de verdad.",
+cat="Cuidados",
+date="2026-12-21",
+body="""
+<p>Te mudas de ciudad, te lavas el pelo con el mismo champú de siempre y, de repente, lo notas áspero, apagado y difícil de desenredar. Muchas veces la explicación está en el grifo: el <strong>agua dura</strong>, la que lleva mucha cal. En buena parte de España es la norma, así que conviene saber qué le hace al pelo y qué puedes hacer.</p>
+
+<h2>Qué es el agua dura y cómo saber si la tienes</h2>
+<p>La dureza del agua depende de la cantidad de <strong>calcio y magnesio</strong> que lleva disuelta. Es más alta cuando el agua procede de terrenos calizos, y no es peligrosa para la salud: es la misma que bebes. La Organización de Consumidores y Usuarios (OCU) la clasifica en grados franceses (ºf), donde 1 ºf equivale a 10 mg de carbonato cálcico por litro:</p>
+<ul>
+<li><strong>Blanda:</strong> menos de 12 ºf.</li>
+<li><strong>Moderadamente dura:</strong> de 12 a 30 ºf.</li>
+<li><strong>Dura:</strong> de 30 a 40 ºf.</li>
+<li><strong>Muy dura:</strong> más de 40 ºf.</li>
+</ul>
+<p>Según los datos municipales que recoge la OCU, ciudades como Valencia, Zaragoza o Teruel tienen agua dura o muy dura, pero la dureza cambia mucho de un municipio a otro. Para conocer la tuya, consulta el análisis que publica tu compañía de aguas o el <strong>SINAC</strong>, el sistema de información sobre el agua de consumo del Ministerio de Sanidad. Una pista casera: manchas blancas en la mampara y la grifería.</p>
+
+<h2>Qué le hace la cal al pelo</h2>
+<p>El calcio y el magnesio no se quedan solo en la mampara. El pelo los <strong>absorbe y los acumula</strong>, sobre todo en la capa externa, la cutícula. Un estudio de 2011 de la Universidad de Cincinnati y Procter &amp; Gamble, publicado en el <em>Journal of Cosmetic Science</em>, observó que lo que más influye en cuánto mineral retiene el pelo es <strong>su estado</strong>: el pelo dañado por decoloraciones tiene más puntos donde se fijan estos metales. La dureza del agua influía menos de lo esperado, e incluso el pelo lavado con agua blanda acababa reteniendo cantidades apreciables.</p>
+<p>Otro trabajo de 2011 en el <em>International Journal of Cosmetic Science</em> comprobó que estos minerales <strong>vuelven la fibra más rígida</strong>. Eso encaja con la sensación de pelo áspero y con menos brillo.</p>
+<p>Además, la cal reacciona con el jabón. Si usas <strong>pastillas de jabón tradicional</strong> para lavarte el pelo (no confundir con los champús sólidos, que suelen llevar detergentes sintéticos), con agua dura se forma un residuo insoluble que deja el pelo pesado y sin brillo. Los champús líquidos habituales toleran mejor la cal.</p>
+
+<h2>¿Debilita el pelo? Lo que dicen los estudios</h2>
+<p>Aquí la evidencia es escasa y no del todo coherente:</p>
+<ul>
+<li>Un estudio indio de 2013 en el <em>International Journal of Trichology</em> sumergió mechones de <strong>15 mujeres</strong> en agua dura o en agua destilada, diez minutos en días alternos durante un mes. <strong>No encontró diferencias</strong> en la resistencia ni en la elasticidad del pelo. Los propios autores admiten que el resultado podría cambiar con agua más dura o una exposición más larga.</li>
+<li>Un estudio paquistaní de 2018 en la misma revista usó pelo de <strong>70 hombres</strong> expuesto durante tres meses a agua muy dura de su región. En ese caso la resistencia del pelo <strong>sí bajó</strong> de forma significativa, lo que podría favorecer la rotura.</li>
+</ul>
+<p>Los dos estudios son pequeños, se hicieron en el laboratorio con mechones cortados y no con personas lavándose el pelo en casa, y usaron aguas y tiempos distintos. La conclusión honesta es que el agua dura <strong>puede</strong> contribuir a que el pelo se note más áspero y quizá algo más frágil, pero no hay pruebas sólidas de que lo dañe de forma importante.</p>
+
+<h2>¿El agua dura hace que se caiga el pelo?</h2>
+<p>Es una duda muy frecuente y la respuesta, con lo que se sabe hoy, es <strong>no</strong>: no hay estudios que demuestren que el agua dura cause alopecia. Los trabajos disponibles miden la resistencia de la fibra, no la salud del folículo, que es de donde nace el pelo.</p>
+<p>Si pierdes más pelo de lo habitual, busca otra causa, como el estrés, las hormonas, la falta de hierro o la genética. Lo explicamos en nuestra guía sobre <a href="caida-del-cabello-causas.html">las causas de la caída del cabello</a>.</p>
+
+<h2>Qué puedes hacer: medidas según su evidencia</h2>
+<p>Casi todo lo que se recomienda se basa en la química y la experiencia práctica más que en ensayos con personas. Así lo clasificamos:</p>
+<ul>
+<li><strong>Usar acondicionador después de cada lavado (evidencia moderada).</strong> No hay estudios específicos con agua dura, pero está bien demostrado que el acondicionador suaviza la cutícula, reduce la fricción y facilita el desenredado, justo lo que empeora la cal.</li>
+<li><strong>Champú clarificante o «quelante» de vez en cuando (evidencia limitada).</strong> Llevan ingredientes como el EDTA o el ácido cítrico, que atrapan los minerales para que se vayan con el aclarado. Tiene lógica química, pero faltan estudios en personas. Úsalo una vez cada una o dos semanas, porque reseca. Si dudas qué champú usar a diario, revisa <a href="como-elegir-champu.html">cómo elegir el champú adecuado</a>.</li>
+<li><strong>Aclarado con vinagre o zumo de limón diluido (evidencia limitada).</strong> Su acidez ayuda a disolver la cal en teoría, pero no hay estudios que midan su efecto en el pelo y, poco diluido, puede irritar el cuero cabelludo. Lo comentamos en <a href="remedios-caseros-para-el-pelo.html">remedios caseros para el pelo</a>.</li>
+<li><strong>Filtros de ducha (evidencia limitada).</strong> La mayoría usan carbón activo, KDF o vitamina C y están pensados para reducir el cloro, no la cal. Antes de comprar uno, comprueba si dice expresamente que reduce el calcio y el magnesio.</li>
+<li><strong>Descalcificador para toda la casa (evidencia limitada para el pelo).</strong> Sí reduce la dureza, pero no hay estudios que demuestren que mejore el pelo. En un ensayo británico publicado en 2011 en <em>PLoS Medicine</em>, con 336 niños con eczema, instalar un descalcificador no mejoró la piel más que el tratamiento habitual. Puede compensarte por otros motivos, como los electrodomésticos, no por el pelo.</li>
+</ul>
+<p>En cualquier caso, aclara bien, termina con <strong>agua tibia o fresca</strong> y evita frotar con la toalla, como explicamos al hablar de <a href="secar-el-pelo-sin-danarlo.html">cómo secar el pelo sin dañarlo</a>.</p>
+
+<h2>Si tienes el pelo teñido, decolorado o rizado</h2>
+<p>El pelo que ya ha pasado por tintes o decoloraciones absorbe más minerales, así que suele notar más la cal. En estos casos, el acondicionador y una mascarilla semanal son aún más importantes, y conviene espaciar el champú clarificante para no resecar.</p>
+<p>El pelo rizado, que ya tiende a la sequedad, puede notar más la aspereza que deja la cal. Te puede ayudar nuestra <a href="cuidar-el-pelo-rizado.html">rutina para cuidar el pelo rizado</a>. Y si las puntas se abren con facilidad, repasa cómo prevenir las <a href="puntas-abiertas-pelo-quebradizo.html">puntas abiertas y el pelo quebradizo</a>.</p>
+
+<h2>Cuándo consultar</h2>
+<p>La cal no es un problema médico, pero a veces se le culpa de algo que tiene otra causa. Pide cita con el dermatólogo si:</p>
+<ul>
+<li>Pierdes más pelo de lo normal durante semanas, o ves zonas con menos densidad.</li>
+<li>Tienes picor, descamación, rojez o costras en el cuero cabelludo que no mejoran al cambiar de champú. Puede tratarse de <a href="caspa-dermatitis-seborreica.html">dermatitis seborreica</a>, psoriasis u otro problema con tratamiento propio.</li>
+</ul>
+<p>Si además se te reseca, sobre todo en invierno, lee nuestra guía sobre el <a href="cuero-cabelludo-seco.html">cuero cabelludo seco</a>.</p>
+""",
+),
+dict(
 slug="alopecia-por-traccion-peinados-tirantes",
 title="Alopecia por tracción: cuando los peinados tirantes hacen caer el pelo",
 short="Alopecia por tracción",
