@@ -3,6 +3,69 @@ Para añadir un artículo: copia un bloque, cambia slug, título, descripción, 
 
 ARTICLES = [
 dict(
+slug="alisado-de-keratina-riesgos",
+title="Alisado de keratina: cómo funciona, qué riesgos tiene y qué mirar en la etiqueta",
+short="Alisado de keratina",
+desc="Formaldehído, ácido glioxílico, daño en la fibra: qué se sabe de los riesgos del alisado de keratina o brasileño y qué comprobar antes de hacértelo.",
+cat="Cuidados",
+date="2026-12-24",
+body="""
+<p>Pelo liso, sin encrespamiento y fácil de peinar durante meses. El alisado de keratina, también llamado alisado brasileño, promete mucho y suena inofensivo: al fin y al cabo, la keratina es la proteína de la que está hecho el pelo. Pero lo que alisa no es la keratina, sino otros ingredientes del producto, y algunos preocupan a las autoridades sanitarias. Esto es lo que conviene saber antes de pedir cita.</p>
+
+<h2>Cómo funciona de verdad</h2>
+<p>El procedimiento suele ser parecido en todos los salones: se lava el pelo, se aplica el producto, se deja actuar, se seca y se pasa la plancha muy caliente para «sellarlo». Según la Cleveland Clinic, el resultado puede durar hasta unos seis meses si no se lava el pelo con demasiada frecuencia.</p>
+<p>La clave está en la combinación de <strong>un activo químico y calor</strong>. Tradicionalmente ese activo era el <strong>formaldehído</strong>, que crea uniones nuevas entre las proteínas del pelo y lo mantiene liso. Una revisión de 33 estudios publicada en 2022 en <em>Anais Brasileiros de Dermatologia</em> señala que no hay pruebas de que la keratina del producto penetre en la fibra, que es como se suele explicar su efecto.</p>
+<p>No es lo mismo que los alisados con hidróxidos o tioglicolato, que rompen los enlaces internos de la fibra y cambian la forma del pelo hasta que crece el nuevo. Esos tienen sus propios riesgos y no los tratamos aquí.</p>
+
+<h2>El problema del formaldehído</h2>
+<p>El formaldehído está clasificado como <strong>cancerígeno para las personas</strong> por la Agencia Internacional para la Investigación del Cáncer. El riesgo depende de cuánto y durante cuánto tiempo se respira, por lo que preocupa sobre todo en quienes trabajan a diario con estos productos. Además, su vapor puede causar a corto plazo:</p>
+<ul>
+<li>Irritación de ojos, nariz y garganta.</li>
+<li>Tos, pitidos al respirar o dolor de cabeza.</li>
+<li>Erupciones y dermatitis alérgica de contacto.</li>
+</ul>
+<p>En la Unión Europea <strong>está prohibido como ingrediente cosmético</strong>, pero siguen apareciendo productos que lo llevan. En mayo de 2026, la Agencia Española de Medicamentos y Productos Sanitarios (AEMPS) ordenó retirar dos tratamientos capilares por contenerlo, y en julio de 2025 ya se habían retirado otros dos kits de alisado por incumplir la normativa europea de cosméticos.</p>
+
+<h2>«Sin formol» no significa sin riesgo: el ácido glioxílico</h2>
+<p>Muchos alisados «sin formol» lo sustituyen por <strong>ácido glioxílico</strong>. Tiene dos inconvenientes. El primero es que, según la revisión de 2022, también <strong>puede liberar formaldehído al calentarse</strong> con la plancha.</p>
+<p>El segundo es más reciente: se ha relacionado con casos de <strong>daño renal agudo</strong>. La explicación más aceptada es que una parte se absorbe a través del cuero cabelludo y el cuerpo la transforma en oxalato, que forma cristales en los riñones. Esto es lo que se sabe:</p>
+<ul>
+<li>En enero de 2025, la agencia sanitaria francesa (ANSES) contó <strong>46 casos</strong>, entre los publicados y los notificados en Francia, y calificó de «muy probable» el papel del ácido glioxílico. Recomienda no usar alisadores que lo contengan.</li>
+<li>Un hospital de Tel Aviv describió en 2025, en la revista <em>Clinical Toxicology</em>, a <strong>13 mujeres</strong> atendidas por náuseas, vómitos o dolor abdominal tras un alisado de este tipo. Doce tenían daño renal agudo. Ninguna necesitó diálisis ni falleció.</li>
+<li>En diciembre de 2026, el comité científico europeo que evalúa los cosméticos (SCCS) publicó un dictamen <strong>preliminar</strong> que concluye que su uso en productos alisadores no es seguro. Está abierto a comentarios hasta febrero de 2027, así que todavía no es definitivo.</li>
+</ul>
+<p>Pongámoslo en contexto: son series de casos, no estudios que permitan calcular la probabilidad de que te ocurra. Se conocen pocos casos en comparación con lo extendidos que están estos tratamientos, aunque es posible que otros no se hayan reconocido. Aun así, es un riesgo serio para un beneficio puramente estético.</p>
+
+<h2>Qué le hace al pelo</h2>
+<p>Que el pelo se vea más brillante no significa que esté más sano. En pruebas de laboratorio recogidas en la revisión de 2022, tanto el formaldehído como el ácido glioxílico <strong>redujeron la resistencia a la rotura</strong> y la capacidad del pelo para retener agua, y el daño fue mayor con el ácido glioxílico. También se han descrito cambios de color, algo importante si llevas tinte o mechas.</p>
+<p>La evidencia es limitada: hay pocos estudios, muchos se hacen con mechones cortados y los efectos a largo plazo no se conocen bien. Si tu pelo ya está decolorado o se parte con facilidad, parte con desventaja. Repasa antes cómo cuidar las <a href="puntas-abiertas-pelo-quebradizo.html">puntas abiertas y el pelo quebradizo</a>.</p>
+
+<h2>Qué comprobar antes de hacértelo</h2>
+<p>Lo más prudente es evitar los productos con cualquiera de estos dos ingredientes. Pide ver el envase original y busca en la lista de ingredientes:</p>
+<ul>
+<li><strong>Formaldehído y similares:</strong> <em>formaldehyde</em>, <em>formalin</em> o <em>methylene glycol</em>.</li>
+<li><strong>Ácido glioxílico:</strong> <em>glyoxylic acid</em>.</li>
+<li><strong>Derivados que pueden transformarse en él:</strong> <em>glyoxyloyl carbocysteine</em> y <em>glyoxyloyl keratin amino acids</em>. La ANSES pide precaución con ellos.</li>
+</ul>
+<p>Otras señales para decir que no: que no te enseñen la etiqueta, que el producto venga en un bote sin identificar, que el local no esté bien ventilado o que notes picor de ojos y un olor muy fuerte. Tampoco te lo hagas con <strong>heridas, irritación o eczema</strong> en el cuero cabelludo, y evita los kits caseros comprados en webs de origen dudoso.</p>
+<p>La Cleveland Clinic lo desaconseja además <strong>durante el embarazo</strong>. Si tienes una enfermedad renal, asma o alergia al formaldehído, habla antes con tu médico.</p>
+
+<h2>Alternativas para controlar el encrespamiento</h2>
+<p>Ninguna deja el pelo liso durante meses, pero son más suaves:</p>
+<ul>
+<li><strong>Acondicionador en cada lavado y productos sin aclarado (evidencia buena para suavizar).</strong> Reducen la fricción y el encrespamiento, aunque el efecto se va con el lavado.</li>
+<li><strong>Alisado puntual con secador o plancha (funciona, pero con cuidado).</strong> Usa protector térmico, temperatura moderada y el pelo completamente seco antes de la plancha. Te lo contamos en <a href="secar-el-pelo-sin-danarlo.html">cómo secar el pelo sin dañarlo</a>.</li>
+<li><strong>Trabajar tu textura natural.</strong> A veces lo que parece encrespamiento es una onda o un rizo mal hidratado. Prueba unas semanas la <a href="cuidar-el-pelo-rizado.html">rutina para el pelo rizado</a>.</li>
+</ul>
+<p>Si aun así decides alisártelo, no lo combines con otros tratamientos químicos y evita los <a href="alopecia-por-traccion-peinados-tirantes.html">peinados tirantes</a>, que suman tensión a una fibra ya debilitada.</p>
+
+<h2>Cuándo consultar</h2>
+<p>Acude a <strong>urgencias</strong> si durante el alisado o en las horas siguientes tienes náuseas, vómitos, dolor abdominal o en la zona lumbar, orinas menos o sientes un cansancio extraño. Di expresamente que te has hecho un alisado y, si puedes, lleva el nombre o una foto del producto: es un dato que el médico puede no imaginar. Ve también si te cuesta respirar.</p>
+<p>Pide cita con el <strong>dermatólogo</strong> si te aparecen escozor persistente, ampollas, costras o eczema en el cuero cabelludo, o si pierdes pelo después del tratamiento. En nuestra guía sobre <a href="caida-del-cabello-causas.html">las causas de la caída del cabello</a> verás cómo distinguir otros motivos.</p>
+<p>Cualquier reacción a un cosmético se puede notificar en <strong>NotificaCS</strong>, el portal de la AEMPS. Ayuda a detectar y retirar productos peligrosos.</p>
+""",
+),
+dict(
 slug="agua-dura-cal-y-pelo",
 title="Agua dura y pelo: qué le hace la cal y cómo cuidarlo",
 short="Agua dura y pelo",
