@@ -3,7 +3,6 @@
 Uso: python3 build/build.py
 Antes de publicar: rellena DOMAIN y ADSENSE_CLIENT (ca-pub-...) cuando los tengas."""
 import json, re, html, os, sys
-from datetime import date
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(os.path.dirname(HERE), "docs")
@@ -85,7 +84,7 @@ def head(title, desc, path, ld=None, og_type="website", noindex=False):
 FOOT = f"""</main>
 <footer class="band"><div class="wrap">
   <div class="about"><a class="logo" href="index.html" style="color:var(--ink)"><b>Capilar<span>Talk</span></b></a><p class="muted" style="margin-top:10px">Divulgación sobre salud capilar: cuidados, problemas comunes y remedios explicados con honestidad sobre lo que funciona.</p></div>
-  <div><h2 class="fh">Contenido</h2><ul><li><a href="articulos.html">Todos los artículos</a></li><li><a href="index.html#remedios">Remedios caseros</a></li><li><a href="index.html#rutina">Generador de rutina</a></li><li><a href="sobre-nosotros.html">Sobre nosotros</a></li><li><a href="contacto.html">Contacto</a></li></ul></div>
+  <div><h2 class="fh">Contenido</h2><ul><li><a href="articulos.html">Todos los artículos</a></li><li><a href="index.html#remedios">Remedios caseros</a></li><li><a href="index.html#rutina">Generador de rutina</a></li><li><a href="sobre-nosotros.html">Sobre nosotros</a></li><li><a href="metodologia.html">Cómo trabajamos</a></li><li><a href="contacto.html">Contacto</a></li></ul></div>
   <div><h2 class="fh">Legal</h2><ul><li><a href="aviso-legal.html">Aviso legal</a></li><li><a href="privacidad.html">Política de privacidad</a></li><li><a href="cookies.html">Política de cookies</a></li><li><button type="button" class="linkbtn" id="cookieprefs">Configurar cookies</button></li></ul></div>
 </div>
 <p class="legal">© 2026 CapilarTalk. Contenido con fines informativos y educativos. No constituye consejo médico, diagnóstico ni tratamiento; ante cualquier duda sobre tu salud capilar consulta con un médico o dermatólogo.</p>
@@ -102,6 +101,17 @@ ORG = {"@type": "Organization", "name": SITE, "url": DOMAIN + "/", "logo": DOMAI
 DISCLAIMER = '<div class="notice" role="note"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor" opacity=".15"/><path d="M12 6v8M12 17.5v.5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg><p><strong>Aviso:</strong> este contenido es divulgativo y no sustituye la valoración de un médico o dermatólogo. Si tienes una caída brusca, calvas, dolor o picor intenso, consulta con un profesional.</p></div>'
 
 def words(h): return len(re.sub(r"<[^>]+>", " ", h).split())
+
+def fechas(a):
+    """Fecha de publicación y, si el contenido ha cambiado de verdad, la de revisión (clave opcional `updated`)."""
+    t = f'Publicado el <time datetime="{a["date"]}">{fecha(a["date"])}</time>'
+    u = a.get("updated")
+    return t + (f' · Ampliado y revisado el <time datetime="{u}">{fecha(u)}</time>' if u and u != a["date"] else "")
+
+def fuentes(a):
+    if not a.get("sources"): sys.exit(f'Falta "sources" en el artículo {a["slug"]}')
+    lis = "".join(f'<li><a href="{esc(u)}" rel="noopener">{esc(t)}</a></li>' for t, u in a["sources"])
+    return f'<section class="sources"><h2>Fuentes</h2><ul>{lis}</ul><p class="small muted">Cómo elegimos las fuentes y valoramos la evidencia: <a href="metodologia.html">nuestra metodología</a>. ¿Ves un error? <a href="contacto.html">Escríbenos</a>.</p></section>'
 
 def card(a):
     return f'<a class="acard" href="{a["slug"]}.html"><span class="cat">{esc(a["cat"])}</span><h3>{esc(a["title"])}</h3><p>{esc(a["desc"])}</p><span class="rt">{max(3, round(words(a["body"])/200))} min de lectura</span></a>'
@@ -124,7 +134,7 @@ for i, a in enumerate(ARTICLES):
     rel = [x for x in ARTICLES if x is not a][:]
     rel = (rel[i:] + rel[:i])[:3]
     mins = max(3, round(words(a["body"]) / 200))
-    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": a["title"], "description": a["desc"], "datePublished": a["date"], "dateModified": a["date"], "inLanguage": "es", "author": ORG, "publisher": ORG, "mainEntityOfPage": f'{DOMAIN}/{a["slug"]}.html'},
+    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": a["title"], "description": a["desc"], "datePublished": a["date"], "dateModified": a.get("updated", a["date"]), "inLanguage": "es", "author": ORG, "publisher": ORG, "mainEntityOfPage": f'{DOMAIN}/{a["slug"]}.html'},
           {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
               {"@type": "ListItem", "position": 1, "name": "Inicio", "item": DOMAIN + "/"},
               {"@type": "ListItem", "position": 2, "name": "Artículos", "item": DOMAIN + "/articulos.html"},
@@ -136,9 +146,10 @@ for i, a in enumerate(ARTICLES):
     <nav class="crumbs" aria-label="Migas de pan"><a href="index.html">Inicio</a> › <a href="articulos.html">Artículos</a> › <span>{esc(a["short"])}</span></nav>
     <span class="cat">{esc(a["cat"])}</span>
     <h1>{esc(a["title"])}</h1>
-    <p class="meta">Equipo editorial de CapilarTalk · Actualizado el <time datetime="{a["date"]}">{fecha(a["date"])}</time> · {mins} min de lectura</p>
+    <p class="meta">Por <a href="metodologia.html">CapilarTalk</a> · {fechas(a)} · {mins} min de lectura</p>
     <p class="lead">{esc(a["desc"])}</p>
     <div class="prose">{body}</div>
+    {fuentes(a)}
     {DISCLAIMER}
     {ad("final del artículo")}
   </div>
@@ -171,6 +182,26 @@ write("articulos.html", listing)
 
 # ---------- portada ----------
 home = open(os.path.join(HERE, "home_body.html"), encoding="utf-8").read()
+DATA = json.load(open(os.path.join(HERE, "home_data.json"), encoding="utf-8"))
+GUIA = {"caida": "caida-del-cabello-causas", "caspa": "caspa-dermatitis-seborreica", "graso": "cuero-cabelludo-graso", "seco": "cuero-cabelludo-seco", "rotura": "puntas-abiertas-pelo-quebradizo", "picor": "cuero-cabelludo-seco"}
+NOMBRE = {p["id"]: p["n"] for p in DATA["problemas"]}
+EVID = ["", "Limitada", "Moderada", "Buena"]
+def prob(p):
+    return f'<article class="prob" id="p-{p["id"]}"><div class="ico"><svg width="34" height="34" viewBox="0 0 48 48" aria-hidden="true"><path d="{p["ico"]}" stroke="#4a2a1f" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>{esc(p["n"])}</h3><dl><div><dt>Cómo se nota</dt><dd>{esc(p["s"])}</dd></div><div><dt>Causas habituales</dt><dd>{esc(p["c"])}</dd></div><div><dt>Qué ayuda</dt><dd>{esc(p["a"])}</dd></div></dl><div class="doc"><b>Consulta si:</b> {esc(p["d"])}</div><a class="more" href="{GUIA[p["id"]]}.html">Leer la guía completa</a></article>'
+def rem(r):
+    dots = "".join(f'<i class="{"on" if i <= r["e"] else ""}"></i>' for i in (1, 2, 3))
+    src = f'<a href="{esc(r["url"])}" rel="noopener">{esc(r["f"])}</a>' if r.get("url") else esc(r["f"])
+    tags = "".join(f'<span class="tag">{esc(NOMBRE[x])}</span>' for x in r["p"])
+    return f'<article class="rem" data-p="{" ".join(r["p"])}"><div class="top"><h3>{esc(r["n"])}</h3><span class="ev" aria-label="Evidencia {EVID[r["e"]].lower()}">{dots} {EVID[r["e"]]}</span></div><div class="tags">{tags}</div><p style="margin:0">{esc(r["u"])}</p><div class="care"><b>Precaución:</b> {esc(r["k"])}</div><div class="src">{src}</div></article>'
+for k, v in {
+    "probchips": "".join(f'<a class="chip" style="display:inline-flex;align-items:center;text-decoration:none" href="#p-{p["id"]}">{esc(p["n"])}</a>' for p in DATA["problemas"]),
+    "probs": "".join(map(prob, DATA["problemas"])),
+    "remchips": '<button class="chip" type="button" data-f="all" aria-pressed="true">Todos</button>' + "".join(f'<button class="chip" type="button" data-f="{p["id"]}" aria-pressed="false">{esc(p["n"])}</button>' for p in DATA["problemas"]),
+    "rems": "".join(map(rem, DATA["remedios"])),
+    "food": "".join(f'<div class="nut"><h3>{esc(n)}</h3><p>{esc(t)}</p></div>' for n, t in DATA["nutrientes"]),
+    "myths": "".join(f'<div class="myth"><span class="verdict {"v-r" if v else "v-m"}">{"Realidad" if v else "Mito"}</span><h3>{esc(n)}</h3><p>{esc(t)}</p></div>' for v, n, t in DATA["mitos"]),
+}.items():
+    home = home.replace("{{" + k + "}}", v)
 home_js = open(os.path.join(HERE, "home.js"), encoding="utf-8").read()
 latest = f"""
 <section class="band" id="articulos"><div class="wrap">
@@ -201,17 +232,14 @@ simple("sobre-nosotros.html", "Sobre nosotros", "Quiénes somos en CapilarTalk, 
 <p class="lead">CapilarTalk es un proyecto divulgativo independiente sobre salud capilar, creado por {OWNER} en 2026.</p>
 <h2>Por qué existe CapilarTalk</h2>
 <p>En internet abundan los consejos sobre el pelo, pero pocos explican cuánta ciencia hay detrás de cada uno. Nuestro objetivo es ofrecer información clara y útil sobre el cuidado del cabello y del cuero cabelludo, diferenciando lo que tiene respaldo científico de lo que es tradición o moda, y recordando siempre cuándo conviene acudir a un profesional.</p>
+<h2>Quién está detrás</h2>
+<p>{OWNER} es el titular y responsable de la web. CapilarTalk no es una clínica ni una publicación médica: los artículos no los firma ni los revisa un médico. Por eso enlazamos las fuentes al final de cada uno, para que puedas comprobar lo que decimos.</p>
 <h2>Cómo elaboramos el contenido</h2>
-<ul>
-<li>Partimos de fuentes de calidad: guías de sociedades dermatológicas, revisiones científicas y ensayos clínicos publicados.</li>
-<li>Cuando un remedio se apoya en estudios pequeños, lo decimos y lo clasificamos con un nivel de evidencia: buena, moderada o limitada.</li>
-<li>Escribimos en un lenguaje sencillo, sin promesas milagrosas ni alarmismo.</li>
-<li>Revisamos y actualizamos los artículos cuando aparece información nueva, e indicamos la fecha de actualización en cada uno.</li>
-</ul>
+<p>Explicamos paso a paso cómo elegimos las fuentes, cómo clasificamos los remedios, para qué usamos inteligencia artificial y cómo corregimos errores en la página <a href="metodologia.html">Cómo trabajamos</a>.</p>
 <h2>Lo que no hacemos</h2>
 <ul>
 <li>No diagnosticamos ni recomendamos tratamientos personalizados.</li>
-<li>No vendemos productos ni aceptamos contenido patrocinado sin señalarlo claramente.</li>
+<li>No vendemos productos. Si algún día publicamos contenido patrocinado, lo señalaremos con claridad.</li>
 <li>Los anuncios que ves en la web los gestiona Google y no influyen en lo que escribimos.</li>
 </ul>
 <h2>Aviso de salud</h2>
@@ -220,10 +248,43 @@ simple("sobre-nosotros.html", "Sobre nosotros", "Quiénes somos en CapilarTalk, 
 <p>¿Has visto un error o quieres proponernos un tema? Escríbenos desde la página de <a href="contacto.html">contacto</a>.</p>
 """)
 
+simple("metodologia.html", "Cómo trabajamos", "Cómo elige CapilarTalk sus fuentes, clasifica la evidencia de los remedios, usa la inteligencia artificial y corrige errores.", f"""
+<p class="lead">Escribimos sobre salud sin ser médicos. Estas son las reglas que seguimos y también nuestros límites.</p>
+<h2>De dónde sale la información</h2>
+<ul>
+<li>Revisiones y ensayos publicados en revistas científicas, normalmente a través de PubMed.</li>
+<li>Organismos sanitarios y reguladores, como la AEMPS, la Comisión Europea, la FDA o los CDC.</li>
+<li>Sociedades médicas, como la Academia Americana de Dermatología o la Asociación Española de Pediatría.</li>
+</ul>
+<p>Cada artículo termina con sus fuentes enlazadas. Muchas están en inglés. No usamos como prueba testimonios, publicaciones de redes sociales ni páginas de marcas.</p>
+<h2>Cómo clasificamos los remedios</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Nivel</th><th>Qué exigimos</th><th>Ejemplo</th></tr></thead><tbody>
+<tr><td><strong>Buena</strong></td><td>Varios ensayos en personas o uso médico establecido</td><td>Champú con ketoconazol para la caspa</td></tr>
+<tr><td><strong>Moderada</strong></td><td>Al menos un ensayo controlado con resultado positivo</td><td>Champú con árbol de té para la caspa</td></tr>
+<tr><td><strong>Limitada</strong></td><td>Estudios muy pequeños, sin placebo o solo de laboratorio</td><td>Aceite de romero para la caída</td></tr>
+</tbody></table></div>
+<p>El nivel indica cuánto se sabe, no cuánto funciona. Un remedio con evidencia limitada puede acabar siendo útil o no servir de nada.</p>
+<h2>Inteligencia artificial</h2>
+<p>Usamos herramientas de inteligencia artificial para buscar fuentes, redactar los textos y programar la web. Pueden equivocarse, y por eso enlazamos los estudios. No inventamos testimonios, autores ni credenciales.</p>
+<h2>Correcciones y actualizaciones</h2>
+<p>Si encuentras un error, escríbenos a {CONTACT_EMAIL} con el enlace del artículo. Solo cambiamos la fecha de revisión cuando el contenido cambia de verdad.</p>
+<p><strong>26 de diciembre de 2026.</strong> Ampliamos 24 artículos y añadimos fuentes a todos. Estas son las correcciones más importantes:</p>
+<ul>
+<li>Retiramos la piritiona de zinc de los consejos sobre caspa, porque está prohibida en cosméticos en la Unión Europea desde 2022.</li>
+<li>El aceite de coco pasa de evidencia moderada a limitada: solo se ha probado en mechones de laboratorio.</li>
+<li>Dejamos de recomendar mezclas caseras con aceite de árbol de té y añadimos el límite europeo del 2 % en champús.</li>
+<li>Matizamos el estudio sobre el secador, los datos de caída posparto y la frecuencia de la psoriasis en el cuero cabelludo.</li>
+</ul>
+<h2>Publicidad</h2>
+<p>La web se financia o se financiará con anuncios de Google. Los anunciantes no eligen los temas ni ven los artículos antes de publicarse.</p>
+<h2>Lo que no podemos hacer</h2>
+<p>No diagnosticamos, no valoramos fotos y no recomendamos tratamientos personales. Si algo te preocupa, consulta con tu médico o dermatólogo.</p>
+""")
+
 simple("contacto.html", "Contacto", "Contacta con CapilarTalk para dudas, sugerencias de temas o correcciones.", f"""
-<p class="lead">¿Tienes una sugerencia, has encontrado un error o quieres colaborar? Escríbenos y te responderemos lo antes posible.</p>
+<p class="lead">¿Tienes una sugerencia, has encontrado un error o quieres colaborar? Este es el sitio.</p>
 <p>No podemos responder consultas médicas personales ni valorar fotos de tu cuero cabelludo; para eso, acude a un dermatólogo.</p>
-<p class="panel" style="font-size:19px">Escríbenos a <strong>{CONTACT_EMAIL}</strong> y te responderemos lo antes posible.</p>
+<p class="panel" style="font-size:19px">Escríbenos a <a href="mailto:{CONTACT_EMAIL}"><strong>{CONTACT_EMAIL}</strong></a> y te responderemos lo antes posible.</p>
 <p>Si quieres proponer una colaboración o citar alguno de nuestros artículos, usa la misma dirección indicando "Colaboración" en el asunto.</p>
 """)
 
@@ -299,10 +360,11 @@ write("404.html", head("Página no encontrada", "La página que buscas no existe
 <section class="band"><div class="wrap"><h2>Quizá te interese</h2><div class="cards">""" + "".join(card(a) for a in ARTICLES[:3]) + "</div></div></section>\n" + FOOT + "</body>\n</html>\n")
 
 # ---------- archivos SEO ----------
-pages = ["index.html", "articulos.html"] + [a["slug"] + ".html" for a in ARTICLES] + ["sobre-nosotros.html", "contacto.html", "aviso-legal.html", "privacidad.html", "cookies.html"]
-today = date.today().isoformat()
+pages = ["index.html", "articulos.html"] + [a["slug"] + ".html" for a in ARTICLES] + ["sobre-nosotros.html", "metodologia.html", "contacto.html", "aviso-legal.html", "privacidad.html", "cookies.html"]
+nuevo = max(a.get("updated", a["date"]) for a in ARTICLES)
+lastmod = {a["slug"] + ".html": a.get("updated", a["date"]) for a in ARTICLES} | {"index.html": nuevo, "articulos.html": nuevo}
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
-    f'  <url><loc>{DOMAIN}/{"" if p == "index.html" else p}</loc><lastmod>{today}</lastmod></url>\n' for p in pages) + "</urlset>\n"
+    f'  <url><loc>{DOMAIN}/{"" if p == "index.html" else p}</loc>{f"<lastmod>{lastmod[p]}</lastmod>" if p in lastmod else ""}</url>\n' for p in pages) + "</urlset>\n"
 write("sitemap.xml", sm)
 write("CNAME", DOMAIN.replace("https://", "") + "\n")
 write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {DOMAIN}/sitemap.xml\n")

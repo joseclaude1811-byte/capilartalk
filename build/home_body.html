@@ -85,8 +85,8 @@
     <h2>Problemas capilares más comunes</h2>
     <p class="muted">Qué los causa, qué suele ayudar y en qué momento conviene pedir cita. Toca un problema para ir directo a él.</p>
   </div>
-  <div class="chips" id="probchips" role="group" aria-label="Filtrar por problema"></div>
-  <div class="grid3" id="probs" style="margin-top:22px"></div>
+  <div class="chips" id="probchips" role="group" aria-label="Ir a un problema">{{probchips}}</div>
+  <div class="grid3" id="probs" style="margin-top:22px">{{probs}}</div>
 </div></section>
 
 <section class="band rem-band" id="remedios"><div class="wrap">
@@ -94,16 +94,16 @@
     <h2>Remedios caseros, con su nivel de evidencia</h2>
     <p class="muted">Muchos remedios populares solo cuentan con estudios pequeños. Filtra por problema. Te decimos cómo usarlos, qué precauciones tomar y cuánta ciencia hay detrás.</p>
   </div>
-  <div class="chips" id="remchips" role="group" aria-label="Filtrar remedios"></div>
+  <div class="chips" id="remchips" role="group" aria-label="Filtrar remedios">{{remchips}}</div>
   <div class="evkey"><span><b>3 marcas</b>: varios ensayos o uso médico establecido</span><span><b>2</b>: algún ensayo controlado</span><span><b>1</b>: estudios muy pequeños o solo de laboratorio</span></div>
-  <div class="rems" id="rems"></div>
+  <div class="rems" id="rems">{{rems}}</div>
   <p class="small muted" style="margin-top:18px">Haz siempre una prueba en una pequeña zona de piel 24 horas antes de aplicar un aceite o mezcla nueva. Los aceites esenciales nunca se aplican puros.</p>
 </div></section>
 
 <section class="band" id="rutina"><div class="wrap">
   <div class="sechead">
     <h2>Arma tu rutina capilar</h2>
-    <p class="muted">Elige tu tipo de cuero cabelludo y de pelo, y te proponemos una rutina básica para empezar. Ajusta según cómo responda tu pelo.</p>
+    <p class="muted">Elige tu tipo de cuero cabelludo y de pelo, y te proponemos una rutina básica para empezar. Ajusta según cómo responda tu pelo. ¿Se te cae más de lo normal? Prueba la <a href="efluvio-telogeno-estres.html#efcalc">calculadora del desencadenante</a>.</p>
   </div>
   <div class="routine">
     <form class="panel" id="rform" onsubmit="return false">
@@ -130,7 +130,7 @@
     <h2>Lo que comes también se nota en el pelo</h2>
     <p class="muted">El folículo es uno de los tejidos que más rápido se renueva. Las carencias de algunos nutrientes se asocian a caída; los suplementos solo ayudan si de verdad falta algo.</p>
   </div>
-  <div class="food" id="food"></div>
+  <div class="food" id="food">{{food}}</div>
 </div></section>
 
 <section class="band" id="mitos"><div class="wrap">
@@ -138,7 +138,7 @@
     <h2>Mitos y realidades</h2>
     <p class="muted">Lo que se repite en la peluquería y en redes, contrastado con lo que se sabe.</p>
   </div>
-  <div class="myths" id="myths"></div>
+  <div class="myths" id="myths">{{myths}}</div>
 </div></section>
 
 <section class="band docband"><div class="wrap grid">
@@ -161,7 +161,7 @@
   <details open><summary>¿Cuántas veces a la semana debería lavarme el pelo?</summary><p>Depende de tu cuero cabelludo, no de una norma fija. Si es graso, lavarlo a diario con un champú suave no hace daño. Si es seco o tienes el pelo rizado, suele bastar con una o dos veces por semana. Usa la herramienta de rutina de arriba como punto de partida.</p></details>
   <details><summary>¿El aceite de romero hace crecer el pelo?</summary><p>Hay un ensayo pequeño de 2015 en el que el aceite de romero dio resultados similares al minoxidil al 2 % tras seis meses en alopecia androgenética. Es prometedor, pero es un único estudio con pocos participantes. Si tu caída es importante, consulta: hay tratamientos con mucha más evidencia.</p></details>
   <details><summary>¿Por qué se me cae más el pelo en otoño?</summary><p>Muchas personas notan más caída estacional a finales de verano y en otoño. Suele ser un aumento temporal de pelos en fase telógena y se normaliza en unas semanas. Si dura más de tres meses, conviene revisarlo.</p></details>
-  <details><summary>¿El estrés puede provocar caída?</summary><p>Sí. Un estrés fuerte, una enfermedad con fiebre, una cirugía, un parto o una dieta muy restrictiva pueden adelantar la fase de reposo de muchos pelos a la vez. La caída (efluvio telógeno) aparece de 2 a 3 meses después y suele recuperarse sola en 6 a 9 meses.</p></details>
+  <details><summary>¿El estrés puede provocar caída?</summary><p>Sí. Un estrés fuerte, una enfermedad con fiebre, una cirugía, un parto o una dieta muy restrictiva pueden adelantar la fase de reposo de muchos pelos a la vez. La caída (efluvio telógeno) aparece de 2 a 3 meses después y en la mayoría de los casos se recupera sola.</p></details>
   <details><summary>¿Debo tomar biotina para el pelo?</summary><p>Solo si tienes déficit, que es poco frecuente. Además, la biotina en dosis altas puede alterar algunos análisis de sangre, incluidos los de tiroides y corazón, así que avisa a tu médico si la tomas.</p></details>
   <details><summary>¿Los champús sin sulfatos son mejores?</summary><p>Son más suaves y pueden venir bien a pelo seco, rizado o teñido. Un cuero cabelludo graso a veces necesita un champú con algo más de capacidad limpiadora. No hay un champú mejor para todo el mundo.</p></details>
 </div></section>
