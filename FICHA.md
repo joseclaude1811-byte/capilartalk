@@ -13,7 +13,7 @@
 | Instrucciones para Claude | `CLAUDE.md` en este repositorio |
 
 ## Contenido automático
-- Tarea programada **"CapilarTalk: nuevo artículo"**: lunes y jueves (hora de Madrid). Escribe un artículo siguiendo `CLAUDE.md`, lo publica y avisa con el enlace.
+- Tarea programada **"CapilarTalk: nuevo artículo"**: lunes y jueves (hora de Madrid). Escribe un artículo siguiendo `CLAUDE.md` y lo deja en un pull request. Jose lo revisa y lo publica al fusionar (decidido el 26/12/2026).
 
 ## Pendiente
 1. Dominio capilartalk.es: en Arsys poner "Gestión libre" y DNS: 4 registros A `@` a 185.199.108.153, .109.153, .110.153 y .111.153; CNAME `www` a joseclaude1811-byte.github.io. En GitHub Pages, dominio personalizado capilartalk.es y, cuando la comprobación salga en verde, marcar *Enforce HTTPS*.
