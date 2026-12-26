@@ -189,3 +189,20 @@ mark.fill{background:#ffe58a;color:#3a2a00;padding:0 4px;border-radius:4px}
 #cmsg{margin:10px 0 0;font-weight:600}
 @media(max-width:900px){.artgrid{grid-template-columns:minmax(0,1fr)}.side{position:static;order:-1}.side .ad{display:none}}
 @media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}.stack td::before{content:attr(data-l);display:block;font-weight:700;font-size:13px;color:var(--soft)}}
+
+.prose table{width:100%;border-collapse:collapse;font-size:16px;margin:0 0 1.2em}
+.prose th,.prose td{border-bottom:1px solid var(--line);padding:10px 10px 10px 0;text-align:left;vertical-align:top}
+.prose th{font-size:14px;color:var(--soft)}
+.prose td:first-child{font-weight:600}
+.scroll{overflow-x:auto}
+.tool{margin:0 0 1em}
+.tool input{font:16px "Source Sans 3",sans-serif;min-height:44px;padding:8px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);max-width:260px}
+.tool p{margin:0}
+.meta a{color:inherit}
+.sources{border-top:1px solid var(--line);margin-top:2.2em;padding-top:1.2em}
+.sources h2{font-size:22px}
+.sources ul{padding-left:1.2em;margin:0 0 1em;font-size:16px}
+.sources li{margin-bottom:.4em}
+.sources a{color:var(--green);overflow-wrap:anywhere}
+.rem .src a{color:inherit}
+@media(max-width:600px){.prose .stack td{border:0;padding:2px 0}}

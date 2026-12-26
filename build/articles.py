@@ -9,6 +9,12 @@ short="Alisado de keratina",
 desc="Formaldehído, ácido glioxílico, daño en la fibra: qué se sabe de los riesgos del alisado de keratina o brasileño y qué comprobar antes de hacértelo.",
 cat="Cuidados",
 date="2026-12-24",
+sources=[
+('Alisadores químicos: efectos en el tallo y el cuero cabelludo (Anais Brasileiros de Dermatologia, 2022)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC9073307/'),
+('ANSES: alerta confirmada sobre el ácido glioxílico en alisadores, 2025 (en inglés)', 'https://www.anses.fr/en/news/alert-confirmed-glyoxylic-acid-hair-straightening-products'),
+('Daño renal agudo por alisadores: revisión sistemática', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC12754416/'),
+('AEMPS: retirada de dos productos de alisado Inoar', 'https://www.aemps.gob.es/informa/la-aemps-informa-del-cese-de-comercializacion-retirada-y-recuperacion-de-los-cosmeticos-inoar-g-hair-2-anti-volume-treatment-e-inoar-moroccan-step-2-capilary-treatment/'),
+],
 body="""
 <p>Pelo liso, sin encrespamiento y fácil de peinar durante meses. El alisado de keratina, también llamado alisado brasileño, promete mucho y suena inofensivo: al fin y al cabo, la keratina es la proteína de la que está hecho el pelo. Pero lo que alisa no es la keratina, sino otros ingredientes del producto, y algunos preocupan a las autoridades sanitarias. Esto es lo que conviene saber antes de pedir cita.</p>
 
@@ -72,6 +78,13 @@ short="Agua dura y pelo",
 desc="La cal del agua puede dejar el pelo áspero y sin brillo, pero ¿lo hace caer? Qué dicen los estudios y qué medidas ayudan de verdad.",
 cat="Cuidados",
 date="2026-12-21",
+sources=[
+('Captación de los metales del agua dura por el pelo, 2011', 'https://pubmed.ncbi.nlm.nih.gov/21982353/'),
+('Consecuencias estructurales de esa captación, 2011', 'https://pubmed.ncbi.nlm.nih.gov/21923661/'),
+('Efectos del agua dura en el pelo, 2013 (15 mujeres)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3927171/'),
+('Agua dura y resistencia del pelo, 2018 (70 hombres)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6028999/'),
+('Ensayo de descalcificadores en niños con eczema, 2011', 'https://pubmed.ncbi.nlm.nih.gov/21358807/'),
+],
 body="""
 <p>Te mudas de ciudad, te lavas el pelo con el mismo champú de siempre y, de repente, lo notas áspero, apagado y difícil de desenredar. Muchas veces la explicación está en el grifo: el <strong>agua dura</strong>, la que lleva mucha cal. En buena parte de España es la norma, así que conviene saber qué le hace al pelo y qué puedes hacer.</p>
 
@@ -133,6 +146,12 @@ short="Alopecia por tracción",
 desc="Coletas, moños, trenzas o extensiones muy tirantes pueden hacer caer el pelo. Cómo reconocer la alopecia por tracción a tiempo y evitarla.",
 cat="Problemas",
 date="2026-12-17",
+sources=[
+('Khumalo y colaboradores, 2007. Peinados y enfermedades del cuero cabelludo en escolares', 'https://pubmed.ncbi.nlm.nih.gov/17553035/'),
+('Traction alopecia: the root of the problem, 2018 (revisión)', 'https://pubmed.ncbi.nlm.nih.gov/29670386/'),
+('El arte de la prevención: peinados demasiado tirantes, 2021', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC8072502/'),
+('AAD: hábitos que dañan el pelo y cómo evitarlos', 'https://www.aad.org/public/diseases/hair-loss/insider/stop-damage'),
+],
 body="""
 <p>Una coleta alta bien tirante, un moño impecable para el trabajo, unas trenzas pegadas que aguantan semanas o unas extensiones que dan volumen al instante. Son peinados cómodos y muy habituales, pero tienen algo en común: tiran del pelo desde la raíz. Si esa tensión se repite un día tras otro, durante meses o años, el folículo acaba resintiéndose y el pelo empieza a clarear justo donde más se tensa. A eso se le llama <strong>alopecia por tracción</strong>.</p>
 <p>Si se detecta pronto, suele tener arreglo. El problema es que muchas personas no la reconocen hasta que el daño es difícil de revertir.</p>
@@ -199,6 +218,10 @@ short="Alergia al tinte",
 desc="Picor, rojez o párpados hinchados tras teñirte pueden ser alergia al tinte. Cómo reconocerla, hacer la prueba previa y qué opciones tienes.",
 cat="Cuidados",
 date="2026-12-14",
+sources=[
+('Alergia a la parafenilendiamina: diagnóstico y manejo, 2017 (revisión)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC5261844'),
+('AAD: hábitos que dañan el pelo y cómo evitarlos', 'https://www.aad.org/public/diseases/hair-loss/insider/stop-damage'),
+],
 body="""
 <p>Teñirse el pelo es de lo más habitual: para tapar las canas, para cambiar de look o simplemente porque apetece. La mayoría de las veces no pasa nada, pero a veces, unas horas o un par de días después, aparece picor en el cuero cabelludo, rojez detrás de las orejas o los párpados hinchados. Puede ser una alergia al tinte, y conviene tomársela en serio porque suele empeorar con cada nueva exposición.</p>
 
@@ -261,6 +284,12 @@ short="Biotina",
 desc="La biotina es el suplemento estrella contra la caída, pero ¿funciona? Qué dicen los estudios, quién puede necesitarla y por qué altera algunos análisis.",
 cat="Alimentación",
 date="2026-12-10",
+sources=[
+('Uso de la biotina para la caída del pelo: revisión de 2017', 'https://pubmed.ncbi.nlm.nih.gov/28879195/'),
+('Biotina y caída del pelo: análisis de la evidencia, 2024', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC11324195/'),
+('¿Es segura la biotina en pacientes de dermatología?', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6219240/'),
+('Almohanna y colaboradores, 2019. Vitaminas y minerales en la caída del pelo (revisión)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6380979/'),
+],
 body="""
 <p>Si alguna vez has buscado algo para frenar la caída del pelo, seguro que te has topado con la biotina. Aparece en casi todos los suplementos «para pelo, piel y uñas» y se recomienda en foros y redes como si fuera la solución definitiva. La realidad es bastante más modesta: la biotina es imprescindible para el cuerpo, pero tomarla en pastillas solo ayuda al pelo en situaciones muy concretas. Y tiene un efecto secundario poco conocido que conviene saber antes de empezar.</p>
 
@@ -321,6 +350,13 @@ short="Canas",
 desc="Por qué el pelo pierde su color, qué papel tienen la genética, el estrés y algunas carencias, y qué opciones reales existen para cuidarlas o cubrirlas.",
 cat="Problemas",
 date="2026-12-07",
+updated="2026-12-26",
+sources=[
+('Encanecimiento prematuro: revisión', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6290285/'),
+('Rosenberg y colaboradores, 2021. Canas, reversión y estrés en humanos (eLife)', 'https://elifesciences.org/articles/67437'),
+('Tabaco y encanecimiento prematuro: estudio con 207 personas', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3673399/'),
+('Almohanna y colaboradores, 2019. Vitaminas y minerales en la caída del pelo (revisión)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6380979/'),
+],
 body="""
 <p>La primera cana suele llegar por sorpresa y casi siempre con preguntas: ¿por qué ahora?, ¿es por el estrés?, ¿si me la arranco saldrán más? Las canas son un proceso natural, pero entender cómo se forman ayuda a separar los mitos de lo que sí se puede hacer.</p>
 
@@ -337,7 +373,7 @@ body="""
 
 <h2>¿El estrés produce canas?</h2>
 <p>Durante mucho tiempo fue una creencia popular sin pruebas, pero en 2020 un estudio en ratones publicado en la revista <em>Nature</em> mostró que el estrés agudo activa el sistema nervioso simpático y puede agotar las células madre de los melanocitos, provocando canas. Es una pista interesante, aunque se hizo en animales y no explica por sí sola el encanecimiento humano, que sigue dependiendo sobre todo de la genética.</p>
-<p>Lo que sí está bien documentado es que el <strong>tabaco</strong> se asocia a encanecimiento más temprano.</p>
+<p>El <strong>tabaco</strong> también se asocia a canas más tempranas. En un estudio jordano con 207 personas, fumaba el 40 % de quienes tenían canas antes de los 30 años, frente al 25 % del resto. Es una asociación: ese tipo de estudio no demuestra que el tabaco sea la causa.</p>
 
 <h2>Cuándo conviene descartar otras causas</h2>
 <p>Si las canas aparecen muy pronto o de forma brusca, merece la pena comentarlo con el médico. Algunas situaciones se han relacionado con el encanecimiento prematuro:</p>
@@ -369,6 +405,12 @@ body="""
 </ul>
 <p>Antes de cualquier tinte, haz la prueba de alergia que indica el fabricante 48 horas antes, aunque lo hayas usado otras veces.</p>
 
+<h2>¿Puede una cana recuperar su color?</h2>
+<p>A veces sí, aunque no como prometen los suplementos. En 2021, un equipo publicó en <em>eLife</em> un método para medir el color a lo largo de un solo pelo, como si fueran los anillos de un árbol. En 14 personas encontró cabellos que habían perdido el pigmento y lo habían recuperado después, dentro del mismo ciclo de crecimiento. Algunos de esos cambios coincidían con periodos en los que la persona decía haber tenido más o menos estrés.</p>
+<p>Conviene leerlo con cautela: son muy pocas personas, el estrés lo recordaban ellas mismas y los autores plantean que solo ocurre en pelos que están justo en el umbral de volverse canos. No significa que relajarte vaya a devolver el color a una melena que lleva años blanca.</p>
+<h2>¿Son prematuras mis canas?</h2>
+<p>La definición depende del origen, y es orientativa:</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Origen</th><th>Se consideran prematuras</th><th>Edad media de inicio</th></tr></thead><tbody><tr><td>Personas blancas</td><td>Antes de los 20 años</td><td>Unos 34 años</td></tr><tr><td>Personas negras</td><td>Antes de los 30 años</td><td>Unos 44 años</td></tr><tr><td>Personas asiáticas</td><td>Sin definición consensuada; algunos autores usan los 25</td><td>No indicada en la revisión</td></tr></tbody></table></div>
 <h2>Cuándo consultar</h2>
 <p>Consulta si las canas aparecen antes de los 20 años, si salen de forma muy rápida o en mechones localizados, o si van acompañadas de cansancio, manchas blancas en la piel o caída de pelo en placas. Si alguna vez notas picor intenso, hinchazón o ampollas tras un tinte, acude a urgencias.</p>
 """),
@@ -380,6 +422,11 @@ short="Alopecia areata",
 desc="La alopecia areata causa calvas redondas de forma repentina. Te explicamos su origen autoinmune, cómo evoluciona y qué tratamientos existen.",
 cat="Problemas",
 date="2026-12-07",
+updated="2026-12-26",
+sources=[
+('Comparación de las guías internacionales sobre alopecia areata, 2025', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC12429261/'),
+('Sharquie y Al-Obaidi, 2002. Zumo de cebolla en la alopecia areata', 'https://pubmed.ncbi.nlm.nih.gov/12126069/'),
+],
 body="""
 <p>Descubrir de repente una calva redonda y lisa, a veces del tamaño de una moneda, es una experiencia muy desconcertante. Lo más frecuente es que se trate de una alopecia areata, una enfermedad común que puede aparecer a cualquier edad y que, en muchos casos, mejora por sí sola.</p>
 
@@ -418,13 +465,23 @@ body="""
 <li><strong>Corticoides</strong> en inyección dentro de la placa o aplicados sobre la piel, muy usados en las formas localizadas.</li>
 <li><strong>Inmunoterapia tópica</strong>, que provoca una reacción controlada en la piel para "distraer" al sistema inmune.</li>
 <li><strong>Minoxidil</strong> como apoyo para estimular el crecimiento.</li>
-<li><strong>Inhibidores de JAK</strong>, una familia de fármacos orales aprobados en los últimos años para la alopecia areata grave, que han supuesto un avance importante en los casos extensos.</li>
+<li><strong>Inhibidores de JAK</strong>, una familia de fármacos orales aprobados en los últimos años para la alopecia areata grave, que han supuesto un avance importante en los casos extensos. Necesitan receta y seguimiento: la Agencia Europea de Medicamentos pide reservarlos para cuando no haya alternativa adecuada en mayores de 65 años, fumadores y personas con más riesgo cardiovascular o de cáncer.</li>
 </ul>
 <p>Ningún remedio casero ha demostrado curar la alopecia areata. El zumo de cebolla aparece a menudo en internet por un estudio de 2002 con solo 38 personas; es una evidencia muy limitada y no debe retrasar la consulta.</p>
 
 <h2>El impacto emocional</h2>
 <p>Aunque no afecta a la salud general, la alopecia areata puede tener un gran impacto en la autoestima, sobre todo en niños y adolescentes. Hablarlo, buscar apoyo psicológico si hace falta y contactar con asociaciones de pacientes ayuda mucho. Pelucas, prótesis capilares, micropigmentación de cejas o pañuelos son opciones válidas mientras el pelo se recupera o si se prefiere no tratar.</p>
 
+<h2>Qué preguntar en la consulta</h2>
+<p>La primera visita se aprovecha más si llevas fotos fechadas de la placa, una lista de tus enfermedades y las de tu familia, y estas preguntas:</p>
+<ul>
+<li>¿Seguro que es alopecia areata y no una tiña u otra causa?</li>
+<li>¿Qué porcentaje del cuero cabelludo está afectado? Los dermatólogos lo miden con una escala llamada SALT, que va de 0 (sin pérdida) a 100 (pérdida total), y ayuda a decidir el tratamiento.</li>
+<li>¿Es razonable esperar o conviene tratar ya?</li>
+<li>¿Qué efectos adversos tiene la opción que me propones y cuándo sabremos si funciona?</li>
+</ul>
+<h2>Esperar o tratar: por qué cuesta valorar los remedios</h2>
+<p>Una comparación de guías internacionales publicada en 2025 recoge que entre el 34 y el 50 % de los pacientes se recupera de forma espontánea durante el primer año. Es una buena noticia, y también explica por qué tantos remedios parecen funcionar: si una de cada dos o tres personas mejora sin hacer nada, un testimonio no demuestra que la loción o el zumo hicieran algo. Para saberlo hace falta comparar con un grupo sin tratar.</p>
 <h2>Cuándo consultar</h2>
 <p>Pide cita con el dermatólogo en cuanto veas una calva nueva, sobre todo si hay varias, si crecen rápido, si afectan a cejas o pestañas, o si la piel de la zona está roja, descamada o con cicatriz. Cuanto antes se valore, más opciones de tratamiento hay.</p>
 """),
@@ -436,6 +493,12 @@ short="Caída posparto",
 desc="Perder mucho pelo a los pocos meses de dar a luz es muy frecuente. Te contamos por qué pasa, cuánto suele durar y qué puedes hacer mientras se recupera.",
 cat="Problemas",
 date="2026-12-07",
+updated="2026-12-26",
+sources=[
+('Caída posparto: cuestionario a 331 mujeres de Tokio', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC10846762/'),
+('Mirallas y Grimalt, 2016. Revisión crítica del efluvio posparto', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4908443/'),
+('Efluvio telógeno: revisión de 2019', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6709511/'),
+],
 body="""
 <p>Durante el embarazo muchas mujeres disfrutan de un pelo más abundante y brillante. Unos meses después del parto, de repente, empiezan a ver mechones en el cepillo y en la ducha. Asusta, pero es una situación muy común y, en la gran mayoría de los casos, temporal.</p>
 
@@ -448,7 +511,7 @@ body="""
 
 <h2>Cuánto dura</h2>
 <p>La caída intensa suele durar unos meses y la mayoría de las mujeres recuperan su volumen habitual hacia el primer año del bebé. Al principio aparecen pelitos cortos en la línea de la frente, señal de que los folículos ya están produciendo pelo nuevo.</p>
-<p>Puede repetirse en embarazos posteriores y no depende de si la lactancia es materna o no.</p>
+<p>Puede repetirse en embarazos posteriores.</p>
 
 <h2>Factores que pueden empeorarla</h2>
 <ul>
@@ -471,6 +534,13 @@ body="""
 <h2>Lo que no merece la pena</h2>
 <p>No hay pruebas de que los suplementos "para el pelo" acorten un efluvio posparto si no tienes ninguna carencia. Tampoco tiene sentido cortarse el pelo muy corto pensando que así se caerá menos: la caída ocurre en la raíz, no depende del largo.</p>
 
+<h2>Un calendario orientativo</h2>
+<p>En 2023 se publicó una encuesta a 331 mujeres que habían dado a luz en dos centros de Tokio. Nueve de cada diez habían notado al menos algo de caída. Estos fueron los tiempos medios:</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Momento</th><th>Media tras el parto</th></tr></thead><tbody><tr><td>Empieza a notarse</td><td>2,9 meses</td></tr><tr><td>Punto máximo</td><td>5,1 meses</td></tr><tr><td>Termina</td><td>8,1 meses</td></tr></tbody></table></div>
+<p>Son medias de una encuesta en la que respondió una de cada cinco mujeres, y es posible que contestaran más las que tenían caída. Úsalas como referencia, no como plazo exacto.</p>
+<h2>Lo que la ciencia todavía discute</h2>
+<p>Aunque casi todas las guías lo dan por hecho, una revisión de 2016 señaló que solo dos estudios pequeños habían medido la caída posparto y que no demostraban con claridad que se pierda más pelo que en el embarazo. Sus autores no niegan lo que cuentan las mujeres: dicen que falta investigación de calidad.</p>
+<p>Con la <strong>lactancia</strong> pasa algo parecido. En la encuesta japonesa, dar el pecho más de seis meses se asoció a notar más caída, pero un cuestionario no puede probar que sea la causa. No es motivo para dejar una lactancia que va bien.</p>
 <h2>Cuándo consultar</h2>
 <p>Comenta la caída con tu médico si dura más allá del primer año tras el parto, si notas zonas sin pelo, si la raya se ensancha de forma progresiva o si va acompañada de cansancio intenso, palpitaciones, cambios de peso o tristeza persistente. Un análisis de sangre con hierro, ferritina y tiroides suele aclarar mucho.</p>
 """),
@@ -482,12 +552,18 @@ short="Psoriasis capilar",
 desc="La psoriasis del cuero cabelludo se confunde a menudo con caspa. Te explicamos cómo diferenciarlas, qué cuidados ayudan y cuándo hace falta tratamiento médico.",
 cat="Problemas",
 date="2026-12-07",
+updated="2026-12-26",
+sources=[
+('Psoriasis del cuero cabelludo: revisión de tratamientos, 2021', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC8163911/'),
+('AAD: tratamientos de la psoriasis del cuero cabelludo', 'https://www.aad.org/public/diseases/psoriasis/treatment/genitals/scalp-shampoo'),
+('AAD: ¿cuero cabelludo seco o algo más?', 'https://www.aad.org/public/everyday-care/hair-scalp-care/scalp/dry-scalp-conditions'),
+],
 body="""
 <p>Escamas gruesas, picor y placas rojas que asoman por la frente o detrás de las orejas. Muchas personas creen que tienen una caspa muy rebelde cuando en realidad se trata de psoriasis. Distinguirlas es importante, porque el tratamiento no es el mismo.</p>
 
 <h2>Qué es la psoriasis</h2>
 <p>La psoriasis es una enfermedad inflamatoria crónica de la piel, de origen inmunitario, en la que las células de la piel se renuevan mucho más rápido de lo normal. Se acumulan formando placas engrosadas, rojas y cubiertas de escamas blanquecinas o plateadas.</p>
-<p>No es contagiosa. Tiene un componente genético y evoluciona en brotes, con épocas mejores y peores. El cuero cabelludo es una de las zonas que se afectan con más frecuencia: aproximadamente la mitad de las personas con psoriasis la tienen en esta zona en algún momento.</p>
+<p>No es contagiosa. Tiene un componente genético y evoluciona en brotes, con épocas mejores y peores. El cuero cabelludo es una de las zonas que se afectan con más frecuencia: según una revisión de 2021, está implicado en torno al 80 % de los casos.</p>
 
 <h2>Psoriasis o caspa: cómo diferenciarlas</h2>
 <ul>
@@ -511,7 +587,7 @@ body="""
 <h2>Cuidados diarios que ayudan</h2>
 <ol>
 <li><strong>No arranques las escamas.</strong> Ablándalas primero con un aceite o una loción y retíralas con suavidad al lavar.</li>
-<li><strong>Champús específicos:</strong> los que llevan ácido salicílico ayudan a despegar las escamas, y los de alquitrán de hulla (brea) reducen la descamación y el picor. Se aplican en el cuero cabelludo y se dejan actuar unos minutos.</li>
+<li><strong>Champús específicos:</strong> los que llevan ácido salicílico ayudan a despegar las escamas, y los de alquitrán de hulla (brea), menos usados hoy, pueden aliviar el picor. Pregunta en la farmacia cuál te conviene. Se aplican en el cuero cabelludo y se dejan actuar unos minutos.</li>
 <li><strong>Peina con cuidado</strong>, con un peine de púas anchas y sin rascar la piel.</li>
 <li><strong>Evita el calor excesivo</strong> del secador cerca de la piel.</li>
 <li><strong>Lava con agua templada</strong> y seca bien la piel.</li>
@@ -523,6 +599,18 @@ body="""
 <h2>¿La psoriasis hace caer el pelo?</h2>
 <p>Durante un brote intenso puede caer algo de pelo en las placas, sobre todo si se rascan o se arrancan las escamas. Esta caída suele ser temporal y el pelo vuelve a crecer cuando la inflamación se controla.</p>
 
+<h2>Por qué el tratamiento falla a veces en casa</h2>
+<p>El cuero cabelludo es incómodo de tratar: el pelo se interpone, los productos manchan o engrasan y es fácil abandonar. Estos detalles ayudan:</p>
+<ul>
+<li><strong>Llega a la piel.</strong> Separa el pelo por rayas y aplica la loción sobre la placa, no sobre el cabello.</li>
+<li><strong>Primero la escama.</strong> Si es gruesa, el medicamento no penetra. El ácido salicílico se usa para ablandarla.</li>
+<li><strong>Pide otro formato.</strong> Hay champús, espumas, lociones y geles. Si uno te resulta imposible de usar, dilo: cambiar de formato es mejor que dejarlo.</li>
+<li><strong>Cuidado con la brea.</strong> Puede teñir el pelo claro y aumenta la sensibilidad al sol.</li>
+<li><strong>No frotes.</strong> Rascar o restregar la piel puede empeorar las placas.</li>
+</ul>
+<h2>Tres problemas que se confunden</h2>
+<div class="scroll"><table class="stack"><thead><tr><th></th><th>Psoriasis</th><th>Caspa</th><th>Tiña</th></tr></thead><tbody><tr><td>Escama</td><td>Gruesa y plateada</td><td>Fina, blanca o amarillenta</td><td>Placas con descamación</td></tr><tr><td>Pelo</td><td>Puede caer de forma temporal</td><td>No suele caer</td><td>Pelos rotos o zonas sin pelo</td></tr><tr><td>¿Se contagia?</td><td>No</td><td>No</td><td>Sí</td></tr><tr><td>Más típico en</td><td>Adultos</td><td>Adultos</td><td>Niños de 5 a 14 años</td></tr></tbody></table></div>
+<p>La tiña necesita antifúngicos con receta, así que una placa con pelos rotos en un niño debe verla el pediatra.</p>
 <h2>Cuándo consultar</h2>
 <p>Consulta si sospechas psoriasis, si la descamación no mejora con un champú anticaspa usado durante 4 semanas, si hay placas en otras partes del cuerpo, si te duelen o hinchan las articulaciones (la psoriasis puede afectarlas) o si el picor afecta a tu descanso o tu estado de ánimo.</p>
 """),
@@ -534,11 +622,16 @@ short="Piojos",
 desc="Cómo se contagian los piojos, cómo revisar la cabeza correctamente y qué tratamientos de farmacia y métodos funcionan para eliminarlos.",
 cat="Problemas",
 date="2026-12-07",
+updated="2026-12-26",
+sources=[
+('Asociación Española de Pediatría (EnFamilia): piojos', 'https://enfamilia.aeped.es/printpdf/temas-salud/piojos'),
+('Centros para el Control de Enfermedades de EE. UU. (CDC): piojos de la cabeza', 'https://www.cdc.gov/lice/about/head-lice.html'),
+],
 body="""
 <p>La nota del colegio avisando de "un caso de piojos en clase" es casi un clásico. Los piojos son muy frecuentes, sobre todo entre niños de 3 a 12 años, y no tienen nada que ver con la higiene. Con un método ordenado se eliminan sin dramas.</p>
 
 <h2>Qué son los piojos</h2>
-<p>El piojo de la cabeza es un pequeño insecto sin alas, de unos 2 a 3 milímetros, que vive en el cuero cabelludo y se alimenta de sangre. Las hembras ponen huevos, las <strong>liendres</strong>, que pegan con mucha fuerza al pelo cerca de la raíz. Las liendres eclosionan en aproximadamente una semana y las nuevas crías pueden poner huevos unos días después.</p>
+<p>El piojo de la cabeza es un pequeño insecto sin alas, de unos 2 a 3 milímetros, que vive en el cuero cabelludo y se alimenta de sangre. Las hembras ponen huevos, las <strong>liendres</strong>, que pegan con mucha fuerza al pelo cerca de la raíz. Las liendres eclosionan en 6 a 10 días y las crías tardan entre una y dos semanas en hacerse adultas y poder poner huevos.</p>
 <p>No transmiten enfermedades. Su principal molestia es el picor, causado por la reacción a su saliva.</p>
 
 <h2>Cómo se contagian</h2>
@@ -557,12 +650,12 @@ body="""
 <li>Pasa una lendrera de púas finas y metálicas desde la raíz hasta las puntas, mechón a mechón.</li>
 <li>Limpia la lendrera en un papel blanco después de cada pasada para ver si hay piojos.</li>
 </ol>
-<p>Fíjate especialmente en la nuca y detrás de las orejas. Una liendre a más de un centímetro de la raíz suele estar ya vacía; encontrar un <strong>piojo vivo</strong> es lo que confirma la infestación.</p>
+<p>Fíjate especialmente en la nuca y detrás de las orejas. Una liendre a más de medio centímetro de la raíz casi siempre está vacía o muerta; encontrar un <strong>piojo vivo</strong> es lo que confirma la infestación.</p>
 
 <h2>Tratamientos que funcionan</h2>
 <p>En la farmacia hay varias opciones sin receta. Las más usadas son:</p>
 <ul>
-<li><strong>Dimeticona y otras siliconas:</strong> recubren al piojo y lo asfixian. Actúan de forma física, por lo que los piojos no desarrollan resistencias, y tienen buena evidencia de eficacia.</li>
+<li><strong>Dimeticona y otras siliconas:</strong> recubren al piojo y lo asfixian. Actúan de forma física, por lo que los piojos no desarrollan resistencias, y son una alternativa si la permetrina no funciona.</li>
 <li><strong>Permetrina:</strong> un insecticida clásico. En algunas zonas los piojos se han vuelto resistentes y funciona peor que antes.</li>
 </ul>
 <p>Sigue al pie de la letra las instrucciones del envase, sobre todo el tiempo de aplicación. La mayoría de tratamientos recomiendan <strong>repetir a los 7 a 10 días</strong> para eliminar los piojos que salgan de las liendres que hayan sobrevivido. En bebés, embarazadas o personas con problemas de piel, consulta antes con el pediatra o el farmacéutico.</p>
@@ -584,6 +677,17 @@ body="""
 <li>Avisa al colegio si hay un caso, para que otras familias revisen.</li>
 </ul>
 
+<h2>Plan de dos semanas</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Día</th><th>Qué hacer</th></tr></thead><tbody><tr><td>1</td><td>Confirma que hay un piojo vivo, aplica el tratamiento según el envase y pasa la lendrera. Lava con agua caliente la ropa de cama y las toallas usadas.</td></tr><tr><td>2 a 6</td><td>Revisa la cabeza a diario y retira a mano lo que encuentres.</td></tr><tr><td>7 a 10</td><td>Repite el tratamiento, tal como indique el producto. Las liendres tardan entre 6 y 10 días en abrirse, y esta segunda vez alcanza a las crías que han salido.</td></tr><tr><td>Hasta el 14</td><td>Sigue revisando. Si aún ves piojos vivos, consulta en la farmacia o al pediatra antes de repetir por tu cuenta.</td></tr></tbody></table></div>
+<h2>¿Tiene que quedarse en casa?</h2>
+<p>No. La Asociación Española de Pediatría indica que no se debe prohibir la asistencia al colegio y que el niño puede volver tras el tratamiento. Los CDC de Estados Unidos coinciden: puede terminar la jornada, tratarse en casa y regresar, aunque queden liendres.</p>
+<h2>Por qué parece que "vuelven"</h2>
+<ul>
+<li>No se repitió el tratamiento y nacieron las crías.</li>
+<li>Se aplicó poco producto o menos tiempo del indicado.</li>
+<li>Hay otro contagio, porque nadie revisó a los hermanos o amigos cercanos.</li>
+<li>Lo que se ve son liendres vacías, no piojos. A más de medio centímetro de la raíz casi siempre están vacías o muertas.</li>
+</ul>
 <h2>Cuándo consultar</h2>
 <p>Consulta con el pediatra o el médico si después de dos tratamientos bien hechos sigue habiendo piojos vivos, si la piel tiene heridas, costras o supura por el rascado, o si se trata de un bebé menor de dos años.</p>
 """),
@@ -595,6 +699,12 @@ short="Pelo rizado",
 desc="El pelo rizado tiende a la sequedad y al frizz. Te explicamos por qué y cómo lavarlo, hidratarlo, definirlo y protegerlo para que luzca sano.",
 cat="Cuidados",
 date="2026-12-07",
+updated="2026-12-26",
+sources=[
+('AAD: cuidados del pelo rizado', 'https://www.aad.org/public/everyday-care/hair-scalp-care/hair/curly-hair-care'),
+('AAD: hábitos que dañan el pelo y cómo evitarlos', 'https://www.aad.org/public/diseases/hair-loss/insider/stop-damage'),
+('Ventajas e inconvenientes de los acondicionadores limpiadores (revisión)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6489037/'),
+],
 body="""
 <p>El pelo rizado tiene fama de difícil, pero en realidad solo necesita una rutina distinta a la del pelo liso. Muchos de los "problemas" del rizo, como el frizz o la falta de definición, se deben a usar los mismos productos y técnicas que en un pelo liso.</p>
 
@@ -611,7 +721,7 @@ body="""
 <li>Muchas personas con rizos lavan el pelo <strong>una o dos veces por semana</strong>. Encuentra tu frecuencia según tu cuero cabelludo; lo explicamos en <a href="cada-cuanto-lavar-el-pelo.html">cada cuánto lavar el pelo</a>.</li>
 <li>Usa un <strong>champú suave</strong>, sin sulfatos fuertes, y aplícalo solo en el cuero cabelludo.</li>
 <li>Entre lavados puedes hacer un <strong>co-wash</strong>: lavar con un acondicionador limpiador en lugar de champú.</li>
-<li>Una vez al mes, un champú algo más limpiador elimina restos de productos acumulados.</li>
+<li>Una o dos veces al mes, un champú algo más limpiador elimina restos de productos acumulados.</li>
 </ul>
 
 <h2>Acondicionar y desenredar</h2>
@@ -643,6 +753,12 @@ body="""
 <h2>Calor, tintes y otros cuidados</h2>
 <p>El calor de planchas y tenacillas puede alterar el patrón del rizo de forma permanente si se usa a menudo. Si alisas el pelo de forma ocasional, usa siempre protector térmico. Los tintes y sobre todo las decoloraciones resecan más el rizo, así que necesitarás reforzar la hidratación. Lee más en <a href="puntas-abiertas-pelo-quebradizo.html">puntas abiertas y pelo quebradizo</a>.</p>
 
+<h2>Co-wash: qué se sabe</h2>
+<p>Lavar solo con acondicionador limpia de forma suave y ayuda a desenredar, así que puede encajar en rizos secos o muy procesados. Pero una revisión sobre estos productos advierte de dos límites: no arrastra bien la acumulación de siliconas o aceites, y no hay datos científicos sobre cada cuánto hacerlo ni sobre su efecto en la salud del cuero cabelludo. Su autora propone añadir un champú clarificante unas dos veces al mes.</p>
+<p>Si tienes caspa, el co-wash no sustituye al champú de tratamiento. Aplícalo solo en el cuero cabelludo, respeta el tiempo del envase y usa tu champú hidratante o acondicionador en el resto.</p>
+<h2>Tu rizo da pistas: qué cambiar primero</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Si notas…</th><th>Prueba primero</th></tr></thead><tbody><tr><td>Rizo lacio y pesado, raíz apelmazada</td><td>Un lavado clarificante y menos producto en la raíz</td></tr><tr><td>Aspereza y frizz al poco de secar</td><td>Más acondicionador y aplicar la crema con el pelo más mojado</td></tr><tr><td>Pelos cortos rotos en la coronilla</td><td>Dejar de cepillar en seco y revisar gomas y recogidos</td></tr><tr><td>Escamas en la piel</td><td>Lavar más a menudo; espaciar demasiado también las favorece</td></tr></tbody></table></div>
+<p>Cambia una sola cosa cada vez y dale dos o tres lavados. Si modificas champú, crema y secado a la vez, no sabrás qué ha funcionado.</p>
 <h2>Cuándo consultar</h2>
 <p>Si notas que el pelo se rompe mucho, que clarea en la línea de la frente o las sienes, o que el cuero cabelludo pica o se descama aunque cuides tu rutina, consulta con un dermatólogo. Los peinados muy tirantes durante años, como trenzas apretadas o extensiones, pueden causar alopecia por tracción.</p>
 """),
@@ -654,6 +770,14 @@ short="Elegir champú",
 desc="Qué significan los sulfatos, las siliconas o el pH en la etiqueta y cómo elegir champú según tu cuero cabelludo y tu tipo de pelo.",
 cat="Cuidados",
 date="2026-12-07",
+updated="2026-12-26",
+sources=[
+('Gavazzoni Dias, 2015. Revisión sobre cosmética capilar', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4387693/'),
+('Carvalho y colaboradores, 2025. Revisión sobre las siliconas en el cuidado del pelo', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC12240587/'),
+('Academia Americana de Dermatología (AAD): consejos para un pelo sano', 'https://www.aad.org/public/everyday-care/hair-scalp-care/hair/healthy-hair-tips'),
+('Reglamento (UE) 2021/1902, que prohíbe la piritiona de zinc en cosméticos (BOE/DOUE, en español)', 'https://www.boe.es/doue/2021/387/L00120-00125.pdf'),
+('Punyani y colaboradores, 2021. Frecuencia de lavado y estado del cuero cabelludo (financiado por Procter & Gamble)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC8138261'),
+],
 body="""
 <p>Los lineales de champú pueden abrumar: "sin sulfatos", "con keratina", "detox", "volumen"... La buena noticia es que para elegir bien basta con entender para qué sirve un champú y fijarse en tu cuero cabelludo antes que en las promesas del envase.</p>
 
@@ -676,7 +800,7 @@ body="""
 <ul>
 <li><strong>Graso:</strong> champús equilibrantes o "para uso frecuente", ligeros y sin aceites pesados. Más consejos en <a href="cuero-cabelludo-graso.html">cuero cabelludo graso</a>.</li>
 <li><strong>Seco o sensible:</strong> champús suaves, sin sulfatos fuertes ni perfumes intensos. Lee <a href="cuero-cabelludo-seco.html">cuero cabelludo seco</a>.</li>
-<li><strong>Con caspa:</strong> champús con principios activos como ketoconazol, piritiona de zinc o sulfuro de selenio. Te lo explicamos en <a href="caspa-dermatitis-seborreica.html">caspa</a>.</li>
+<li><strong>Con caspa:</strong> champús con principios activos como ketoconazol, ciclopirox o sulfuro de selenio. Te lo explicamos en <a href="caspa-dermatitis-seborreica.html">caspa</a>.</li>
 <li><strong>Normal:</strong> prácticamente cualquier champú suave te servirá.</li>
 </ul>
 
@@ -699,6 +823,12 @@ body="""
 <h2>Cómo saber si has acertado</h2>
 <p>Un buen champú para ti deja el cuero cabelludo limpio y cómodo, sin tirantez ni picor, y el pelo aguanta limpio el tiempo habitual para tu tipo de piel. Si notas picor, rojez o más descamación al cambiar de champú, déjalo: puede que algún ingrediente, como un perfume o un conservante, te irrite.</p>
 
+<h2>Cómo leer la etiqueta en un minuto</h2>
+<p>Los ingredientes aparecen con su nombre internacional (INCI). No hace falta entenderlos todos; busca estos grupos:</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Qué buscas</th><th>Cómo aparece</th><th>Qué te dice</th></tr></thead><tbody><tr><td>Limpieza intensa</td><td>Sodium Laureth Sulfate, Ammonium Lauryl Sulfate</td><td>Quita bien la grasa; puede dejar el largo más áspero</td></tr><tr><td>Limpieza suave</td><td>Cocamidopropyl Betaine, Decyl Glucoside</td><td>Suele acompañar o sustituir a los sulfatos</td></tr><tr><td>Silicona que se acumula</td><td>Dimethicone, Amodimethicone</td><td>Suaviza; en pelo fino o graso puede pesar</td></tr><tr><td>Silicona fácil de aclarar</td><td>Dimethicone Copolyol</td><td>Deja menos residuo</td></tr><tr><td>Perfume</td><td>Parfum</td><td>Evítalo si tu piel reacciona con facilidad</td></tr></tbody></table></div>
+<p>Un matiz sobre los champús sin sulfatos: una revisión de cosmética capilar de 2015 señalaba que no había análisis publicados sobre su capacidad de limpieza ni su efecto en el pelo. La recomendación de usarlos en pelo seco o teñido se apoya más en la lógica y la experiencia que en ensayos.</p>
+<h2>¿Ves todavía "piritiona de zinc" en el envase?</h2>
+<p>Fue el anticaspa más común del supermercado, pero la Unión Europea prohibió su uso en cosméticos desde el 1 de marzo de 2022. Si encuentras un champú cosmético que la lleve, probablemente sea un resto antiguo o un producto importado de fuera de la UE. Es mejor elegir otro.</p>
 <h2>Cuándo consultar</h2>
 <p>Si ningún champú te funciona, si el picor o la descamación persisten o si aparecen placas rojas o heridas, consulta con un dermatólogo. Puede haber una dermatitis seborreica, una psoriasis o una alergia de contacto que necesite tratamiento.</p>
 """),
@@ -710,6 +840,13 @@ short="Secar el pelo",
 desc="¿Es mejor secar el pelo al aire o con secador? Cómo usar la toalla, la temperatura y la distancia correctas para evitar la rotura y el frizz.",
 cat="Cuidados",
 date="2026-12-07",
+updated="2026-12-26",
+sources=[
+('Lee y colaboradores, 2011. Daño del pelo según la temperatura y el tiempo de secado', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3229938'),
+('Academia Americana de Dermatología (AAD): consejos para un pelo sano', 'https://www.aad.org/public/everyday-care/hair-scalp-care/hair/healthy-hair-tips'),
+('AAD: hábitos que dañan el pelo y cómo evitarlos', 'https://www.aad.org/public/diseases/hair-loss/insider/stop-damage'),
+('Gavazzoni Dias, 2015. Revisión sobre cosmética capilar', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4387693/'),
+],
 body="""
 <p>Secar el pelo es algo que hacemos casi a diario sin pensarlo, pero es uno de los momentos en que más daño puede sufrir. El pelo mojado es más frágil, y la combinación de fricción y calor excesivo pasa factura con el tiempo.</p>
 
@@ -728,7 +865,7 @@ body="""
 <p>Usa un peine de púas anchas o un cepillo específico para pelo mojado. Empieza siempre por las puntas y sube poco a poco hacia la raíz. Un acondicionador sin aclarado o un spray desenredante reduce mucho la fricción.</p>
 
 <h2>¿Aire libre o secador?</h2>
-<p>Parece lógico pensar que secar al aire es siempre mejor, pero no es tan sencillo. Mantener el pelo mojado mucho tiempo también lo somete a hinchazón prolongada. Un estudio coreano de 2011 comparó el pelo secado al aire con el secado a distintas distancias y temperaturas, y encontró que el secador usado a unos 15 centímetros y en movimiento continuo causaba menos daño en la superficie que dejar el pelo secar solo, mientras que el calor muy cercano lo dañaba más. Es un estudio de laboratorio con mechones de pelo, pero su conclusión práctica es razonable: lo importante es <strong>cómo</strong> usas el secador.</p>
+<p>Parece lógico pensar que secar al aire es siempre mejor, pero no es tan sencillo. Mantener el pelo mojado mucho tiempo también lo somete a hinchazón prolongada. Un estudio coreano de 2011 comparó el pelo secado al aire con el secado a distintas distancias y temperaturas, y encontró un resultado con matices: el secador marcaba más la superficie, sobre todo de cerca, pero solo el pelo secado al aire mostró cambios en la capa que une sus células. Sus autores concluyeron que secar a 15 centímetros y en movimiento continuo causaba, en conjunto, menos daño que dejarlo secar solo. Es un estudio de laboratorio con mechones de pelo, pero su conclusión práctica es razonable: lo importante es <strong>cómo</strong> usas el secador.</p>
 <p>Una buena solución es dejar que el pelo se seque al aire unos minutos y terminar con el secador a temperatura media.</p>
 
 <h2>Cómo usar bien el secador</h2>
@@ -756,6 +893,12 @@ body="""
 <li>El pelo se siente áspero aunque uses mascarillas.</li>
 </ul>
 
+<h2>Lo que midió el estudio del secador</h2>
+<p>Los investigadores lavaron y secaron mechones una vez al día durante 30 días. Así quedaron según la forma de secarlos:</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Secado</th><th>Temperatura en el pelo</th><th>Qué vieron</th></tr></thead><tbody><tr><td>Al aire</td><td>20 °C, más de 2 horas</td><td>Poca marca en la superficie, pero abultamientos en la capa que une las células</td></tr><tr><td>Secador a 15 cm</td><td>47 °C, 60 segundos</td><td>Algunas grietas en la superficie</td></tr><tr><td>Secador a 10 cm</td><td>61 °C, 30 segundos</td><td>Más daño en la superficie</td></tr><tr><td>Secador a 5 cm</td><td>95 °C, 15 segundos</td><td>Agujeros y bordes de la cutícula borrados</td></tr></tbody></table></div>
+<p>En ninguno se dañó la corteza, la parte interna que da resistencia. La lectura práctica: pasar de 15 a 5 centímetros duplica la temperatura que recibe el pelo.</p>
+<h2>¿Y si puedo elegir?</h2>
+<p>La Academia Americana de Dermatología sigue aconsejando secar al aire cuando sea posible y limitar los aparatos de calor. No es una contradicción completa con el estudio, que solo probó un secador y un tipo de pelo. Si tu melena se seca en media hora, el aire es una buena opción. Si tarda toda la tarde, un secado templado y a distancia es razonable.</p>
 <h2>Cuándo consultar</h2>
 <p>Si notas que se te cae pelo desde la raíz, y no solo trozos rotos, o si el cuero cabelludo está irritado o con heridas, consulta con un dermatólogo para descartar otros problemas.</p>
 """),
@@ -767,6 +910,13 @@ short="Pelo en invierno",
 desc="El frío, la calefacción y los gorros afectan al pelo. Te contamos cómo evitar la sequedad, la electricidad estática y los brotes de caspa en invierno.",
 cat="Cuidados",
 date="2026-12-07",
+updated="2026-12-26",
+sources=[
+('Borda y Wikramanayake, 2015. Revisión sobre dermatitis seborreica y caspa', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4852869/'),
+('AAD: ¿cuero cabelludo seco o algo más?', 'https://www.aad.org/public/everyday-care/hair-scalp-care/scalp/dry-scalp-conditions'),
+('Academia Americana de Dermatología (AAD): consejos para un pelo sano', 'https://www.aad.org/public/everyday-care/hair-scalp-care/hair/healthy-hair-tips'),
+('Kunz y colaboradores, 2009. Estacionalidad de la caída del pelo en mujeres', 'https://pubmed.ncbi.nlm.nih.gov/19407435/'),
+],
 body="""
 <p>En invierno muchas personas notan el pelo más seco, con electricidad estática y el cuero cabelludo tirante o con más caspa. No es casualidad: el frío de la calle y la calefacción de casa forman una combinación complicada para el pelo.</p>
 
@@ -775,7 +925,7 @@ body="""
 <li><strong>Aire seco:</strong> el aire frío contiene poca humedad, y la calefacción la reduce todavía más. El pelo y la piel pierden agua.</li>
 <li><strong>Cambios bruscos de temperatura:</strong> pasar del frío de la calle al calor del interior varias veces al día castiga la piel del cuero cabelludo.</li>
 <li><strong>Duchas más calientes:</strong> apetecen en invierno, pero el agua muy caliente arrastra los lípidos protectores.</li>
-<li><strong>Menos sol:</strong> la dermatitis seborreica, responsable de la caspa, suele empeorar en los meses fríos.</li>
+<li><strong>Más caspa:</strong> la dermatitis seborreica, responsable de la caspa, suele empeorar en los meses fríos.</li>
 </ul>
 
 <h2>Rutina de lavado para el invierno</h2>
@@ -807,6 +957,20 @@ body="""
 <h2>Alimentación y caída otoñal</h2>
 <p>Muchas personas notan más caída a finales de verano y en otoño. Suele ser una caída estacional temporal que se normaliza en invierno. Una dieta variada con suficiente proteína, hierro y vitamina D, que en invierno puede bajar por la menor exposición al sol, ayuda a que el pelo crezca en buenas condiciones. Más información en <a href="alimentacion-pelo-sano.html">alimentación para un pelo sano</a>.</p>
 
+<h2>¿Sequedad o caspa de invierno?</h2>
+<p>En los meses fríos aparecen las dos, y el error más común es tratar una como si fuera la otra.</p>
+<div class="scroll"><table class="stack"><thead><tr><th></th><th>Piel seca</th><th>Caspa</th></tr></thead><tbody><tr><td>Escama</td><td>Pequeña y fina</td><td>Mayor, a veces grasienta</td></tr><tr><td>Sensación</td><td>Tirantez</td><td>Picor, raíz grasa</td></tr><tr><td>Qué hacer</td><td>Champú suave sin medicar y agua templada</td><td>Champú anticaspa, sin espaciar los lavados</td></tr><tr><td>Qué lo empeora</td><td>Agua caliente y productos agresivos</td><td>Lavar poco y poner aceites en la raíz</td></tr></tbody></table></div>
+<p>Una prueba sencilla: usa dos semanas un champú suave. Si las escamas no mejoran, es más probable que sea caspa.</p>
+<h2>Lista rápida para un día de frío</h2>
+<ul>
+<li><strong>Por la mañana:</strong> si te lavas el pelo, reserva tiempo para secar al menos la raíz.</li>
+<li><strong>Al salir:</strong> gorro limpio, sin apretar, con el pelo ya seco.</li>
+<li><strong>En el trabajo:</strong> quítate el gorro bajo techo para que la piel no sude.</li>
+<li><strong>En casa:</strong> aleja la cama o el sofá del radiador y ventila cada día.</li>
+<li><strong>Una vez por semana:</strong> lava el gorro y los cepillos.</li>
+</ul>
+<h2>Si vas a la nieve</h2>
+<p>El sol de montaña también quema la raya y las zonas con poco pelo. Lleva la cabeza cubierta y, si te quitas el casco o el gorro, usa protector solar en la piel expuesta.</p>
 <h2>Cuándo consultar</h2>
 <p>Consulta con un dermatólogo si la descamación es intensa o forma placas, si el picor no te deja descansar, si hay heridas o costras, o si la caída de pelo dura más de tres meses.</p>
 """),
@@ -818,6 +982,13 @@ short="Pelo en verano",
 desc="La radiación solar, el cloro y la sal dañan el pelo y el color. Te explicamos cómo proteger el pelo y el cuero cabelludo en verano.",
 cat="Cuidados",
 date="2026-12-07",
+updated="2026-12-26",
+sources=[
+('Fotodaño del pelo: revisión de 2009', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC2938585/'),
+('Pelo verde por cobre en una nadadora: caso clínico y revisión', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC11627536/'),
+('AAD: hábitos que dañan el pelo y cómo evitarlos', 'https://www.aad.org/public/diseases/hair-loss/insider/stop-damage'),
+('Kunz y colaboradores, 2009. Estacionalidad de la caída del pelo en mujeres', 'https://pubmed.ncbi.nlm.nih.gov/19407435/'),
+],
 body="""
 <p>Al final del verano es habitual notar el pelo más áspero, sin brillo y con el color apagado. El sol, el agua de la piscina y la del mar forman un trío que reseca el pelo. Con unos hábitos sencillos se puede disfrutar del verano sin pagarlo en septiembre.</p>
 
@@ -833,7 +1004,7 @@ body="""
 </ul>
 
 <h2>Cloro de la piscina</h2>
-<p>El cloro reseca el pelo y puede reaccionar con restos de cobre del agua, dando un tono verdoso a los pelos rubios o canosos. Para evitarlo:</p>
+<p>El cloro reseca el pelo, y el cobre que contienen algunas piscinas puede dar un tono verdoso a los pelos claros. Para evitarlo:</p>
 <ol>
 <li><strong>Moja el pelo con agua dulce antes de bañarte:</strong> el pelo empapado absorbe menos agua clorada.</li>
 <li>Aplica un poco de acondicionador o aceite en medios y puntas como barrera.</li>
@@ -859,6 +1030,23 @@ body="""
 <h2>Grasa y sudor</h2>
 <p>Con el calor, el cuero cabelludo graso empeora. Es normal necesitar lavar el pelo más a menudo en verano; usa un champú suave de uso frecuente. Lo explicamos en <a href="cuero-cabelludo-graso.html">cuero cabelludo graso</a>.</p>
 
+<h2>Pelo verde: la culpa es del cobre</h2>
+<p>Se suele acusar al cloro, pero lo que tiñe es el <strong>cobre</strong>. Llega al agua con algunos productos contra las algas o desde tuberías de ese metal, y se fija sobre todo en pelos claros ya dañados por tintes, calor o sol. Un caso clínico publicado en 2024 describe a una nadadora de 16 años cuyo color volvió a la normalidad en unas ocho semanas con un champú con EDTA, un ingrediente que atrapa metales.</p>
+<p>Si te ocurre, busca un champú para nadadores que indique EDTA entre sus ingredientes. Decolorar para tapar el verde es mala idea: deja el pelo más poroso y, por tanto, más expuesto a que vuelva a pasar.</p>
+<h2>Qué hace cada tipo de radiación</h2>
+<ul>
+<li><strong>UVB:</strong> apenas entra unas milésimas de milímetro. Castiga la cutícula, la capa externa.</li>
+<li><strong>UVA:</strong> penetra más, hasta la corteza, y altera las proteínas del interior.</li>
+<li><strong>Luz visible:</strong> también aclara el color, por eso el pelo cambia aunque no te quemes.</li>
+</ul>
+<p>El pigmento oscuro (eumelanina) resiste mejor la luz que el rojizo (feomelanina). Por eso los pelos pelirrojos, rubios y canosos necesitan más sombra y sombrero.</p>
+<h2>Bolsa de playa para el pelo</h2>
+<ul>
+<li>Sombrero de ala ancha, que protege a la vez orejas y nuca.</li>
+<li>Una botella de agua dulce para mojar el pelo antes y después del baño.</li>
+<li>Acondicionador sin aclarado en envase pequeño.</li>
+<li>Peine de púas anchas y una goma de tela.</li>
+</ul>
 <h2>Cuándo consultar</h2>
 <p>Consulta con el dermatólogo si tienes una quemadura solar con ampollas en el cuero cabelludo, si aparece una lesión o mancha nueva en la cabeza que cambia o no cura, o si notas una caída importante de pelo después del verano que dura más de tres meses.</p>
 """),
@@ -870,13 +1058,20 @@ short="Aceite de coco",
 desc="El aceite de coco es de los pocos aceites que penetran en el pelo. Te contamos qué dice la ciencia, cómo aplicarlo y cuándo es mejor no usarlo.",
 cat="Remedios",
 date="2026-12-07",
+updated="2026-12-26",
+sources=[
+('Rele y Mohile, 2003. Aceites mineral, de girasol y de coco frente al daño capilar', 'https://pubmed.ncbi.nlm.nih.gov/12715094/'),
+('Penetración de los aceites de coco y mineral en el pelo, 2001', 'https://pubmed.ncbi.nlm.nih.gov/11413497/'),
+('Tratamientos sin receta para el crecimiento del pelo: revisión de 2021', 'https://pubmed.ncbi.nlm.nih.gov/34231986/'),
+('Borda y Wikramanayake, 2015. Revisión sobre dermatitis seborreica y caspa', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4852869/'),
+],
 body="""
 <p>El aceite de coco es uno de los remedios capilares más populares del mundo, y en este caso hay algo de ciencia detrás. Eso sí, no sirve para todo ni para todos los tipos de pelo. Te contamos qué puede hacer y qué no.</p>
 
 <h2>Qué tiene de especial</h2>
 <p>La mayoría de aceites se quedan en la superficie del pelo. El aceite de coco, en cambio, está compuesto en gran parte por <strong>ácido láurico</strong>, un ácido graso de cadena media con afinidad por las proteínas del cabello. Su pequeño tamaño y su estructura le permiten penetrar en el interior de la fibra.</p>
 <p>Un estudio de laboratorio publicado en 2003 por Rele y Mohile comparó el aceite de coco con el aceite mineral y el de girasol, y observó que solo el de coco reducía la pérdida de proteína del pelo, tanto en cabellos sanos como dañados, cuando se aplicaba antes del lavado.</p>
-<p>Es una evidencia <strong>moderada</strong>: los resultados son consistentes, pero proceden de estudios de laboratorio con mechones de pelo, no de ensayos amplios en personas.</p>
+<p>En nuestra escala es una evidencia <strong>limitada</strong>: el resultado es claro en el laboratorio, pero se obtuvo con mechones de pelo y no con ensayos en personas.</p>
 
 <h2>Para qué puede servir</h2>
 <ul>
@@ -912,8 +1107,13 @@ body="""
 <p>Como con cualquier producto, haz una prueba en una pequeña zona de piel si tienes tendencia a alergias.</p>
 
 <h2>Otros remedios con aceites</h2>
-<p>El aceite de romero, muy popular contra la caída, funciona de otra forma y tiene una evidencia más limitada. Lo analizamos en <a href="aceite-de-romero-para-el-pelo.html">aceite de romero para el pelo</a>. Y en nuestra guía de <a href="remedios-caseros-para-el-pelo.html">remedios caseros</a> encontrarás más opciones clasificadas por evidencia.</p>
+<p>El aceite de romero, muy popular contra la caída, funciona de otra forma y también tiene una evidencia limitada. Lo analizamos en <a href="aceite-de-romero-para-el-pelo.html">aceite de romero para el pelo</a>. Y en nuestra guía de <a href="remedios-caseros-para-el-pelo.html">remedios caseros</a> encontrarás más opciones clasificadas por evidencia.</p>
 
+<h2>Coco, argán, jojoba u oliva: para qué usar cada uno</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Aceite</th><th>Uso con más sentido</th><th>Lo que no debes esperar</th></tr></thead><tbody><tr><td>Coco</td><td>Antes del lavado, en medios y puntas</td><td>Que frene la caída</td></tr><tr><td>Argán</td><td>Unas gotas de acabado para dar suavidad</td><td>Que repare puntas abiertas</td></tr><tr><td>Jojoba</td><td>Acabado ligero en pelo fino</td><td>Que regule la grasa de la raíz</td></tr><tr><td>Oliva</td><td>Prelavado en pelo grueso y seco</td><td>Que nutra el folículo</td></tr></tbody></table></div>
+<p>Solo el uso del coco antes del lavado cuenta con un estudio de laboratorio que lo compare con otros aceites. El resto de la tabla se basa en su textura y en la experiencia cosmética, no en ensayos.</p>
+<h2>Haz la prueba en media cabeza</h2>
+<p>Puedes comprobar si te compensa sin fiarte de nadie. Durante un mes, aplica el aceite antes del lavado solo en un lado, y mantén el resto de la rutina igual en ambos. Compara cada semana cuánto cuesta desenredar, cuántos trocitos cortos quedan en el peine y el tacto de las puntas. Si al final no notas diferencia, puedes ahorrarte el paso.</p>
 <h2>Cuándo consultar</h2>
 <p>Si el pelo se rompe mucho a pesar de los cuidados, si se cae desde la raíz o si el cuero cabelludo pica o se descama, el problema no se resolverá con aceites. Consulta con un dermatólogo.</p>
 """),
@@ -925,8 +1125,14 @@ short="Hierro y caída",
 desc="La falta de hierro es una causa frecuente de caída difusa. Te explicamos qué es la ferritina, quién tiene más riesgo y por qué no conviene suplementarse por tu cuenta.",
 cat="Alimentación",
 date="2026-12-07",
+updated="2026-12-26",
+sources=[
+('Almohanna y colaboradores, 2019. Vitaminas y minerales en la caída del pelo (revisión)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6380979/'),
+('Chang y colaboradores, 2023. Hierro y alopecia femenina (155 mujeres)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC10683524/'),
+('Dieta y salud capilar: revisión sistemática de 17 estudios', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC13338483/'),
+],
 body="""
-<p>Cuando alguien consulta por caída de pelo, uno de los primeros análisis que suele pedir el médico es el del hierro. No es casualidad: la falta de hierro es una de las causas más frecuentes de caída difusa, sobre todo en mujeres, y es fácil de detectar y corregir.</p>
+<p>Cuando alguien consulta por caída de pelo, uno de los primeros análisis que suele pedir el médico es el del hierro. No es casualidad: la falta de hierro se asocia a la caída difusa, sobre todo en mujeres, y se detecta con un análisis sencillo. Aun así, la relación no es tan simple como suele contarse.</p>
 
 <h2>Por qué el folículo necesita hierro</h2>
 <p>El folículo piloso es uno de los tejidos que más rápido se dividen en el cuerpo. El hierro participa en la producción de energía de las células y en la fabricación del ADN, así que cuando escasea, el organismo lo reserva para funciones vitales y el pelo pasa a un segundo plano. Muchos folículos entran antes en fase de reposo y, meses después, el pelo se cae de forma difusa.</p>
@@ -975,6 +1181,22 @@ body="""
 <h2>Otros nutrientes relacionados</h2>
 <p>El hierro no es el único: la proteína, el zinc, la vitamina D y la B12 también influyen en la salud del pelo. Te lo contamos en <a href="alimentacion-pelo-sano.html">alimentación para un pelo sano</a>.</p>
 
+<h2>Por qué no hay una cifra mágica de ferritina</h2>
+<p>En foros se repite que "por debajo de 70 se cae el pelo". Los estudios no lo sostienen con esa claridad. Una revisión de 2019 explica que muchos especialistas tratan cuando la ferritina baja de 40, pero reconoce que no hay acuerdo sobre qué valor es normal. Un estudio taiwanés con 155 mujeres usó 60 como límite, y con ese criterio el 70 % tenía déficit: cuanto más alto pones el listón, más gente queda por debajo.</p>
+<p>Ese estudio también observó mejor respuesta en quienes llevaban menos de seis meses de caída. Era retrospectivo, sin medir el pelo de forma objetiva, así que apunta una idea y no la demuestra.</p>
+<h2>Cómo interpretar tu análisis con el médico</h2>
+<ul>
+<li><strong>La ferritina sube con la inflamación.</strong> Una infección reciente puede hacer que parezca normal aunque falte hierro. Cuenta si has estado enfermo.</li>
+<li><strong>Mira el conjunto.</strong> Hemoglobina, ferritina y otros parámetros se leen juntos.</li>
+<li><strong>Pregunta por la causa.</strong> Reponer hierro sin saber por qué falta deja el problema a medias.</li>
+<li><strong>Avisa si tomas biotina.</strong> Puede alterar otros análisis que se piden a la vez, como los de tiroides.</li>
+</ul>
+<h2>Tres combinaciones con hierro vegetal</h2>
+<ul>
+<li>Lentejas con pimiento y tomate, y una naranja de postre.</li>
+<li>Garbanzos con espinacas y un chorro de limón.</li>
+<li>Tofu salteado con brócoli, y kiwi al terminar.</li>
+</ul>
 <h2>Cuándo consultar</h2>
 <p>Pide cita con tu médico si tienes caída de pelo que dura más de tres meses, sobre todo si se acompaña de cansancio, reglas abundantes o cualquiera de los síntomas anteriores. Un análisis con hemograma, ferritina y tiroides es sencillo y aporta mucha información. Repasa otras causas en nuestra guía sobre la <a href="caida-del-cabello-causas.html">caída del cabello</a>.</p>
 """),
@@ -986,6 +1208,14 @@ short="Mitos del pelo",
 desc="Cortar el pelo para que crezca, cepillarlo 100 veces, las gorras y la calvicie... Repasamos los mitos capilares más extendidos y lo que dice la ciencia.",
 cat="Cuidados",
 date="2026-12-07",
+updated="2026-12-26",
+sources=[
+('Vreeman y Carroll, 2007. Mitos médicos, incluido el del afeitado (BMJ)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC2151163/'),
+('Hagenaars y colaboradores, 2017. Predicción genética de la calvicie masculina', 'https://pubmed.ncbi.nlm.nih.gov/28196072/'),
+('Ideas preconcebidas sobre el cuidado del pelo, 2025', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC12094410/'),
+('AAD: hábitos que dañan el pelo y cómo evitarlos', 'https://www.aad.org/public/diseases/hair-loss/insider/stop-damage'),
+('Rosenberg y colaboradores, 2021. Canas, reversión y estrés en humanos (eLife)', 'https://elifesciences.org/articles/67437'),
+],
 body="""
 <p>Pocos temas acumulan tantos consejos heredados como el pelo. Algunos tienen parte de verdad, otros son pura leyenda y unos cuantos pueden incluso perjudicarte. Estos son los más repetidos y lo que sabemos sobre ellos.</p>
 
@@ -1019,8 +1249,12 @@ body="""
 <h3>11. Si te arrancas una cana, salen siete</h3>
 <p><strong>Falso.</strong> De cada folículo sale un solo pelo. Eso sí, arrancarlos repetidamente puede dañar el folículo. Lee más en <a href="canas-por-que-salen.html">canas: por qué salen</a>.</p>
 <h3>12. Un susto puede dejarte el pelo blanco de la noche a la mañana</h3>
-<p><strong>Muy improbable.</strong> El pelo ya crecido no pierde su pigmento de golpe. Los casos descritos se explican probablemente por una alopecia areata que hace caer los pelos con color y deja los canosos, dando la impresión de un encanecimiento repentino. Puedes leer más en <a href="alopecia-areata.html">alopecia areata</a>.</p>
+<p><strong>Muy improbable.</strong> El pelo ya crecido no pierde su pigmento de golpe. Los casos descritos se explican probablemente por una alopecia areata que hace caer los pelos con color y deja los canosos, dando la impresión de un encanecimiento repentino. Lo que sí se ha observado, en un estudio con 14 personas, es que algún pelo suelto cambie de color mientras crece. Puedes leer más en <a href="alopecia-areata.html">alopecia areata</a>.</p>
 
+<h2>Por qué creemos estos mitos</h2>
+<p>La mayoría nacen de una observación real mal interpretada:</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Lo que vemos</th><th>Lo que deducimos</th><th>Lo que ocurre</th></tr></thead><tbody><tr><td>El vello raspa tras afeitarse</td><td>Sale más grueso</td><td>La cuchilla deja la punta plana en vez de afilada</td></tr><tr><td>Hay muchos pelos en el desagüe</td><td>Lavar hace que se caiga</td><td>Ya estaban sueltos y se acumulaban</td></tr><tr><td>El pelo luce mejor tras cortarlo</td><td>Crece más deprisa</td><td>Ha desaparecido la parte dañada</td></tr><tr><td>El abuelo materno era calvo</td><td>La calvicie viene de la madre</td><td>Influyen muchos genes de ambas familias</td></tr></tbody></table></div>
+<p>El del afeitado se puso a prueba hace casi un siglo: un ensayo de 1928 ya comprobó que no cambia el crecimiento, y estudios posteriores lo han confirmado. Que siga vivo dice mucho de la fuerza de una impresión frente a un dato.</p>
 <h2>Cómo detectar un mito capilar</h2>
 <ul>
 <li>Promete resultados rápidos y espectaculares.</li>
@@ -1041,6 +1275,12 @@ short="Champú en seco",
 desc="El champú en seco salva el día, pero abusar de él tiene inconvenientes. Te explicamos cómo funciona, cómo aplicarlo y qué precauciones tomar.",
 cat="Cuidados",
 date="2026-12-07",
+updated="2026-12-26",
+sources=[
+('AAD: cómo usar el champú en seco', 'https://www.aad.org/public/everyday-care/hair-scalp-care/hair/dry-shampoo-best-results'),
+('FDA: retirada de champús en seco de Unilever por posible benceno, 2022', 'https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/unilever-issues-voluntary-us-recall-select-dry-shampoos-due-potential-presence-benzene'),
+('Academia Americana de Dermatología (AAD): consejos para un pelo sano', 'https://www.aad.org/public/everyday-care/hair-scalp-care/hair/healthy-hair-tips'),
+],
 body="""
 <p>El champú en seco se ha convertido en un básico para estirar un día más entre lavados, sobre todo en personas con cuero cabelludo graso o con poco tiempo. Bien usado es muy práctico, pero no sustituye al lavado y conviene conocer sus límites.</p>
 
@@ -1077,8 +1317,19 @@ body="""
 <p>Si tienes el cuero cabelludo graso, lavarlo a diario con un champú suave no es perjudicial y puede ser mejor opción que recurrir a menudo al champú en seco. Lo explicamos en <a href="cuero-cabelludo-graso.html">cuero cabelludo graso</a>.</p>
 
 <h2>Alternativas caseras</h2>
-<p>Hay quien usa almidón de maíz o polvos de talco como champú en seco casero. El almidón puede funcionar de forma puntual, pero cuesta repartirlo y es fácil que deje restos blancos. El talco no se recomienda por la posibilidad de inhalarlo. En general, un producto formulado y usado con moderación es más práctico.</p>
+<p>Hay quien usa almidón de maíz o polvos de talco como champú en seco casero. El almidón puede funcionar de forma puntual, pero cuesta repartirlo y es fácil que deje restos blancos. El talco no se recomienda por la posibilidad de inhalarlo. La Academia Americana de Dermatología aconseja comprarlo hecho, porque las mezclas caseras pueden formar grumos y taponar los poros. En general, un producto formulado y usado con moderación es más práctico.</p>
 
+<h2>Polvo o aerosol: cuál elegir</h2>
+<div class="scroll"><table class="stack"><thead><tr><th></th><th>Aerosol</th><th>Polvo suelto</th></tr></thead><tbody><tr><td>Aplicación</td><td>Rápida y uniforme</td><td>Más lenta, hay que repartirlo</td></tr><tr><td>Piel sensible</td><td>Suele llevar alcohol y perfume</td><td>Hay fórmulas más simples</td></tr><tr><td>Pelo oscuro</td><td>Menos restos; existen con color</td><td>Deja más rastro blanco</td></tr><tr><td>Precaución</td><td>Úsalo en un sitio ventilado, lejos de llamas</td><td>Evita respirar el polvo</td></tr></tbody></table></div>
+<h2>Errores que hacen que parezca que no funciona</h2>
+<ul>
+<li><strong>Aplicarlo sobre raíz mojada o sudada:</strong> el polvo se apelmaza. Seca antes la raíz.</li>
+<li><strong>Rociar muy cerca:</strong> deja una mancha blanca en un solo punto.</li>
+<li><strong>Cepillar enseguida:</strong> retiras el producto antes de que absorba la grasa.</li>
+<li><strong>Añadir más al día siguiente:</strong> la Academia Americana de Dermatología aconseja volver al champú normal después de una o dos aplicaciones.</li>
+</ul>
+<h2>¿Puede hacer que se caiga el pelo?</h2>
+<p>No hay pruebas de que un uso puntual cause alopecia. Lo que sí puede pasar es que la acumulación irrite la piel, o que al cepillar tras varios días sin lavar salgan de golpe los pelos que ya estaban sueltos. Si la irritación no mejora en unas semanas tras dejarlo, conviene consultarlo.</p>
 <h2>Cuándo consultar</h2>
 <p>Si después de usar champú en seco notas picor intenso, rojez, granitos o más caspa, deja de usarlo. Si los síntomas no desaparecen al volver a lavar con normalidad, consulta con un dermatólogo.</p>
 """),
@@ -1090,6 +1341,14 @@ short="Caída del cabello",
 desc="Cuánto pelo es normal perder, los tipos de caída más frecuentes (efluvio, alopecia androgenética y areata) y las señales para ir al dermatólogo.",
 cat="Problemas",
 date="2026-12-07",
+updated="2026-12-26",
+sources=[
+('Efluvio telógeno: revisión de 2019', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6709511/'),
+('Comparación de las guías internacionales sobre alopecia areata, 2025', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC12429261/'),
+('Almohanna y colaboradores, 2019. Vitaminas y minerales en la caída del pelo (revisión)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6380979/'),
+('Hagenaars y colaboradores, 2017. Predicción genética de la calvicie masculina', 'https://pubmed.ncbi.nlm.nih.gov/28196072/'),
+('Khumalo y colaboradores, 2007. Peinados y enfermedades del cuero cabelludo en escolares', 'https://pubmed.ncbi.nlm.nih.gov/17553035/'),
+],
 body="""
 <p>Ver pelos en el cepillo o en el desagüe de la ducha asusta, pero perder cabello es parte del funcionamiento normal del cuero cabelludo. Cada folículo pasa por un ciclo de crecimiento, transición y reposo, y al final de ese reposo el pelo se desprende para dejar sitio a uno nuevo. La clave está en distinguir la caída normal de la que indica un problema.</p>
 
@@ -1107,7 +1366,7 @@ body="""
 
 <h2>Los tipos de caída más frecuentes</h2>
 <h3>Efluvio telógeno</h3>
-<p>Es una caída difusa, repartida por toda la cabeza, que aparece de 2 a 3 meses después de un desencadenante: fiebre alta, una cirugía, un parto, un estrés intenso, una dieta muy restrictiva o algunos medicamentos. Suele ser llamativa, pero en la mayoría de casos se recupera sola en 6 a 9 meses cuando desaparece la causa. Le dedicamos un <a href="efluvio-telogeno-estres.html">artículo completo al efluvio telógeno</a>.</p>
+<p>Es una caída difusa, repartida por toda la cabeza, que aparece de 2 a 3 meses después de un desencadenante: fiebre alta, una cirugía, un parto, un estrés intenso, una dieta muy restrictiva o algunos medicamentos. Suele ser llamativa, pero en la mayoría de casos se recupera sola en 6 a 12 meses cuando desaparece la causa. Le dedicamos un <a href="efluvio-telogeno-estres.html">artículo completo al efluvio telógeno</a>.</p>
 <h3>Alopecia androgenética</h3>
 <p>Es la causa más frecuente de pérdida de densidad a largo plazo, tanto en hombres como en mujeres. Depende de la genética y de la sensibilidad del folículo a los andrógenos. En hombres se ven entradas y clareo en la coronilla; en mujeres, lo típico es que la raya central se ensanche. No se cae más pelo de golpe: el pelo nace cada vez más fino y corto (miniaturización).</p>
 <h3>Alopecia areata</h3>
@@ -1123,6 +1382,17 @@ body="""
 <li><strong>Infecciones del cuero cabelludo</strong> como la tiña, más frecuente en niños, que produce placas con descamación.</li>
 </ul>
 
+<h2>Orientarte según lo que ves</h2>
+<p>Esta tabla no diagnostica, pero ayuda a explicar mejor el problema en la consulta:</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Lo que notas</th><th>Lo que suele sugerir</th><th>Qué hacer</th></tr></thead><tbody><tr><td>Caída repentina por toda la cabeza</td><td>Efluvio telógeno</td><td>Repasa lo ocurrido 2 o 3 meses antes</td></tr><tr><td>Raya ancha o coronilla clara, sin gran caída</td><td>Alopecia androgenética</td><td>Pide cita sin esperar: se frena mejor pronto</td></tr><tr><td>Calva redonda y lisa</td><td>Alopecia areata</td><td>Dermatólogo</td></tr><tr><td>Clareo en sienes con peinados tirantes</td><td>Alopecia por tracción</td><td>Suelta el peinado ya</td></tr><tr><td>Placa con escamas y pelos rotos</td><td>Tiña</td><td>Médico o pediatra: es contagiosa</td></tr><tr><td>Trozos cortos, sin bulbo</td><td>Rotura del tallo</td><td>Revisa calor, tintes y cepillado</td></tr></tbody></table></div>
+<h2>Cómo contar la caída sin obsesionarte</h2>
+<p>Contar pelos cada día genera ansiedad y sirve de poco, porque la cifra cambia con el lavado. Hay formas mejores de seguirla:</p>
+<ol>
+<li>Haz una foto al mes de la raya y la coronilla, con la misma luz y el pelo seco.</li>
+<li>Apunta cuándo empezó y qué pasó en los cuatro meses anteriores: fiebre, cirugía, dieta, parto, medicamentos.</li>
+<li>Mira si lo que cae es un pelo entero, con un bultito claro en un extremo, o un trozo roto.</li>
+</ol>
+<p>Existe una prueba de lavado que usan los especialistas: tras cinco días sin champú, se recogen y cuentan los pelos que salen al lavar. Más de cien orienta a efluvio, y la proporción de pelos muy finos y cortos, a alopecia androgenética. Interprétala con un profesional.</p>
 <h2>Qué puedes hacer en casa</h2>
 <p>Ningún champú ni remedio casero sustituye el tratamiento de una alopecia, pero sí puedes cuidar el terreno:</p>
 <ul>
@@ -1151,6 +1421,14 @@ short="Caspa",
 desc="La caspa es una forma leve de dermatitis seborreica. Te explicamos sus causas, qué champús anticaspa funcionan y cómo usarlos correctamente.",
 cat="Problemas",
 date="2026-12-07",
+updated="2026-12-26",
+sources=[
+('Borda y Wikramanayake, 2015. Revisión sobre dermatitis seborreica y caspa', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4852869/'),
+('AAD: cómo tratar la caspa', 'https://www.aad.org/public/diseases/hair-and-scalp-problems/dandruff-how-to-treat'),
+('Satchell y colaboradores, 2002. Ensayo con champú de árbol de té al 5 % en 126 personas', 'https://pubmed.ncbi.nlm.nih.gov/12451368/'),
+('Comité científico europeo (SCCS), 2025. Dictamen final sobre el aceite de árbol de té', 'https://health.ec.europa.eu/latest-updates/sccs-final-opinion-tea-tree-oil-2025-11-14_en'),
+('Reglamento (UE) 2021/1902, que prohíbe la piritiona de zinc en cosméticos (BOE/DOUE, en español)', 'https://www.boe.es/doue/2021/387/L00120-00125.pdf'),
+],
 body="""
 <p>La caspa afecta a casi la mitad de los adultos en algún momento de su vida. No es contagiosa ni se debe a falta de higiene, aunque lavar poco el pelo puede hacerla más visible. Entender por qué aparece ayuda a elegir el tratamiento correcto.</p>
 
@@ -1179,7 +1457,6 @@ body="""
 <p>La base del tratamiento son los champús con principios activos antifúngicos o que frenan la descamación. Los más estudiados son:</p>
 <ul>
 <li><strong>Ketoconazol (1–2 %):</strong> antifúngico, muy eficaz en dermatitis seborreica.</li>
-<li><strong>Piritiona de zinc:</strong> antifúngica y antibacteriana, presente en muchos champús de supermercado.</li>
 <li><strong>Sulfuro de selenio:</strong> reduce la renovación celular y la levadura. Puede decolorar el pelo teñido o canoso.</li>
 <li><strong>Ciclopirox:</strong> antifúngico de farmacia.</li>
 <li><strong>Ácido salicílico:</strong> ayuda a despegar escamas gruesas, aunque puede resecar.</li>
@@ -1195,8 +1472,14 @@ body="""
 </ol>
 
 <h2>Remedios caseros: qué esperar</h2>
-<p>El aceite de árbol de té es el remedio natural con mejor respaldo: un ensayo con 126 personas encontró mejoría con un champú al 5 % frente a placebo (Satchell y colaboradores, 2002). Nunca debe aplicarse puro, porque irrita y puede causar alergia de contacto. El aloe vera puede calmar el picor, pero su evidencia es escasa. Evita los aceites espesos en la raíz: alimentan a la <em>Malassezia</em> y pueden empeorar la caspa.</p>
+<p>El aceite de árbol de té es el remedio natural con mejor respaldo: un ensayo con 126 personas encontró mejoría con un champú al 5 % frente a placebo (Satchell y colaboradores, 2002). La mejoría fue del 41 % con el árbol de té y del 11 % con el placebo. Ese 5 % supera el máximo del 2 % que el comité científico europeo consideró seguro para champús en 2025, así que no intentes imitarlo en casa. Nunca debe aplicarse puro, porque irrita y puede causar alergia de contacto. El aloe vera puede calmar el picor, pero su evidencia es escasa. Evita los aceites espesos en la raíz: alimentan a la <em>Malassezia</em> y pueden empeorar la caspa.</p>
 
+<h2>La piritiona de zinc ya no está permitida en cosméticos</h2>
+<p>Muchas guías, sobre todo traducidas de Estados Unidos, siguen recomendando la piritiona de zinc. En la Unión Europea está prohibida en los cosméticos desde el 1 de marzo de 2022. La razón es legal y preventiva: se clasificó como tóxica para la reproducción y no se demostró que faltaran alternativas, aunque el comité científico europeo la había considerado segura en champús hasta el 1 %. Si la usaste en el pasado, no hay motivo para alarmarse; si compras fuera de la UE, revisa la etiqueta.</p>
+<h2>Si el champú no te funciona, revisa esto</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Fallo habitual</th><th>Cómo corregirlo</th></tr></thead><tbody><tr><td>Aclarar enseguida</td><td>Respeta el tiempo del envase: algunos piden de 5 a 10 minutos</td></tr><tr><td>Aplicarlo en el largo</td><td>Reparte el pelo por rayas y ponlo sobre la piel</td></tr><tr><td>Dejarlo al mejorar</td><td>Pasa a la frecuencia de mantenimiento, no a cero</td></tr><tr><td>Usar siempre el mismo sin resultado</td><td>Cambia a otro principio activo</td></tr><tr><td>Echar aceite para la descamación</td><td>Evítalo en la raíz; la levadura se alimenta de grasa</td></tr></tbody></table></div>
+<h2>Pelo rizado y caspa</h2>
+<p>En pelo rizado o muy seco no hace falta lavar a diario. La Academia Americana de Dermatología propone usar el champú anticaspa una vez por semana, solo en la piel, y cuidar el largo con otro producto. Con pelo liso o graso aconseja unas dos veces por semana, y champú normal el resto de los días.</p>
 <h2>Cuándo consultar</h2>
 <ul>
 <li>Si no mejora tras 4 semanas de champú anticaspa usado correctamente.</li>
@@ -1213,6 +1496,13 @@ short="Cuero cabelludo graso",
 desc="Por qué se engrasa el pelo tan rápido, hábitos que lo empeoran, cada cuánto lavarlo y qué champús y rutinas ayudan a controlar el sebo.",
 cat="Cuidados",
 date="2026-12-07",
+updated="2026-12-26",
+sources=[
+('Punyani y colaboradores, 2021. Frecuencia de lavado y estado del cuero cabelludo (financiado por Procter & Gamble)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC8138261'),
+('Academia Americana de Dermatología (AAD): consejos para un pelo sano', 'https://www.aad.org/public/everyday-care/hair-scalp-care/hair/healthy-hair-tips'),
+('Borda y Wikramanayake, 2015. Revisión sobre dermatitis seborreica y caspa', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4852869/'),
+('Gavazzoni Dias, 2015. Revisión sobre cosmética capilar', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4387693/'),
+],
 body="""
 <p>Lavar el pelo por la mañana y tenerlo apelmazado por la tarde es frustrante. El cuero cabelludo graso es muy común y, aunque no se puede cambiar la naturaleza de la piel, sí se puede controlar bastante con buenos hábitos.</p>
 
@@ -1248,7 +1538,7 @@ body="""
 </ol>
 
 <h2>Qué champú elegir</h2>
-<p>Busca champús suaves o "equilibrantes" para uso frecuente. Algunos ingredientes pueden ayudar a sentir el pelo limpio más tiempo, como la arcilla, el ácido salicílico o el zinc. Si además tienes caspa, un champú con piritiona de zinc o ketoconazol dos veces por semana tratará los dos problemas. Las fórmulas muy ricas, con siliconas pesadas o aceites, tienden a apelmazar.</p>
+<p>Busca champús suaves o "equilibrantes" para uso frecuente. Algunos ingredientes pueden ayudar a sentir el pelo limpio más tiempo, como la arcilla o el ácido salicílico. Si además tienes caspa, un champú anticaspa, como los de ketoconazol, dos veces por semana tratará los dos problemas. Las fórmulas muy ricas, con siliconas pesadas o aceites, tienden a apelmazar.</p>
 
 <h2>Trucos entre lavados</h2>
 <ul>
@@ -1258,6 +1548,18 @@ body="""
 <li>Un aclarado final con vinagre de manzana muy diluido es popular, aunque su evidencia es escasa y sin diluir puede irritar.</li>
 </ul>
 
+<h2>Lo que ocurre al lavar más: un estudio</h2>
+<p>Un trabajo publicado en 2021 preguntó y examinó a 1.500 personas en China, y después pidió a otras 60, que se lavaban como mucho dos veces por semana, que lo hicieran a diario durante cuatro semanas. Con el lavado diario bajaron la grasa y la descamación, y no se encontró daño medible en el pelo.</p>
+<p>Tiene dos límites importantes. Lo pagó por completo Procter &amp; Gamble, que fabrica champús, y los participantes tenían el pelo liso, así que no sirve para pelo rizado o afro. Aun así, encaja con lo que aconsejan los dermatólogos: si tu raíz es grasa, puedes lavarla a diario.</p>
+<h2>Plan de prueba de tres semanas</h2>
+<ol>
+<li><strong>Semana 1.</strong> Lava cada vez que lo notes graso, con un champú suave y acondicionador solo en las puntas. Apunta cuántas horas aguanta limpio.</li>
+<li><strong>Semana 2.</strong> Mantén el ritmo y quita los productos de peinado con aceites o siliconas pesadas. Lava cepillos y funda de almohada.</li>
+<li><strong>Semana 3.</strong> Si no hay cambio, prueba un champú con más poder limpiador en uno de cada dos lavados.</li>
+</ol>
+<p>Compara tus notas. Si aguanta más en la segunda semana, el problema era el producto y no tu piel.</p>
+<h2>Grasa, caspa o acumulación</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Pista</th><th>Lo más probable</th></tr></thead><tbody><tr><td>Brillo uniforme, sin escamas</td><td>Cuero cabelludo graso</td></tr><tr><td>Grasa con escamas amarillentas y picor</td><td>Dermatitis seborreica</td></tr><tr><td>Tacto ceroso incluso recién lavado</td><td>Restos de producto o agua con mucha cal</td></tr></tbody></table></div>
 <h2>Cuándo consultar</h2>
 <p>Si la grasa va acompañada de descamación amarillenta, rojez o picor, puede tratarse de <a href="caspa-dermatitis-seborreica.html">dermatitis seborreica</a>. Si aparece de forma brusca junto con acné, aumento de vello o alteraciones de la regla, conviene comentarlo con el médico para descartar causas hormonales.</p>
 """),
@@ -1269,6 +1571,12 @@ short="Cuero cabelludo seco",
 desc="Tirantez, picor y escamas finas: cómo distinguir el cuero cabelludo seco de la caspa y qué cambios en tu rutina lo alivian.",
 cat="Cuidados",
 date="2026-12-07",
+updated="2026-12-26",
+sources=[
+('AAD: ¿cuero cabelludo seco o algo más?', 'https://www.aad.org/public/everyday-care/hair-scalp-care/scalp/dry-scalp-conditions'),
+('Academia Americana de Dermatología (AAD): consejos para un pelo sano', 'https://www.aad.org/public/everyday-care/hair-scalp-care/hair/healthy-hair-tips'),
+('Borda y Wikramanayake, 2015. Revisión sobre dermatitis seborreica y caspa', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4852869/'),
+],
 body="""
 <p>Si notas tirantez después de lavar el pelo, picor leve y unas escamas muy finas y blancas, es probable que tengas el cuero cabelludo seco. Es especialmente frecuente en invierno y en personas con piel seca en el resto del cuerpo.</p>
 
@@ -1304,8 +1612,21 @@ body="""
 </ol>
 
 <h2>Remedios caseros que pueden ayudar</h2>
-<p>El gel de aloe vera puro puede calmar el picor aplicado 20 minutos antes del lavado. Los aceites vegetales ligeros funcionan como emolientes. La evidencia científica de estos remedios es limitada, pero son seguros si haces antes una prueba en una pequeña zona de piel. Tienes más opciones en nuestra guía de <a href="remedios-caseros-para-el-pelo.html">remedios caseros para el pelo</a>.</p>
+<p>El gel de aloe vera puro puede calmar el picor aplicado 20 minutos antes del lavado. Los aceites vegetales ligeros funcionan como emolientes. La evidencia científica de estos remedios es limitada, y siempre conviene hacer antes una prueba en una pequeña zona de piel. Tienes más opciones en nuestra guía de <a href="remedios-caseros-para-el-pelo.html">remedios caseros para el pelo</a>.</p>
 
+<h2>Cuatro problemas que parecen sequedad</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Problema</th><th>Qué lo distingue</th><th>A quién acudir</th></tr></thead><tbody><tr><td>Caspa</td><td>Escamas que van y vienen, piel más grasa</td><td>Farmacia; dermatólogo si no mejora</td></tr><tr><td>Psoriasis</td><td>Placas con escama gruesa plateada</td><td>Dermatólogo</td></tr><tr><td>Tiña</td><td>Zonas sin pelo o con pelos rotos, más en niños. Se contagia</td><td>Pediatra o médico</td></tr><tr><td>Queratosis actínica</td><td>Zona áspera, como papel de lija, en piel muy expuesta al sol</td><td>Dermatólogo sin demora: puede evolucionar a cáncer de piel</td></tr></tbody></table></div>
+<p>La última pasa desapercibida a menudo en personas mayores o calvas, porque no suele picar.</p>
+<h2>Encuentra al culpable en cuatro semanas</h2>
+<p>Muchas veces la causa está en la ducha. En lugar de comprar algo nuevo, empieza por quitar:</p>
+<ol>
+<li><strong>Semana 1:</strong> baja la temperatura del agua. Es gratis y suele ser lo que más se nota.</li>
+<li><strong>Semana 2:</strong> retira lacas, champú en seco y cualquier producto perfumado que toque la piel.</li>
+<li><strong>Semana 3:</strong> cambia a un champú suave sin medicar.</li>
+<li><strong>Semana 4:</strong> ajusta la frecuencia. Espaciar ayuda si hay sequedad, pero si aumentan las escamas probablemente sea caspa y necesites lo contrario.</li>
+</ol>
+<h2>El aceite, con una condición</h2>
+<p>Un aceite ligero antes del lavado puede aliviar la tirantez de una piel seca. Si lo que tienes es caspa, puede empeorarla, porque la levadura implicada se alimenta de grasa. Por eso conviene tener claro el problema antes de aplicarlo en la raíz.</p>
 <h2>Cuándo ir al dermatólogo</h2>
 <ul>
 <li>Si el picor no te deja dormir o aparecen heridas por rascarte.</li>
@@ -1322,11 +1643,17 @@ short="Aceite de romero",
 desc="El aceite de romero se ha hecho viral contra la caída. Analizamos el estudio en que se basa, cómo aplicarlo de forma segura y qué resultados esperar.",
 cat="Remedios",
 date="2026-12-07",
+updated="2026-12-26",
+sources=[
+('Panahi y colaboradores, 2015. Aceite de romero frente a minoxidil al 2 %', 'https://pubmed.ncbi.nlm.nih.gov/25842469/'),
+('Koyama y colaboradores, 2016. Masaje del cuero cabelludo en nueve hombres', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4740347'),
+('Aceites alternativos en la alopecia androgenética y areata: revisión', 'https://pubmed.ncbi.nlm.nih.gov/43040807/'),
+],
 body="""
 <p>El aceite de romero se ha convertido en uno de los remedios capilares más populares en redes sociales, con promesas de pelo más denso y largo. Te contamos qué hay detrás de esa fama y cómo usarlo si quieres probarlo.</p>
 
 <h2>El estudio que lo hizo famoso</h2>
-<p>La mayor parte de la popularidad del romero procede de un ensayo publicado en 2015 por Panahi y colaboradores. En él, unos 100 hombres con alopecia androgenética usaron durante seis meses aceite de romero o minoxidil al 2 %. Al final, ambos grupos mostraron un aumento similar del número de pelos, y el grupo del romero refirió menos picor.</p>
+<p>La mayor parte de la popularidad del romero procede de un ensayo publicado en 2015 por Panahi y colaboradores. En él, unos 100 hombres con alopecia androgenética usaron durante seis meses aceite de romero o minoxidil al 2 %. Al final, ambos grupos mostraron un aumento similar del número de pelos, y el picor fue más frecuente con minoxidil.</p>
 <p>Es un resultado interesante, pero tiene limitaciones importantes:</p>
 <ul>
 <li>Es un único estudio, con pocos participantes y solo hombres.</li>
@@ -1337,7 +1664,7 @@ body="""
 <p>Por eso, en CapilarTalk clasificamos su evidencia como <strong>limitada</strong>: prometedora, pero insuficiente para recomendarlo como tratamiento de la alopecia.</p>
 
 <h2>Cómo podría actuar</h2>
-<p>Se ha propuesto que algunos componentes del romero, como el ácido carnósico, podrían mejorar la circulación local y tener efecto antiinflamatorio. También es posible que parte del beneficio se deba al masaje diario que implica aplicarlo, que en otro estudio pequeño se asoció a mayor grosor del pelo.</p>
+<p>Se ha propuesto que algunos componentes del romero, como el ácido carnósico, podrían mejorar la circulación local y tener efecto antiinflamatorio. También es posible que parte del beneficio se deba al masaje diario que implica aplicarlo, aunque las pruebas a favor del masaje también son muy flojas.</p>
 
 <h2>Cómo usarlo de forma segura</h2>
 <ol>
@@ -1349,6 +1676,15 @@ body="""
 </ol>
 <p>También puedes usar champús o lociones que ya incluyan extracto de romero, que son más cómodos y suelen estar bien formulados.</p>
 
+<h2>El dato que casi nadie cuenta</h2>
+<p>A los <strong>tres meses</strong>, ninguno de los dos grupos había mejorado de forma significativa. El aumento apareció a los seis. Los vídeos con resultados espectaculares en cuatro semanas no encajan con el único ensayo que se cita para respaldarlos.</p>
+<p>Otro matiz: el picor aumentó en los dos grupos respecto al inicio. Fue más frecuente con minoxidil, pero el romero tampoco estuvo libre de él.</p>
+<h2>¿Y si el mérito es del masaje?</h2>
+<p>El estudio japonés sobre masaje se hizo con nueve hombres sin calvicie, durante 24 semanas. El pelo de la zona tratada pasó de 0,085 a 0,092 milímetros de grosor. No aumentó el número de pelos ni la velocidad de crecimiento, no hubo diferencias claras frente al lado sin masaje y lo financió en parte una empresa de productos capilares. Es una pista muy débil.</p>
+<h2>Romero o minoxidil: comparación honesta</h2>
+<div class="scroll"><table class="stack"><thead><tr><th></th><th>Aceite de romero</th><th>Minoxidil tópico</th></tr></thead><tbody><tr><td>Estudios en personas</td><td>Un ensayo con 100 hombres</td><td>Muchos ensayos, en hombres y mujeres</td></tr><tr><td>Control de calidad</td><td>Cosmético; la composición varía entre marcas</td><td>Medicamento con dosis conocida</td></tr><tr><td>Molestias</td><td>Irritación, alergia, grasa</td><td>Irritación, caída inicial pasajera, vello en otras zonas</td></tr><tr><td>Quién lo supervisa</td><td>Nadie, salvo que preguntes</td><td>Farmacéutico o dermatólogo</td></tr></tbody></table></div>
+<h2>Agua de romero: ¿sirve lo mismo?</h2>
+<p>La infusión casera no es lo que se probó. Contiene otras sustancias y en cantidades desconocidas, y no hay ensayos que midan su efecto en la caída. Si te gusta usarla como aclarado, prepárala el mismo día y deséchala después, porque no lleva conservantes.</p>
 <h2>Precauciones</h2>
 <ul>
 <li>No lo apliques sobre heridas ni piel irritada.</li>
@@ -1368,6 +1704,15 @@ short="Remedios caseros",
 desc="Aceite de coco, aloe vera, cebolla, vinagre de manzana, huevo… Revisamos los remedios caseros más populares para el pelo según la evidencia disponible.",
 cat="Remedios",
 date="2026-12-07",
+updated="2026-12-26",
+sources=[
+('Rele y Mohile, 2003. Aceites mineral, de girasol y de coco frente al daño capilar', 'https://pubmed.ncbi.nlm.nih.gov/12715094/'),
+('Satchell y colaboradores, 2002. Ensayo con champú de árbol de té al 5 % en 126 personas', 'https://pubmed.ncbi.nlm.nih.gov/12451368/'),
+('Comité científico europeo (SCCS), 2025. Dictamen final sobre el aceite de árbol de té', 'https://health.ec.europa.eu/latest-updates/sccs-final-opinion-tea-tree-oil-2025-11-14_en'),
+('Panahi y colaboradores, 2015. Aceite de romero frente a minoxidil al 2 %', 'https://pubmed.ncbi.nlm.nih.gov/25842469/'),
+('Koyama y colaboradores, 2016. Masaje del cuero cabelludo en nueve hombres', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4740347'),
+('Sharquie y Al-Obaidi, 2002. Zumo de cebolla en la alopecia areata', 'https://pubmed.ncbi.nlm.nih.gov/12126069/'),
+],
 body="""
 <p>Los remedios caseros para el pelo se transmiten de generación en generación y ahora también se viralizan en redes. Algunos tienen cierto respaldo científico, otros son inofensivos pero inútiles y unos pocos pueden irritar. Esta es nuestra revisión honesta.</p>
 
@@ -1378,20 +1723,20 @@ body="""
 <li><strong>Limitada:</strong> estudios muy pequeños, de laboratorio o solo experiencia popular.</li>
 </ul>
 
-<h2>Aceite de coco: evidencia moderada contra la rotura</h2>
+<h2>Aceite de coco: evidencia limitada contra la rotura</h2>
 <p>Es de los pocos aceites que penetran en el interior del pelo. Un estudio de laboratorio (Rele y Mohile, 2003) mostró que aplicado antes del lavado reduce la pérdida de proteína del cabello. Úsalo en medios y puntas 20 o 30 minutos antes de lavar. Evítalo en la raíz si tienes caspa o el cuero cabelludo graso.</p>
 
 <h2>Aceite de árbol de té: evidencia moderada contra la caspa</h2>
-<p>Un ensayo con 126 personas mostró mejoría de la caspa con un champú al 5 %. Nunca lo uses puro: añade unas gotas a tu champú o compra uno formulado. Puede producir alergia de contacto.</p>
+<p>Un ensayo con 126 personas mostró mejoría de la caspa con un champú al 5 %. En 2025, el comité científico europeo consideró seguro un máximo del 2 % en champús, menos que en aquel ensayo. Compra uno formulado en vez de mezclarlo en casa, y nunca lo uses puro: puede producir alergia de contacto.</p>
 
 <h2>Aceite de romero: evidencia limitada contra la caída</h2>
 <p>Un ensayo pequeño de 2015 lo comparó con minoxidil al 2 % con resultados similares. Lo analizamos a fondo en nuestro artículo sobre el <a href="aceite-de-romero-para-el-pelo.html">aceite de romero</a>.</p>
 
 <h2>Masaje del cuero cabelludo: evidencia limitada</h2>
-<p>Un estudio japonés de 2016 con solo 9 hombres encontró pelo más grueso tras 24 semanas de masaje diario de 4 minutos. Es gratis, relajante y sin riesgos si lo haces con las yemas y sin fuerza.</p>
+<p>Un estudio japonés de 2016 con solo 9 hombres encontró pelo algo más grueso tras 24 semanas de masaje diario de 4 minutos, pero no más cantidad de pelo ni diferencias claras frente a la zona sin masaje. Es gratis y relajante; hazlo con las yemas y sin fuerza.</p>
 
 <h2>Aloe vera: evidencia limitada para el picor</h2>
-<p>Un estudio pequeño de 1999 observó menos descamación en dermatitis seborreica con una crema de aloe. El gel puro puede calmar un cuero cabelludo seco o irritado. Comprueba que no lleve alcohol ni perfume.</p>
+<p>Se ha estudiado muy poco en el cuero cabelludo. El gel puro puede calmar un cuero cabelludo seco o irritado. Comprueba que no lleve alcohol ni perfume.</p>
 
 <h2>Zumo de cebolla: evidencia limitada para la alopecia areata</h2>
 <p>Un estudio de 2002 con 38 personas con alopecia areata parcheada encontró más repoblación con zumo de cebolla que con agua. Es un estudio muy pequeño, el olor es intenso y la irritación frecuente. La alopecia areata necesita valoración médica.</p>
@@ -1402,6 +1747,14 @@ body="""
 <h2>Mascarillas de huevo, aguacate o plátano</h2>
 <p>Tienen un efecto cosmético emoliente: pueden dejar el pelo más suave temporalmente, igual que un acondicionador. No aportan "proteína" que repare el pelo de forma duradera, porque el tallo es tejido muerto. Aclara el huevo con agua tibia, no caliente, para que no cuaje.</p>
 
+<h2>Resumen: qué esperar de cada remedio</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Remedio</th><th>Para qué</th><th>Evidencia</th><th>Principal riesgo</th></tr></thead><tbody><tr><td>Champú con árbol de té</td><td>Caspa</td><td>Moderada</td><td>Alergia de contacto</td></tr><tr><td>Aceite de coco</td><td>Rotura</td><td>Limitada (laboratorio)</td><td>Empeorar la caspa</td></tr><tr><td>Aceite de romero</td><td>Caída</td><td>Limitada</td><td>Irritación</td></tr><tr><td>Masaje</td><td>Caída</td><td>Limitada</td><td>Ninguno relevante si es suave</td></tr><tr><td>Zumo de cebolla</td><td>Alopecia areata</td><td>Limitada</td><td>Irritación y retrasar la consulta</td></tr><tr><td>Aloe vera</td><td>Picor</td><td>Limitada</td><td>Alergia, poco frecuente</td></tr><tr><td>Vinagre diluido</td><td>Brillo</td><td>Sin ensayos</td><td>Quemadura si no se diluye</td></tr></tbody></table></div>
+<h2>Tres preguntas antes de probar un remedio viral</h2>
+<ol>
+<li><strong>¿Con quién se comparó?</strong> Si no hay un grupo que usara otra cosa, no se sabe si la mejoría habría llegado sola. En la alopecia areata, por ejemplo, entre un 34 y un 50 % se recupera durante el primer año sin tratamiento.</li>
+<li><strong>¿Cuántas personas eran?</strong> Con nueve o cuarenta participantes, el azar pesa mucho.</li>
+<li><strong>¿Se midió en personas o en mechones?</strong> El laboratorio sirve para entender el pelo, pero no demuestra que vayas a notarlo.</li>
+</ol>
 <h2>Lo que no recomendamos</h2>
 <ul>
 <li><strong>Aceites esenciales puros</strong> de cualquier tipo sobre la piel.</li>
@@ -1421,6 +1774,12 @@ short="Alimentación y pelo",
 desc="Qué nutrientes necesita el folículo, qué carencias se relacionan con la caída y cuándo tiene sentido tomar suplementos para el pelo.",
 cat="Alimentación",
 date="2026-12-07",
+updated="2026-12-26",
+sources=[
+('Almohanna y colaboradores, 2019. Vitaminas y minerales en la caída del pelo (revisión)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6380979/'),
+('Dieta y salud capilar: revisión sistemática de 17 estudios', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC13338483/'),
+('Chang y colaboradores, 2023. Hierro y alopecia femenina (155 mujeres)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC10683524/'),
+],
 body="""
 <p>El folículo piloso es uno de los tejidos del cuerpo que más rápido se divide. Por eso es sensible a lo que comemos: cuando faltan nutrientes, el cuerpo prioriza órganos vitales y el pelo es de lo primero en resentirse.</p>
 
@@ -1448,8 +1807,21 @@ body="""
 </ul>
 
 <h2>¿Funcionan los suplementos para el pelo?</h2>
-<p>Solo cuando corrigen una carencia real. Si tu dieta es variada y tus análisis están bien, es poco probable que un suplemento cambie tu pelo. Lo más útil es pedir a tu médico un análisis con hemograma, ferritina, vitamina D, B12 y tiroides si notas caída persistente.</p>
+<p>Solo cuando corrigen una carencia real. Si tu dieta es variada y tus análisis están bien, es poco probable que un suplemento cambie tu pelo. Si notas una caída persistente, tu médico decidirá qué análisis pedir. Suelen incluir hemograma, ferritina y tiroides; medir zinc o B12 a todo el mundo no está justificado con los datos actuales.</p>
 
+<h2>Lo que dicen los estudios sobre la dieta</h2>
+<p>Una revisión sistemática reciente reunió 17 estudios sobre alimentación y pelo. Sus conclusiones son más modestas que los titulares:</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Factor</th><th>Qué se ha visto</th><th>Cuánto fiarse</th></tr></thead><tbody><tr><td>Vitamina D</td><td>Tres de los estudios la relacionan con alopecias más intensas; otro no</td><td>No aclara qué es causa y qué efecto</td></tr><tr><td>Hierro</td><td>Un estudio notó mejoría con suplementos en mujeres con alopecia</td><td>Un solo estudio</td></tr><tr><td>Proteína</td><td>Su falta redujo el grosor del bulbo</td><td>Ensayo de 1971 con seis personas</td></tr><tr><td>Bebidas azucaradas</td><td>Asociadas a más caída en hombres jóvenes</td><td>Una encuesta; no prueba la causa</td></tr><tr><td>Alcohol</td><td>Resultados contradictorios</td><td>Sin conclusión clara</td></tr></tbody></table></div>
+<h2>Dietas para adelgazar sin perder pelo</h2>
+<p>La caída tras una dieta suele llegar dos o tres meses después, cuando ya casi no la relacionas con ella. Para reducir el riesgo:</p>
+<ul>
+<li>Evita los planes muy restrictivos y las pérdidas rápidas sin control profesional.</li>
+<li>Incluye una fuente de proteína en cada comida principal.</li>
+<li>No elimines grupos enteros de alimentos sin un sustituto.</li>
+<li>Si te han operado para perder peso, sigue la suplementación pautada y acude a las revisiones.</li>
+</ul>
+<h2>Cuándo consultar</h2>
+<p>Pide cita si la caída dura más de tres meses, si sigues una dieta vegana sin suplemento de B12, si tienes reglas abundantes o si has perdido peso sin buscarlo. Lleva apuntados todos los suplementos que tomas, con su composición: algunos repiten vitamina A o selenio, que en exceso también hacen caer el pelo.</p>
 <h2>Un menú amigo del pelo</h2>
 <ul>
 <li><strong>Desayuno:</strong> yogur con nueces, semillas y fruta.</li>
@@ -1465,11 +1837,18 @@ short="Efluvio telógeno",
 desc="Qué es el efluvio telógeno, por qué aparece meses después del desencadenante, cuánto dura y qué puedes hacer mientras el pelo se recupera.",
 cat="Problemas",
 date="2026-12-07",
+updated="2026-12-26",
+sources=[
+('Efluvio telógeno: revisión de 2019', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6709511/'),
+('Inicio y duración del efluvio telógeno tras la COVID-19 (30 pacientes)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC8294706/'),
+('Caída posparto: cuestionario a 331 mujeres de Tokio', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC10846762/'),
+('Almohanna y colaboradores, 2019. Vitaminas y minerales en la caída del pelo (revisión)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6380979/'),
+],
 body="""
 <p>De repente se te cae el pelo a puñados en la ducha y no sabes por qué. Si unos meses antes pasaste por una enfermedad, un parto o una época de mucho estrés, es probable que se trate de un efluvio telógeno, la causa más frecuente de caída aguda.</p>
 
 <h2>Qué ocurre en el folículo</h2>
-<p>Normalmente solo un 10 a 15 % del pelo está en fase de reposo (telógena). Ante una agresión importante para el organismo, muchos folículos en crecimiento pasan a la vez a esa fase de reposo. Como el reposo dura unos tres meses, la caída no aparece cuando ocurre el problema, sino <strong>de 2 a 3 meses después</strong>, lo que hace que mucha gente no relacione una cosa con la otra.</p>
+<p>Normalmente solo un 10 a 15 % del pelo está en fase de reposo (telógena). Ante una agresión importante para el organismo, muchos folículos en crecimiento pasan a la vez a esa fase de reposo. Como el reposo dura unos tres meses, la caída no aparece cuando ocurre el problema, sino <strong>unos 2 o 3 meses después</strong> (antes, si hubo fiebre alta), lo que hace que mucha gente no relacione una cosa con la otra.</p>
 
 <h2>Desencadenantes habituales</h2>
 <ul>
@@ -1482,6 +1861,14 @@ body="""
 <li>Inicio o retirada de algunos medicamentos, incluidos anticonceptivos hormonales.</li>
 </ul>
 
+<h2>Calculadora: ¿qué pudo provocarlo?</h2>
+<p>Indica cuándo empezaste a notar más caída y te diremos en qué fechas buscar el desencadenante.</p>
+<div class="panel tool" id="efcalc"><div class="field"><label for="efdate">Empecé a notar la caída hacia el…</label><input type="date" id="efdate"></div><p id="efout" aria-live="polite">Elige una fecha para ver el resultado.</p><noscript><p>Sin JavaScript: resta entre 2 y 4 meses a la fecha en que empezó la caída.</p></noscript></div>
+<p class="small">Es una orientación basada en los plazos publicados, no un diagnóstico. La fecha no sale de tu dispositivo.</p>
+<h2>Los plazos cambian según la causa</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Desencadenante</th><th>Cuándo suele empezar la caída</th></tr></thead><tbody><tr><td>Cirugía, dieta estricta o estrés intenso</td><td>Unos 3 meses después</td></tr><tr><td>Parto</td><td>Entre 2 y 4 meses después</td></tr><tr><td>Fiebre alta</td><td>Entre 2 y 6 semanas después</td></tr><tr><td>COVID-19</td><td>Unos 45 días después, en un estudio con 30 personas</td></tr><tr><td>Dejar minoxidil o finasterida</td><td>Entre 3 y 4 meses después</td></tr></tbody></table></div>
+<h2>¿Merece la pena tomar algo?</h2>
+<p>En un efluvio agudo, el tratamiento principal es corregir la causa y esperar. Como la mayoría se recupera, es fácil atribuir la mejoría a las cápsulas o ampollas que coincidieron con ella. Si hay un déficit demostrado, tiene sentido corregirlo; sin él, no hay pruebas sólidas de que un suplemento acelere la recuperación.</p>
 <h2>Cómo se reconoce</h2>
 <ul>
 <li>Caída difusa por toda la cabeza, sin calvas.</li>
@@ -1514,6 +1901,13 @@ short="Puntas abiertas",
 desc="Por qué se abren las puntas y se parte el pelo, qué hábitos lo dañan y cómo protegerlo del calor, los tintes y el sol.",
 cat="Cuidados",
 date="2026-12-07",
+updated="2026-12-26",
+sources=[
+('AAD: hábitos que dañan el pelo y cómo evitarlos', 'https://www.aad.org/public/diseases/hair-loss/insider/stop-damage'),
+('Gavazzoni Dias, 2015. Revisión sobre cosmética capilar', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4387693/'),
+('Rele y Mohile, 2003. Aceites mineral, de girasol y de coco frente al daño capilar', 'https://pubmed.ncbi.nlm.nih.gov/12715094/'),
+('Ideas preconcebidas sobre el cuidado del pelo, 2025', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC12094410/'),
+],
 body="""
 <p>El pelo que ves fuera del cuero cabelludo es tejido muerto: no puede repararse a sí mismo. Por eso, cuidar el tallo consiste sobre todo en prevenir el daño. Una melena de 30 centímetros tiene unos dos años y medio de historia de lavados, cepillados, sol y calor.</p>
 
@@ -1547,8 +1941,20 @@ body="""
 <h2>Pelo teñido o decolorado</h2>
 <p>La decoloración abre la cutícula y rompe enlaces internos del pelo. Deja al menos 6 a 8 semanas entre decoloraciones, retoca solo la raíz y valora tratamientos con tecnología de reconstrucción de enlaces, que reducen la rotura. En verano, protege el pelo del sol con gorro o productos con filtro.</p>
 
-<h2>Rotura o caída</h2>
-<p>Si los pelos que encuentras son trozos cortos sin bulbo, es rotura. Si tienen una pequeña bolita blanca en un extremo, han caído desde la raíz. Esa diferencia importa: la rotura se previene con cuidados, mientras que la caída puede requerir valoración. Lee nuestra guía sobre la <a href="caida-del-cabello-causas.html">caída del cabello</a>.</p>
+<h2>¿Se rompe o se cae? Compruébalo</h2>
+<div class="scroll"><table class="stack"><thead><tr><th></th><th>Rotura</th><th>Caída desde la raíz</th></tr></thead><tbody><tr><td>Longitud</td><td>Trozos cortos y desiguales</td><td>Pelos del largo de tu melena</td></tr><tr><td>Extremo</td><td>Sin bulbo</td><td>Con un bultito claro</td></tr><tr><td>Dónde se nota</td><td>Frizz, puntas ralas, mechones cortos</td><td>Menos densidad en raíz y raya</td></tr><tr><td>Qué hacer</td><td>Revisar calor, química y fricción</td><td>Buscar la causa con un médico</td></tr></tbody></table></div>
+<h2>Por qué la plancha en húmedo es lo peor</h2>
+<p>Con el pelo mojado, el agua del interior puede hervir y formar burbujas dentro de la fibra. Se conoce como <em>bubble hair</em> y deja puntos huecos por los que el pelo se parte. El protector térmico reparte el calor y reduce ese riesgo, pero no lo elimina: el pelo debe estar seco del todo.</p>
+<h2>Tintes y decoloración: cómo espaciar el daño</h2>
+<ul>
+<li>Alarga los retoques. La Academia Americana de Dermatología propone 8 a 10 semanas, y más en invierno.</li>
+<li>Haz un solo proceso cada vez. Si vas a alisar o permanentar y también teñir, deja al menos dos semanas entre ambos.</li>
+<li>Elige un tono cercano al tuyo: aclarar mucho castiga más que oscurecer.</li>
+</ul>
+<h2>Orden de prioridades si solo cambias una cosa</h2>
+<p>Empieza por lo que haces más a menudo. Un secado brusco diario suma más que un tinte cada tres meses. Para la mayoría, el orden razonable es: desenredar mejor, dejar de frotar con la toalla, bajar la temperatura y, por último, cambiar de productos. Es un criterio práctico, no el resultado de un estudio.</p>
+<h2>Cuándo consultar</h2>
+<p>Si lo que cae son pelos enteros con bulbo, si la rotura aparece sin que hayas usado calor ni química, o si notas zonas con menos densidad, consulta con un dermatólogo. Lee nuestra guía sobre la <a href="caida-del-cabello-causas.html">caída del cabello</a>.</p>
 """),
 
 dict(
@@ -1558,6 +1964,13 @@ short="Frecuencia de lavado",
 desc="No hay una frecuencia única: depende de tu cuero cabelludo, tu tipo de pelo y tu actividad. Te ayudamos a encontrar la tuya y a lavarlo bien.",
 cat="Cuidados",
 date="2026-12-07",
+updated="2026-12-26",
+sources=[
+('Academia Americana de Dermatología (AAD): consejos para un pelo sano', 'https://www.aad.org/public/everyday-care/hair-scalp-care/hair/healthy-hair-tips'),
+('AAD: cuidados del pelo rizado', 'https://www.aad.org/public/everyday-care/hair-scalp-care/hair/curly-hair-care'),
+('Punyani y colaboradores, 2021. Frecuencia de lavado y estado del cuero cabelludo (financiado por Procter & Gamble)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC8138261'),
+('Borda y Wikramanayake, 2015. Revisión sobre dermatitis seborreica y caspa', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4852869/'),
+],
 body="""
 <p>Es una de las preguntas más repetidas y la respuesta corta es: depende. La frecuencia ideal la marca tu cuero cabelludo, no una regla general. Estas pautas te ayudarán a encontrar la tuya.</p>
 
@@ -1586,6 +1999,18 @@ body="""
 <li><strong>Clima:</strong> en verano, con calor y humedad, solemos necesitar lavar más.</li>
 </ul>
 
+<h2>Lo que dicen los datos</h2>
+<p>El estudio más amplio sobre esta duda se publicó en 2021. Comparó a 1.500 adultos chinos según las veces que se lavaban el pelo y vio menos descamación en quienes lo hacían más. En una segunda parte, 60 personas pasaron a lavarse a diario durante cuatro semanas: bajó la grasa y no se detectó daño en la fibra.</p>
+<p>Antes de sacar conclusiones, ten en cuenta que lo financió un fabricante de champús, Procter &amp; Gamble, y que solo incluyó pelo liso o poco ondulado. No demuestra que todo el mundo deba lavarse a diario, pero sí contradice la idea de que hacerlo estropea el pelo.</p>
+<h2>Señales de que debes cambiar la frecuencia</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Señal</th><th>Ajuste</th></tr></thead><tbody><tr><td>Raíz brillante o con olor antes del lavado</td><td>Lava más a menudo</td></tr><tr><td>Escamas grasientas y picor</td><td>Lava más y usa un champú anticaspa</td></tr><tr><td>Tirantez justo después de lavar</td><td>Agua más templada, champú más suave o un día más de margen</td></tr><tr><td>Raíz bien, puntas ásperas</td><td>No cambies la frecuencia: aplica el champú solo en la raíz y más acondicionador</td></tr></tbody></table></div>
+<h2>Casos especiales</h2>
+<ul>
+<li><strong>Pelo rizado o afro:</strong> la Academia Americana de Dermatología aconseja lavar cuando haga falta, con un mínimo de una vez cada dos o tres semanas.</li>
+<li><strong>Deporte diario:</strong> si sudas mucho, aclara con agua o usa muy poco champú. Dejar que el sudor se seque puede dar picor.</li>
+<li><strong>Tras un tinte:</strong> sigue los tiempos que indique el envase o tu peluquero.</li>
+<li><strong>Personas mayores:</strong> la piel produce menos grasa, así que suele bastar con menos lavados.</li>
+</ul>
 <h2>Cómo lavar bien el pelo</h2>
 <ol>
 <li>Moja bien el pelo con agua templada.</li>
