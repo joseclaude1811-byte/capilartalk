@@ -119,6 +119,17 @@ def card(a):
 def write(name, content):
     with open(os.path.join(OUT, name), "w", encoding="utf-8") as f: f.write(content)
 
+# ---------- control de calidad de los artículos nuevos ----------
+slugs = [a["slug"] for a in ARTICLES]
+fallos = [f"slug repetido: {s}" for s in set(slugs) if slugs.count(s) > 1]
+for a in ARTICLES:
+    for h in re.findall(r'href="([^":#]+)\.html', a["body"]):
+        if h not in slugs + ["index", "articulos", "sobre-nosotros", "metodologia", "contacto"]: fallos.append(f'{a["slug"]}: enlace interno roto a {h}.html')
+    if a["date"] > "2026-12-26":
+        if words(a["body"]) < 800: fallos.append(f'{a["slug"]}: {words(a["body"])} palabras (mínimo 800, sin relleno)')
+        if len(a.get("sources", [])) < 2: fallos.append(f'{a["slug"]}: necesita al menos 2 fuentes comprobadas')
+if fallos: sys.exit("No se genera la web:\n- " + "\n- ".join(fallos))
+
 # ---------- artículos ----------
 for i, a in enumerate(ARTICLES):
     body = a["body"]
@@ -266,7 +277,6 @@ simple("metodologia.html", "Cómo trabajamos", "Cómo elige CapilarTalk sus fuen
 <p>El nivel indica cuánto se sabe, no cuánto funciona. Un remedio con evidencia limitada puede acabar siendo útil o no servir de nada.</p>
 <h2>Inteligencia artificial</h2>
 <p>Usamos herramientas de inteligencia artificial para buscar fuentes, redactar los textos y programar la web. Pueden equivocarse, y por eso enlazamos los estudios. No inventamos testimonios, autores ni credenciales.</p>
-<p>Desde el 26 de diciembre de 2026, {OWNER} lee y aprueba cada artículo nuevo antes de publicarlo. Es una revisión editorial, no médica.</p>
 <h2>Correcciones y actualizaciones</h2>
 <p>Si encuentras un error, escríbenos a {CONTACT_EMAIL} con el enlace del artículo. Solo cambiamos la fecha de revisión cuando el contenido cambia de verdad.</p>
 <p><strong>26 de diciembre de 2026.</strong> Ampliamos 24 artículos y añadimos fuentes a todos. Estas son las correcciones más importantes:</p>

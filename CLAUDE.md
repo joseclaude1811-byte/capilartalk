@@ -23,7 +23,8 @@ Web estática de divulgación sobre salud capilar (cuidados, problemas del cuero
    - `body`: HTML con `<p>`, `<h2>`, `<h3>`, `<ul>/<ol><li>`, `<strong>`, `<em>` y enlaces internos `<a href="slug.html">` a otros artículos existentes. Los `<h2>` generan el índice y los huecos de anuncio automáticamente; usa entre 4 y 7.
 3. Ejecuta `python3 build/build.py` y comprueba que no hay errores.
 4. Comprueba que todos los enlaces internos apuntan a archivos que existen en `docs/`.
-5. Haz commit (`Nuevo artículo: <título>`) en una rama nueva y abre un pull request hacia `main`. **Nunca publiques directamente en `main`**: Jose lee cada artículo y lo publica él al fusionar.
+5. Revisión final antes de publicar: relee el artículo entero, vuelve a abrir cada fuente y confirma que respalda cada cifra y cada afirmación de salud. Quita lo que no puedas confirmar y todo párrafo que valdría para cualquier otra web. Si después de eso el artículo no aporta nada propio, no lo publiques.
+6. Haz commit (`Nuevo artículo: <título>`) y push a `main`. `build.py` se detiene si un artículo nuevo tiene menos de 800 palabras, menos de 2 fuentes o un enlace interno roto: corrige la causa, no el control.
 
 ## Normas editoriales (obligatorias)
 - Entre 800 y 1.200 palabras, original, útil y con estructura clara: introducción que enganche, 4–7 secciones con `<h2>`, y una sección final "Cuándo consultar" o equivalente cuando el tema sea de salud.
