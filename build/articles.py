@@ -3,6 +3,74 @@ Para añadir un artículo: copia un bloque, cambia slug, título, descripción, 
 
 ARTICLES = [
 dict(
+slug="tina-cuero-cabelludo-peluqueria-rapado",
+title="Tiña tras un rapado o degradado: cómo reconocerla y qué pedir en la peluquería",
+short="Tiña tras un rapado",
+desc="Dermatólogos españoles han visto más tiñas ligadas a rapados y degradados. Qué señales mirar, qué no ponerte y qué pedir en la peluquería.",
+cat="Problemas",
+date="2026-12-28",
+sources=[
+('Brote de dermatofitosis asociadas al rasurado en peluquerías: 107 casos en España (Actas Dermo-Sifiliográficas, 2023)', 'https://www.actasdermo.org/es-brote-dermatofitosis-region-cabeza-cuello-articulo-S000173102300090X'),
+('Brote de tiña en una misma peluquería: ocho casos (Revista Pediatría de Atención Primaria, 2025)', 'https://pap.es/articulo/14332/si-la-envidia-fuera-a-proposito-de-un-brote-de-tina'),
+('Inspección de una barbería de Kiel tras nueve infecciones (GMS Hygiene and Infection Control, 2024, en inglés)', 'https://www.egms.de/static/en/journals/dgkh/2024-19/dgkh000507.shtml'),
+('Tiña por Trichophyton tonsurans: la importancia de un diagnóstico precoz (caso clínico, 2024)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC11578430/'),
+('Asociación Británica de Dermatólogos: tiña del cuero cabelludo, información para pacientes (en inglés)', 'https://www.skinhealthinfo.org.uk/condition/tinea-capitis'),
+('Ayuntamiento de Las Rozas: ficha higiénico-sanitaria de peluquerías, 2023 (PDF)', 'https://www.lasrozas.es/sites/default/files/inline-files/230405_FICHA%20TECNICA_HS_%20PELUQUERIAS%2C%20INSTITUTOS%20DE%20BELLEZA%20Y%20SERVICIOS%20DE%20ESTETICA.pdf'),
+],
+body="""
+<p>Te haces un degradado, y unos días después aparece en la nuca una placa roja que pica y se descama. Lo normal es pensar en la irritación de la maquinilla y echar mano de la primera crema del botiquín. Puede ser solo eso, pero desde 2021 los dermatólogos españoles ven más casos de <strong>tiña</strong> en chicos que se rapan la nuca y los lados, y esa crema puede ser justo lo que no conviene.</p>
+
+<h2>Qué se sabe del brote en España, y qué no</h2>
+<p>La tiña es una infección de la piel y el pelo por hongos. Se asocia a niños pequeños, y por eso llamó la atención una serie publicada en 2023 en <em>Actas Dermo-Sifiliográficas</em>. Reunió <strong>107 casos</strong> diagnosticados en España en 2021 y 2022:</p>
+<ul>
+<li>106 de los 107 eran varones, con una edad media de unos 19 años.</li>
+<li>En el <strong>84 %</strong> la infección empezó en la nuca, y en casi el 16 %, en la sien o detrás de la oreja.</li>
+<li>El hongo más frecuente, en tres de cada cuatro casos, fue <em>Trichophyton tonsurans</em>, que pasa de persona a persona.</li>
+<li>En el 15 % hubo contagio posterior a familiares o parejas.</li>
+</ul>
+<p>Hay un matiz que muchos titulares pasaron por alto. Para entrar en el estudio <strong>era requisito haberse rasurado en una peluquería en las dos semanas anteriores</strong>. Por tanto, no sirve para calcular qué parte de las tiñas viene de la peluquería, ni qué riesgo tienes tú en cada corte. Además, participaron 44 de los 883 dermatólogos contactados y no se analizaron las maquinillas.</p>
+<p>Otras investigaciones apuntan en la misma dirección. En la ciudad alemana de Kiel, las autoridades inspeccionaron una barbería tras saber de <strong>nueve personas infectadas</strong> que habían pasado por ella y encontraron el hongo en 3 de 10 muestras: dos de utensilios de afeitar y una del cajón donde se guardaban. Y un equipo de pediatría de Madrid describió ocho casos en varones de 4 a 15 años que habían ido a la misma peluquería. Son estudios pequeños: apoyan que el material puede contagiar, pero no dicen con qué frecuencia ocurre.</p>
+
+<h2>Cómo distinguirla de una irritación</h2>
+<p>A simple vista no siempre se puede. En la serie española, casi tres de cada cuatro casos eran formas no inflamatorias, menos llamativas. Esta tabla no sirve para diagnosticarte, sino para decidir qué hacer:</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Lo que ves</th><th>Qué hacer</th></tr></thead><tbody><tr><td>Rojez o escozor justo tras el corte, que mejora cada día</td><td>Encaja con una irritación. No vuelvas a rapar la zona hasta que cure</td></tr><tr><td>Placa roja con escamas, a veces en forma de anillo, que crece o no se va</td><td>Pide cita y di cuándo y dónde te cortaste el pelo</td></tr><tr><td>Escamas junto a pelos rotos o una zona sin pelo</td><td>Pide cita cuanto antes: es la combinación más sospechosa</td></tr><tr><td>Bulto blando y doloroso, con pus, fiebre o ganglios inflamados en el cuello</td><td>Consulta el mismo día: puede ser un <em>querion</em>, una forma muy inflamatoria de tiña</td></tr></tbody></table></div>
+<p>Una calva redonda con la piel lisa y sin escamas apunta más a una <a href="alopecia-areata.html">alopecia areata</a>. Y si las escamas están repartidas por toda la cabeza y van y vienen, repasa nuestra guía sobre la <a href="caspa-dermatitis-seborreica.html">caspa</a>.</p>
+
+<h2>El error más habitual: la crema con corticoide</h2>
+<p>Una pomada con corticoide que sobró de otra vez calma el picor, pero no mata el hongo. En la serie de 107 casos, <strong>17 personas</strong> se la habían puesto antes de consultar, y los autores advierten de que estos tratamientos ineficaces podrían favorecer que la infección se extienda.</p>
+<p>Un caso español publicado en 2024 lo ilustra bien. Un joven de 21 años llevaba unos seis meses con lesiones en el cuello y la cabeza y había usado corticoides en la piel. Cuando por fin se hizo el cultivo, las lesiones estaban más inflamadas y tenía una placa sin pelo. Era <em>T. tonsurans</em>. Es un solo caso, pero deja una lección práctica: si ya te has puesto algo, <strong>díselo al médico</strong>, porque puede cambiar el aspecto de la lesión y dificultar el diagnóstico.</p>
+
+<h2>Cómo se confirma y se trata</h2>
+<p>El médico toma una muestra de escamas o pelos para verla al microscopio y cultivarla. El cultivo puede tardar <strong>hasta seis semanas</strong>, así que, si la sospecha es fuerte, puede empezar el tratamiento antes de tener el resultado.</p>
+<p>La tiña del cuero cabelludo se trata con <strong>antifúngicos por vía oral, con receta</strong>, durante varias semanas. El champú antifúngico ayuda a no contagiar a otros, pero no sustituye a las pastillas. Aquí los remedios caseros no son una alternativa, porque una tiña sin tratar puede dejar <strong>cicatriz y pérdida de pelo permanente</strong>.</p>
+<p>La buena noticia es que en la serie española todos los pacientes se curaron, sin recaídas comunicadas.</p>
+
+<h2>Qué mirar y qué pedir en la peluquería</h2>
+<p>Hay exigencias de higiene en normas autonómicas y ordenanzas municipales, así que los detalles pueden cambiar según dónde vivas. Como ejemplo, la ficha sanitaria del Ayuntamiento de Las Rozas (Madrid) exige que las <strong>cuchillas y el material de rasurado sean de un solo uso</strong> y que peines y cepillos se laven con detergente y agua entre un cliente y otro. Los autores de la serie de 2023 piden que las piezas que tocan la piel sean desechables o se puedan esterilizar.</p>
+<p>Puedes comprobarlo en un minuto:</p>
+<ol>
+<li><strong>Mira la máquina antes de empezar.</strong> Si el cabezal o el peine guía tienen pelos de otra persona, pide que los limpien y desinfecten.</li>
+<li><strong>Pregunta cómo la desinfectan y cada cuánto.</strong> Soplar los pelos o pasar un cepillo no es desinfectar. En el caso de Kiel, el local no tenía plan de higiene y aplicaba mal el desinfectante.</li>
+<li><strong>Pide cuchilla nueva</strong> si te perfilan el cuello o la barba, y que la abran delante de ti.</li>
+<li><strong>Fíjate en la toalla y la capa:</strong> toalla limpia o papel desechable alrededor del cuello.</li>
+</ol>
+<p>Las autoras del estudio de Madrid cuentan que los casos bajaron después de avisar a Salud Pública. Si sospechas que te contagiaste en un local, coméntaselo a tu médico, que puede notificarlo, y avisa también a la peluquería.</p>
+
+<h2>Si te la diagnostican: cómo no contagiar en casa</h2>
+<p>Estas son las pautas de la Asociación Británica de Dermatólogos:</p>
+<ul>
+<li>No compartas peines, cepillos, gorras, cascos, toallas ni fundas de almohada.</li>
+<li>Lava la ropa de cama, las toallas y los gorros a 60 ºC.</li>
+<li>Limpia con lejía los peines y cepillos, o cámbialos por otros nuevos.</li>
+<li>No vuelvas a la peluquería hasta que la infección haya desaparecido.</li>
+<li>Pide que revisen a quienes viven contigo, y que un veterinario mire a tus mascotas.</li>
+<li>Los niños pueden volver a clase cuando hayan empezado el tratamiento oral y el champú.</li>
+</ul>
+
+<h2>Cuándo consultar</h2>
+<p>Pide cita con tu médico o pediatra si una placa con escamas sigue ahí o crece después de un corte, si ves pelos rotos o zonas sin pelo, o si alguien de tu entorno tiene tiña. No esperes si hay <strong>dolor, pus, un bulto blando, fiebre o ganglios inflamados</strong>. Hasta que te vean, no te pongas cremas con corticoide por tu cuenta.</p>
+"""),
+dict(
 slug="alisado-de-keratina-riesgos",
 title="Alisado de keratina: cómo funciona, qué riesgos tiene y qué mirar en la etiqueta",
 short="Alisado de keratina",
