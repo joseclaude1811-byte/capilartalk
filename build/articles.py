@@ -3,6 +3,68 @@ Para añadir un artículo: copia un bloque, cambia slug, título, descripción, 
 
 ARTICLES = [
 dict(
+slug="caida-del-pelo-al-adelgazar",
+title="Caída del pelo al adelgazar rápido: cuándo empieza, cuánto dura y qué mirar en los batidos",
+short="Caída al adelgazar",
+desc="Si empiezas una dieta estricta en enero, el pelo puede caerse en primavera. Plazos, qué dicen los estudios y cómo leer la etiqueta de los batidos.",
+cat="Alimentación",
+date="2026-12-31",
+sources=[
+('Efluvio telógeno tras perder peso: 140 pacientes de un hospital de Seúl (2024, en inglés)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC11621640/'),
+('Caída del pelo tras dietas drásticas: nueve casos (JAMA, 1976, resumen en inglés)', 'https://pubmed.ncbi.nlm.nih.gov/946869/'),
+('Caída del pelo tras cirugía de la obesidad: revisión de 18 estudios (2021, en inglés)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC8113177'),
+('Agencia Europea de Medicamentos: información de producto de Wegovy (PDF)', 'https://www.ema.europa.eu/es/documents/product-information/wegovy-epar-product-information_es.pdf'),
+('AESAN: sustitutivos de comidas y de la dieta completa para el control de peso (PDF)', 'https://www.aesan.gob.es/dam/jcr:8752072e-60a6-41d5-9a47-4390cc3b1de3/Sustitutivos%20de%20comidas%20para%20el%20control%20de%20peso.pdf'),
+('MedlinePlus: dietas para bajar de peso rápidamente', 'https://medlineplus.gov/spanish/ency/patientinstructions/000885.htm'),
+],
+body="""
+<p>Empiezas una dieta estricta después de Reyes, la báscula baja y todo parece ir bien. En abril, la ducha se llena de pelo. Lo habitual es culpar al champú, a la primavera o al estrés, porque la dieta queda ya lejos. Pero ese retraso es justo la pista: cuando el cuerpo recibe mucha menos energía de golpe, el pelo suele acusarlo <strong>meses después</strong>.</p>
+
+<h2>Por qué se cae más tarde y no durante la dieta</h2>
+<p>El folículo necesita energía para fabricar pelo. Ante un recorte brusco, muchos folículos pasan a la vez a la fase de reposo, y el pelo se desprende al final de esa fase. Es un <a href="efluvio-telogeno-estres.html">efluvio telógeno</a>: una caída repartida por toda la cabeza, sin calvas.</p>
+<p>Una descripción clásica es de 1976: nueve personas que habían perdido entre 12 y 25 kilos con dietas muy duras. La caída empezó <strong>entre dos y cinco meses después de iniciar la dieta</strong>, y el pelo volvió a crecer en unos meses. Son solo nueve casos, pero con ese plazo se puede hacer un calendario orientativo:</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Si empezaste la dieta estricta en…</th><th>La caída encajaría si empezó entre…</th></tr></thead><tbody><tr><td>Enero, tras las fiestas</td><td>Marzo y junio</td></tr><tr><td>Mayo, antes del verano</td><td>Julio y octubre</td></tr><tr><td>Septiembre, a la vuelta de vacaciones</td><td>Noviembre y febrero</td></tr></tbody></table></div>
+<p>Que las fechas encajen no demuestra que la causa sea la dieta. Un parto, una infección con fiebre o una operación en esos mismos meses también pueden explicarlo.</p>
+
+<h2>Cuánto peso hay que perder para que ocurra</h2>
+<p>No hay una cifra a partir de la cual el pelo se caiga. El estudio más útil que hemos encontrado revisó las historias de <strong>140 pacientes</strong> de un hospital de Seúl con efluvio y pérdida de peso:</p>
+<ul>
+<li>Habían perdido de media un <strong>15 % de su peso</strong>, a un ritmo de unos 3,5 kilos al mes. En una persona de 80 kilos, serían unos 12 kilos.</li>
+<li>El margen era enorme: había quien había perdido menos del 4 % y quien había perdido más del 35 %.</li>
+<li>Perder más peso no se asoció con una caída más temprana ni con una recuperación más lenta.</li>
+<li>La dieta era la causa anotada en casi la mitad de los casos. En otros había una enfermedad o una operación.</li>
+</ul>
+<p>Los autores sospechan que el detonante puede ser <strong>el recorte de calorías, más que los kilos perdidos</strong>, aunque no midieron lo que comía cada persona. Tiene otros límites: es de un solo centro, el peso perdido se anotó según lo que recordaba cada paciente y solo incluye a personas a las que ya se les caía el pelo. Por eso no dice qué riesgo tienes tú al ponerte a dieta.</p>
+
+<h2>¿Y con las inyecciones para adelgazar o la cirugía?</h2>
+<p>La pregunta «¿Ozempic hace caer el pelo?» tiene una respuesta más matizada que un sí o un no. La información oficial europea de Wegovy, que lleva el mismo principio activo (semaglutida) y está autorizado para el control del peso, recoge la caída del pelo como efecto adverso. En sus ensayos principales la notificó el <strong>2,5 %</strong> de quienes lo usaban, frente al <strong>1 %</strong> con placebo. Con la dosis más alta estudiada fue el 5,3 %, frente al 1 %.</p>
+<p>El mismo documento añade dos datos que suelen perderse por el camino: fue más frecuente en quienes perdieron <strong>un 20 % de su peso o más</strong>, y la mayoría de los casos fueron leves y se recuperaron sin dejar el tratamiento. Eso apunta a que la propia pérdida de peso influye, aunque no descarta otros mecanismos. Si te ocurre, coméntalo con quien te lo recetó y <strong>no lo dejes ni cambies la dosis por tu cuenta</strong>.</p>
+<p>Tras la cirugía de la obesidad es bastante más habitual. Una revisión de 18 estudios con 2.538 personas calculó que le pasa a un <strong>57 %</strong>, con resultados muy dispares: del 4,5 % al 80 % según el estudio.</p>
+
+<h2>Batidos sustitutivos: lo que dice la etiqueta en Europa</h2>
+<p>En la tienda se parecen, pero hay dos productos distintos, y confundirlos puede dejarte sin nutrientes. Según la Agencia Española de Seguridad Alimentaria y Nutrición (AESAN):</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Qué mirar</th><th>Sustitutivo de la <em>dieta completa</em></th><th>Sustitutivo de <em>una comida</em></th></tr></thead><tbody><tr><td>Para qué está pensado</td><td>Reemplazar todo lo que comes en el día, en adultos sanos con sobrepeso u obesidad</td><td>Reemplazar una o dos comidas principales; el resto se come normal</td></tr><tr><td>Energía al día</td><td>Entre 600 y 1.200 kcal</td><td>Depende de lo demás que comas</td></tr><tr><td>Proteína al día</td><td>Entre 75 y 105 g</td><td>El batido solo no cubre el día</td></tr><tr><td>Límite de uso</td><td>No más de ocho semanas sin consultar a un profesional sanitario</td><td>No es una dieta completa: no vivas solo de él</td></tr></tbody></table></div>
+<p>El error habitual es <strong>comprar el de una comida y usarlo para todas</strong>. Una pista para detectar un mal vendedor: en los de dieta completa, la norma europea prohíbe mencionar el ritmo o la cantidad de peso que se pierde. Si uno de estos productos promete «5 kilos en 10 días», no la cumple.</p>
+<p>Las embarazadas, las mujeres que dan el pecho y los adolescentes no deben tomar los de dieta completa sin consultar antes.</p>
+
+<h2>Cómo adelgazar cuidando también el pelo</h2>
+<p>Ningún plan garantiza que no se te caiga: no hemos encontrado ensayos que comparen dietas midiendo el pelo. Esto es lo razonable con lo que se sabe:</p>
+<ol>
+<li><strong>Baja despacio.</strong> MedlinePlus, el servicio de información sanitaria de la Biblioteca Nacional de Medicina de EE. UU., considera seguro para la mayoría perder entre 225 y 500 gramos por semana, y desaconseja pasar de 0,5 a 1 kilo.</li>
+<li><strong>No bajes a unas 800 kcal al día por tu cuenta.</strong> Esas dietas solo deben hacerse con supervisión sanitaria.</li>
+<li><strong>Pon proteína en cada comida</strong>, como legumbres, huevos, pescado, lácteos o carne. Tienes más ideas en <a href="alimentacion-pelo-sano.html">alimentación para un pelo sano</a>.</li>
+<li><strong>Anota la fecha de inicio y tu peso.</strong> Si en unos meses se te cae el pelo, le ahorrarás tiempo al médico.</li>
+<li><strong>No compres suplementos «por si acaso».</strong> En la revisión sobre cirugía, quienes perdían pelo tenían de media la ferritina y el ácido fólico más bajos, pero son pocos estudios y no prueban que tomar cápsulas lo evite. Primero, un análisis: lo explicamos en <a href="hierro-ferritina-caida-del-pelo.html">hierro, ferritina y caída del pelo</a>.</li>
+</ol>
+
+<h2>Si ya se te está cayendo: cuánto dura</h2>
+<p>En el estudio de Seúl, los pacientes mejoraron <strong>sin tratamiento en unos cinco meses de media</strong>, aunque hubo desde dos semanas hasta dieciséis meses. No se sabe si recuperaron peso entretanto, así que no se puede afirmar que haga falta engordar para que vuelva el pelo. Lo que sí tiene sentido es no encadenar otra dieta drástica y revisar con un dietista-nutricionista si comes lo suficiente.</p>
+
+<h2>Cuándo consultar</h2>
+<p>Pide cita con tu médico o dermatólogo si la caída dura más de tres meses, si ves calvas o la raya cada vez más ancha, o si tienes cansancio intenso, mareos o la regla ha desaparecido. Consulta también, sin esperar, si <strong>adelgazas sin proponértelo</strong>, o si la comida y el peso ocupan cada vez más espacio en tu cabeza y te cuesta parar de restringir. Ahí el pelo es lo de menos, y pedir ayuda pronto importa.</p>
+"""),
+
+dict(
 slug="tina-cuero-cabelludo-peluqueria-rapado",
 title="Tiña tras un rapado o degradado: cómo reconocerla y qué pedir en la peluquería",
 short="Tiña tras un rapado",
